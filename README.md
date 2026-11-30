@@ -60,6 +60,6 @@ Cada versión muestra arriba a la derecha los otros idiomas (ES · EN · FR · I
 
 ## Galería de fotos (fichas destacadas)
 
-`data/galerias.json` tiene, por id de ficha, las fotos extra que se muestran en la ficha como "Galería" (miniaturas bajo el título y un visor a pantalla completa con flechas, deslizar y teclado). La foto principal (`img/<id>.jpg`) va siempre primera. Si una ficha no está en el archivo, se ve como siempre.
+`data/galerias.json` tiene, por id de ficha, las fotos extra que se muestran en la ficha como "Galería" (miniaturas bajo el título y un visor a pantalla completa con flechas, deslizar y teclado). La foto principal (`img/<id>.jpg`) no se repite en la galería: si está también en la carpeta Destacadas, se omite. Si una ficha no está en el archivo, se ve como siempre.
 
 Las fotos salen de Drive: `Santidad Matrimonial > Biografias > [Apellido] > Destacadas`. Se copian a `img/galeria/<id>/1.jpg, 2.jpg…`, reducidas a 1200 px como máximo. El orden lo da el número al principio del nombre del archivo ("1- …", "4- …"; las que no tienen número van al final) y el epígrafe es el resto del nombre, sin el número ni la extensión. Va aparte de `data/matrimonios.json` para que regenerar la planilla no la borre. Al cambiarlo, actualizar `DATOS_V` en `app.js`.
