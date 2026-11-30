@@ -40,5 +40,51 @@
    "src": "img/galeria/22/10.jpg",
    "texto": "Enrique Shaw"
   }
+ ],
+ "8": [
+  {
+   "src": "img/galeria/8/1.jpg",
+   "texto": "Coronación de Luis y Margarita"
+  },
+  {
+   "src": "img/galeria/8/2.jpg",
+   "texto": "Luis, prisionero en Egipto durante la séptima cruzada"
+  },
+  {
+   "src": "img/galeria/8/3.jpg",
+   "texto": "Luis parte a la cruzada"
+  },
+  {
+   "src": "img/galeria/8/4.jpg",
+   "texto": "Desembarco de los cruzados en Egipto"
+  },
+  {
+   "src": "img/galeria/8/5.jpg",
+   "texto": "Luis da limosna a los pobres"
+  },
+  {
+   "src": "img/galeria/8/6.jpg",
+   "texto": "Luis y el papa"
+  },
+  {
+   "src": "img/galeria/8/7.jpg",
+   "texto": "Luis arrodillado ante el papa"
+  },
+  {
+   "src": "img/galeria/8/8.jpg",
+   "texto": "Margarita de Provenza y Luis IX"
+  },
+  {
+   "src": "img/galeria/8/9.jpg",
+   "texto": "San Luis, rey de Francia"
+  },
+  {
+   "src": "img/galeria/8/10.jpg",
+   "texto": "San Luis y la corona de espinas"
+  },
+  {
+   "src": "img/galeria/8/11.jpg",
+   "texto": "San Luis administrando justicia"
+  }
  ]
 }
