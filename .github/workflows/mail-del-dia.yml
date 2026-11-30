@@ -1,0 +1,33 @@
+name: Mail diario de las fichas del día
+
+on:
+  schedule:
+    # 0:01 en Roma: 22:01 UTC en horario de verano (CEST) y 23:01 UTC en invierno (CET).
+    # Corren las dos y el script envía sólo la que corresponde a la fecha.
+    # (GitHub a veces demora unos minutos las corridas programadas.)
+    - cron: "1 22 * * *"
+    - cron: "1 23 * * *"
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha a probar (AAAA-MM-DD). Vacío = hoy"
+        required: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Datos de zonas horarias
+        run: pip install --quiet tzdata
+      - name: Enviar mail
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          FECHA: ${{ github.event.inputs.fecha }}
+          PROGRAMA: ${{ github.event.schedule }}
+        run: python herramientas/mail-del-dia.py
