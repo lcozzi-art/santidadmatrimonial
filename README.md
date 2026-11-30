@@ -57,3 +57,9 @@ Igual que la francesa, en `/it/`: `it/index.html` se genera con `python3 herrami
 Igual que la italiana, en `/pt/` (portugués de Brasil): `pt/index.html` se genera con `python3 herramientas/generar-pt.py`, los textos de `app.js` están en `i18n-pt.js`, las fichas y episodios en `data/pt.json` (revisar con `python3 herramientas/revisar-traduccion.py pt`) y las reseñas en `data/resenas-pt.json`. Las reseñas que no estén ahí se muestran en español con la aclaración "(em espanhol)". La pestaña Películas está oculta en portugués, como en las otras versiones no españolas.
 
 Cada versión muestra arriba a la derecha los otros idiomas (ES · EN · FR · IT · PT). Al agregar textos a `index.html`, correr los cuatro scripts `generar-*.py`.
+
+## Galería de fotos (fichas destacadas)
+
+`data/galerias.json` tiene, por id de ficha, las fotos extra que se muestran en la ficha como "Galería" (miniaturas bajo el título y un visor a pantalla completa con flechas, deslizar y teclado). La foto principal (`img/<id>.jpg`) va siempre primera. Si una ficha no está en el archivo, se ve como siempre.
+
+Las fotos salen de Drive: `Santidad Matrimonial > Biografias > [Apellido] > Destacadas`. Se copian a `img/galeria/<id>/1.jpg, 2.jpg…`, reducidas a 1200 px como máximo. El orden lo da el número al principio del nombre del archivo ("1- …", "4- …"; las que no tienen número van al final) y el epígrafe es el resto del nombre, sin el número ni la extensión. Va aparte de `data/matrimonios.json` para que regenerar la planilla no la borre. Al cambiarlo, actualizar `DATOS_V` en `app.js`.
