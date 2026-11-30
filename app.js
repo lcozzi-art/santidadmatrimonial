@@ -144,6 +144,68 @@
       texto + fuente + '</div>';
   }
 
+  // Galería de fotos (data/galerias.json, por id): fotos extra de Drive, Biografias > [Apellido] > Destacadas.
+  // Se muestran como miniaturas bajo el título y en un visor a pantalla completa; la foto principal es la primera.
+  var galerias = {};
+  var ICONO_FOTOS = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>';
+  function galeriaFotos(m) {
+    var l = [];
+    if (m.foto) l.push({ src: BASE + m.foto, texto: m.nombres });
+    (galerias[m.id] || []).forEach(function (f) { l.push({ src: BASE + f.src, texto: f.texto || "" }); });
+    return l;
+  }
+  function galeriaHTML(m) {
+    if (!galerias[m.id] || !galerias[m.id].length) return "";
+    var l = galeriaFotos(m);
+    return '<div class="galeria"><h4>' + t("Galería") + ' · ' + t("{n} fotos", { n: l.length }) + '</h4><div class="tira">' +
+      l.map(function (f, i) { return '<button type="button" class="mini" data-foto="' + i + '" aria-label="' + esc(t("Ver foto {n}", { n: i + 1 })) + '"><img src="' + esc(f.src) + '" alt="" loading="lazy"></button>'; }).join("") +
+      '</div></div>';
+  }
+  function fotoFichaHTML(m) {
+    if (!galerias[m.id] || !galerias[m.id].length) return fotoHTML(m);
+    return '<div class="foto-gal" data-foto="0" role="button" tabindex="0" aria-label="' + esc(t("Ver las fotos")) + '">' + fotoHTML(m) +
+      '<span class="foto-n">' + ICONO_FOTOS + ' ' + esc(t("{n} fotos", { n: galeriaFotos(m).length })) + '</span></div>';
+  }
+  var visor = { lista: [], i: 0 };
+  function pintarVisor() {
+    var f = visor.lista[visor.i], el = $("visor"), img = el.querySelector("img");
+    img.src = f.src; img.alt = f.texto;
+    el.querySelector(".visor-txt").textContent = f.texto;
+    el.querySelector(".visor-n").textContent = (visor.i + 1) + " / " + visor.lista.length;
+  }
+  function moverVisor(d) { visor.i = (visor.i + d + visor.lista.length) % visor.lista.length; pintarVisor(); }
+  function visorAbierto() { return !!$("visor") && !$("visor").hidden; }
+  function cerrarVisor() { if (visorAbierto()) { $("visor").hidden = true; var b = $("ficha").querySelector(".galeria .mini"); if (b) b.focus(); } }
+  function abrirVisor(m, i) {
+    if (!$("visor")) {
+      document.body.insertAdjacentHTML("beforeend", '<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="' + esc(t("Galería")) + '" hidden>' +
+        '<button type="button" class="visor-x" data-v="x" aria-label="' + esc(t("Cerrar")) + '">×</button>' +
+        '<button type="button" class="visor-flecha ant" data-v="-1" aria-label="' + esc(t("Foto anterior")) + '">‹</button>' +
+        '<figure><img alt=""><figcaption><span class="visor-txt"></span><span class="visor-n"></span></figcaption></figure>' +
+        '<button type="button" class="visor-flecha sig" data-v="1" aria-label="' + esc(t("Foto siguiente")) + '">›</button></div>');
+      $("visor").addEventListener("click", function (ev) {
+        var b = ev.target.closest("[data-v]");
+        if ((b && b.dataset.v === "x") || ev.target.id === "visor") cerrarVisor();
+        else if (b) moverVisor(+b.dataset.v);
+      });
+      var x0 = null;
+      $("visor").addEventListener("touchstart", function (ev) { x0 = ev.touches[0].clientX; }, { passive: true });
+      $("visor").addEventListener("touchend", function (ev) {
+        if (x0 === null) return;
+        var dx = ev.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 40) moverVisor(dx < 0 ? 1 : -1);
+      });
+    }
+    visor.lista = galeriaFotos(m); visor.i = Math.min(i, visor.lista.length - 1);
+    pintarVisor();
+    $("visor").hidden = false;
+    $("visor").querySelector(".visor-x").focus();
+  }
+  function fichaAbierta() {
+    var mm = (location.hash || "").match(/^#m(\d+)$/);
+    return mm && datos.find(function (x) { return x.id === +mm[1]; });
+  }
+
   function fichaHTML(m) {
     var e = etapa(m);
     var filas = [
@@ -159,11 +221,11 @@
     if (m.video) links.push('<a class="btn sec" href="' + esc(m.video) + '"' + ytAttr(m.videoId) + ' target="_blank" rel="noopener">' + t("Ver video") + '</a>');
     if (m.masInfo && m.masInfo !== m.articulo) links.push('<a class="btn sec" href="' + esc(m.masInfo) + '" target="_blank" rel="noopener">' + t("Más información") + '</a>');
     links.push('<a class="btn sec" href="https://www.google.com/search?q=' + encodeURIComponent(m._tituloES || m.titulo) + '" target="_blank" rel="noopener">' + t("Buscar en la web") + '</a>');
-    return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' + fotoHTML(m) +
+    return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' + fotoFichaHTML(m) +
       '<div class="ficha-in" style="--c:' + e.c + '">' +
       '<div><span class="estado">' + esc(beatitudTxt(m.beatitud) || e.nombre) + '</span><h2 id="ficha-titulo">' + esc(m.titulo) + '</h2>' +
       (m.descripcion ? '<p class="sub">' + esc(m.descripcion) + '</p>' : '') +
-      '<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + t("Compartir") + '</button></div>' +
+      '<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + t("Compartir") + '</button></div>' + galeriaHTML(m) +
       (m.resumen && soloLetras(m.resumen) !== soloLetras(m.descripcion) ? '<div><h4>' + t("En pocas palabras") + '</h4><p class="texto">' + esc(m.resumen) + '</p></div>' : '') +
       (filas ? '<dl class="datos">' + filas + '</dl>' : '') +
       cita + resenaHTML(m) +
@@ -189,6 +251,7 @@
     $("ficha").querySelector("[data-cerrar]").focus();
   }
   function cerrarFicha() {
+    if (visorAbierto()) $("visor").hidden = true;
     $("ficha").innerHTML = "";
     $("ficha").hidden = true; $("ficha-fondo").hidden = true;
     document.title = TITULO;
@@ -569,8 +632,22 @@
     $("ficha").addEventListener("click", function (ev) {
       if (ev.target.closest("[data-cerrar]")) cerrarYVolver();
       var b = ev.target.closest("[data-compartir]"); if (b) compartir(b);
+      var f = ev.target.closest("[data-foto]"), m = f && fichaAbierta();
+      if (m) abrirVisor(m, +f.dataset.foto);
     });
-    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !$("ficha").hidden) cerrarYVolver(); });
+    $("ficha").addEventListener("keydown", function (ev) {
+      var f = ev.target.closest(".foto-gal"), m = f && (ev.key === "Enter" || ev.key === " ") && fichaAbierta();
+      if (m) { ev.preventDefault(); abrirVisor(m, 0); }
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (visorAbierto()) {
+        if (ev.key === "Escape") cerrarVisor();
+        else if (ev.key === "ArrowRight") moverVisor(1);
+        else if (ev.key === "ArrowLeft") moverVisor(-1);
+        return;
+      }
+      if (ev.key === "Escape" && !$("ficha").hidden) cerrarYVolver();
+    });
     // Cards and nav use plain #anchors; handle clicks directly so it also works where hashchange is unavailable.
     document.addEventListener("click", function (ev) {
       var yt = ev.target.closest("a[data-yt]"); if (yt) { reproducir(yt, ev); return; }
@@ -587,7 +664,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-11-30-525";
+  var DATOS_V = "2026-11-30-galeria";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
@@ -595,8 +672,10 @@
     $("conteo").textContent = t("No se pudieron cargar los datos. Recargá la página.");
   });
   // The reseñas arrive after the cards; an open ficha is redrawn once they do.
-  Promise.all([leer("data/resenas.json"), TR.resenas ? leer(TR.resenas).catch(function () { return {}; }) : null, listo])
+  Promise.all([leer("data/resenas.json"), TR.resenas ? leer(TR.resenas).catch(function () { return {}; }) : null, listo,
+               leer("data/galerias.json").catch(function () { return {}; })])
     .then(function (r) {
+      galerias = r[3] || {};
       var en = r[1] || {};
       Object.keys(r[0]).forEach(function (id) {
         var x = r[0][id], y = en[id];

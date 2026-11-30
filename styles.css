@@ -312,3 +312,32 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 @media (max-width: 720px) { .filtros .buscar { order: -1; } }
 .nav-corto { display: none; }
 @media (max-width: 720px) { .nav-largo { display: none; } .nav-corto { display: inline; } }
+
+/* Galería de fotos de la ficha y visor a pantalla completa */
+.foto-gal { position: relative; cursor: zoom-in; }
+.foto-gal:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.foto-n { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: rgba(10,14,22,.62); color: #fff; font-size: .85rem; backdrop-filter: blur(4px); }
+.galeria { min-width: 0; }
+.galeria .tira { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
+.galeria .mini { flex: 0 0 auto; width: 96px; aspect-ratio: 1; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--bg); cursor: zoom-in; scroll-snap-align: start; }
+.galeria .mini img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; transition: transform .2s; }
+.galeria .mini:hover img { transform: scale(1.06); }
+.galeria .mini:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.visor { position: fixed; inset: 0; z-index: 40; background: rgba(8,10,16,.94); display: flex; align-items: center; justify-content: center; }
+.visor[hidden] { display: none; }
+.visor figure { margin: 0; max-width: min(1100px, 92vw); display: grid; gap: 10px; justify-items: center; }
+.visor img { max-width: 100%; max-height: 78vh; min-height: min(45vh, 360px); object-fit: contain; border-radius: 6px; }
+.visor figcaption { color: #e8eaf0; display: flex; gap: 16px; justify-content: space-between; width: 100%; font-size: .95rem; }
+.visor .visor-n { color: #a2a9b8; white-space: nowrap; }
+.visor-x, .visor-flecha { position: absolute; border: 0; background: rgba(255,255,255,.12); color: #fff; border-radius: 50%; cursor: pointer; line-height: 1; }
+.visor-x { top: calc(env(safe-area-inset-top, 0px) + 12px); right: 12px; width: 42px; height: 42px; font-size: 1.6rem; }
+.visor-flecha { top: 50%; transform: translateY(-50%); width: 48px; height: 48px; font-size: 2rem; }
+.visor-flecha.ant { left: 12px; }
+.visor-flecha.sig { right: 12px; }
+@media (max-width: 640px) {
+  .galeria .mini { width: 76px; }
+  .visor figure { max-width: 100vw; padding: 64px 0 76px; }
+  .visor img { max-height: calc(100vh - 200px); }
+  .visor figcaption { padding: 0 16px; }
+  .visor-flecha { top: auto; bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); transform: none; }
+}
