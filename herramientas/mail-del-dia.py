@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Envía por mail las fichas cuya memoria (fiesta) cae hoy, según la fecha de Los Ángeles.
+"""Envía por mail las fichas cuya memoria (fiesta) cae hoy, según la fecha de Roma.
 
 Variables de entorno:
   GMAIL_USER          cuenta de Gmail que envía (p.ej. alguien@gmail.com)
@@ -7,9 +7,9 @@ Variables de entorno:
   MAIL_TO             destinatario(s), separados por coma
   FECHA               opcional, AAAA-MM-DD para probar otro día
   SOLO_MOSTRAR        opcional, "1" imprime el mail sin enviarlo
-  PROGRAMA            el cron que disparó la corrida ("1 7 * * *" o "1 8 * * *");
-                      sirve para enviar una sola vez a las 0:01 de Los Ángeles
-                      tanto en horario de verano (PDT) como de invierno (PST)
+  PROGRAMA            el cron que disparó la corrida ("1 22 * * *" o "1 23 * * *");
+                      sirve para enviar una sola vez a las 0:01 de Roma
+                      tanto en horario de verano (CEST) como de invierno (CET)
 Si hoy no hay fichas, no envía nada.
 """
 import datetime
@@ -29,16 +29,16 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
 raiz = Path(__file__).resolve().parent.parent
 datos = json.loads((raiz / "data" / "matrimonios.json").read_text(encoding="utf-8"))
 
-LA = ZoneInfo("America/Los_Angeles")
-ahora = datetime.datetime.now(LA)
+ROMA = ZoneInfo("Europe/Rome")
+ahora = datetime.datetime.now(ROMA)
 
-# GitHub programa en UTC: 0:01 en Los Ángeles es 7:01 UTC en verano (PDT)
-# y 8:01 UTC en invierno (PST). Corren las dos; sólo envía la que corresponde.
+# GitHub programa en UTC: 0:01 en Roma es 22:01 UTC del día anterior en verano
+# (CEST) y 23:01 UTC en invierno (CET). Corren las dos; sólo envía la que corresponde.
 programa = os.environ.get("PROGRAMA", "").strip()
 if programa:
     en_verano = bool(ahora.dst())
-    if (programa.split()[1] == "7") != en_verano:
-        print(f"Corrida de {programa!r} omitida: no es la que cae a las 0:01 en Los Ángeles hoy.")
+    if (programa.split()[1] == "22") != en_verano:
+        print(f"Corrida de {programa!r} omitida: no es la que cae a las 0:01 en Roma hoy.")
         sys.exit(0)
 
 if os.environ.get("FECHA"):

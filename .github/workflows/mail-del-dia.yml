@@ -2,11 +2,11 @@ name: Mail diario de las fichas del día
 
 on:
   schedule:
-    # 0:01 en Los Ángeles: 7:01 UTC en horario de verano (PDT) y 8:01 UTC en invierno (PST).
+    # 0:01 en Roma: 22:01 UTC en horario de verano (CEST) y 23:01 UTC en invierno (CET).
     # Corren las dos y el script envía sólo la que corresponde a la fecha.
     # (GitHub a veces demora unos minutos las corridas programadas.)
-    - cron: "1 7 * * *"
-    - cron: "1 8 * * *"
+    - cron: "1 22 * * *"
+    - cron: "1 23 * * *"
   workflow_dispatch:
     inputs:
       fecha:
