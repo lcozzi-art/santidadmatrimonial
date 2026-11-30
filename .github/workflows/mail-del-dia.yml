@@ -4,8 +4,6 @@ on:
   schedule:
     # 9:45 UTC = 6:45 en Buenos Aires (GitHub suele demorar unos minutos, llega cerca de las 7)
     - cron: "45 9 * * *"
-  push:  # TEMPORAL: prueba de envío
-    branches: [claude/project-thread-xvkd99]
   workflow_dispatch:
     inputs:
       fecha:
@@ -25,5 +23,5 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-          FECHA: ${{ github.event.inputs.fecha || (github.event_name == 'push' && '2026-08-27') || '' }}
+          FECHA: ${{ github.event.inputs.fecha }}
         run: python herramientas/mail-del-dia.py
