@@ -50,19 +50,19 @@
     },
     {
       "src": "img/galeria/22/7.jpg",
-      "texto": "Hijos",
-      "en": "With his children",
-      "fr": "Avec ses enfants",
-      "it": "Con i suoi figli",
-      "pt": "Com os filhos"
-    },
-    {
-      "src": "img/galeria/22/8.jpg",
       "texto": "Enrique con Juan Miguel y Sara",
       "en": "Enrique with Juan Miguel and Sara",
       "fr": "Enrique avec Juan Miguel et Sara",
       "it": "Enrique con Juan Miguel e Sara",
       "pt": "Enrique com Juan Miguel e Sara"
+    },
+    {
+      "src": "img/galeria/22/8.jpg",
+      "texto": "Enrique e hijos en Pinamar",
+      "en": "Enrique and his children in Pinamar",
+      "fr": "Enrique et ses enfants à Pinamar",
+      "it": "Enrique e i figli a Pinamar",
+      "pt": "Enrique e os filhos em Pinamar"
     },
     {
       "src": "img/galeria/22/9.jpg",
