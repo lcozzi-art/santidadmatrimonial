@@ -514,5 +514,71 @@
       "it": "Santa Adelaide dona i suoi gioielli",
       "pt": "Santa Adelaide doando suas joias"
     }
+  ],
+  "19": [
+    {
+      "src": "img/galeria/19/1.jpg",
+      "texto": "Odoardo en 1929",
+      "en": "Odoardo in 1929",
+      "fr": "Odoardo en 1929",
+      "it": "Odoardo nel 1929",
+      "pt": "Odoardo em 1929"
+    },
+    {
+      "src": "img/galeria/19/2.jpg",
+      "texto": "Maria con sus siete hijos",
+      "en": "Maria with their seven children",
+      "fr": "Maria avec leurs sept enfants",
+      "it": "Maria con i loro sette figli",
+      "pt": "Maria com os seus sete filhos"
+    },
+    {
+      "src": "img/galeria/19/3.jpg",
+      "texto": "Odoardo con su familia",
+      "en": "Odoardo with his family",
+      "fr": "Odoardo avec sa famille",
+      "it": "Odoardo con la sua famiglia",
+      "pt": "Odoardo com a sua família"
+    },
+    {
+      "src": "img/galeria/19/4.jpg",
+      "texto": "Boda de Odoardo y Maria (1930)",
+      "en": "Wedding of Odoardo and Maria (1930)",
+      "fr": "Mariage d'Odoardo et Maria (1930)",
+      "it": "Matrimonio di Odoardo e Maria (1930)",
+      "pt": "Casamento de Odoardo e Maria (1930)"
+    },
+    {
+      "src": "img/galeria/19/5.jpg",
+      "texto": "Odoardo jugando con sus hijos",
+      "en": "Odoardo playing with his children",
+      "fr": "Odoardo jouant avec ses enfants",
+      "it": "Odoardo che gioca con i suoi figli",
+      "pt": "Odoardo brincando com os seus filhos"
+    },
+    {
+      "src": "img/galeria/19/6.jpg",
+      "texto": "Odoardo caminando por la calle",
+      "en": "Odoardo walking down the street",
+      "fr": "Odoardo marchant dans la rue",
+      "it": "Odoardo che cammina per strada",
+      "pt": "Odoardo caminhando pela rua"
+    },
+    {
+      "src": "img/galeria/19/7.jpg",
+      "texto": "Odoardo en su escritorio",
+      "en": "Odoardo at his desk",
+      "fr": "Odoardo à son bureau",
+      "it": "Odoardo alla sua scrivania",
+      "pt": "Odoardo à sua secretária"
+    },
+    {
+      "src": "img/galeria/19/8.jpg",
+      "texto": "Retrato de Odoardo",
+      "en": "Portrait of Odoardo",
+      "fr": "Portrait d'Odoardo",
+      "it": "Ritratto di Odoardo",
+      "pt": "Retrato de Odoardo"
+    }
   ]
 }
