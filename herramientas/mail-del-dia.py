@@ -7,9 +7,8 @@ Variables de entorno:
   MAIL_TO             destinatario(s), separados por coma
   FECHA               opcional, AAAA-MM-DD para probar otro día
   SOLO_MOSTRAR        opcional, "1" imprime el mail sin enviarlo
-  PROGRAMA            el cron que disparó la corrida ("1 22 * * *" o "1 23 * * *");
-                      sirve para enviar una sola vez a las 0:01 de Roma
-                      tanto en horario de verano (CEST) como de invierno (CET)
+  AUTOMATICO          "1" en las corridas programadas: sólo envía entre las 0:00 y
+                      las 3:59 de Roma (la Action evita enviar dos veces el mismo día)
 Si hoy no hay fichas, no envía nada.
 """
 import datetime
@@ -32,14 +31,12 @@ datos = json.loads((raiz / "data" / "matrimonios.json").read_text(encoding="utf-
 ROMA = ZoneInfo("Europe/Rome")
 ahora = datetime.datetime.now(ROMA)
 
-# GitHub programa en UTC: 0:01 en Roma es 22:01 UTC del día anterior en verano
-# (CEST) y 23:01 UTC en invierno (CET). Corren las dos; sólo envía la que corresponde.
-programa = os.environ.get("PROGRAMA", "").strip()
-if programa:
-    en_verano = bool(ahora.dst())
-    if (programa.split()[1] == "22") != en_verano:
-        print(f"Corrida de {programa!r} omitida: no es la que cae a las 0:01 en Roma hoy.")
-        sys.exit(0)
+# GitHub programa en UTC y a veces demora o saltea corridas. Por eso la Action
+# corre varias veces entre la medianoche y las 4 de Roma (cubre horario de verano
+# e invierno) y envía en la primera que funcione.
+if os.environ.get("AUTOMATICO") == "1" and ahora.hour >= 4:
+    print(f"Son las {ahora:%H:%M} en Roma: fuera de la ventana de envío (0:00 a 3:59).")
+    sys.exit(0)
 
 if os.environ.get("FECHA"):
     hoy = datetime.date.fromisoformat(os.environ["FECHA"])
@@ -54,6 +51,9 @@ fichas = sorted((m for m in datos["matrimonios"] if m.get("fiestaOrden") == orde
 fecha_txt = f"{hoy.day} de {MESES[hoy.month - 1]}"
 if not fichas:
     print(f"No hay fichas con memoria el {fecha_txt}. No se envía mail.")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write("enviado=1\n")
     sys.exit(0)
 
 
@@ -111,3 +111,6 @@ with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
     s.login(os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"])
     s.send_message(msg)
 print(f"Enviado: {len(fichas)} ficha(s) del {fecha_txt}.")
+if os.environ.get("GITHUB_OUTPUT"):
+    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+        f.write("enviado=1\n")
