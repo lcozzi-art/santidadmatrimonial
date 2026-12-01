@@ -712,5 +712,79 @@
       "it": "Il Santo Volto che venerava",
       "pt": "A Santa Face que venerava"
     }
+  ],
+  "7": [
+    {
+      "src": "img/galeria/7/1.jpg",
+      "texto": "Gianna y Pietro en la montaña",
+      "en": "Gianna and Pietro in the mountains",
+      "fr": "Gianna et Pietro à la montagne",
+      "it": "Gianna e Pietro in montagna",
+      "pt": "Gianna e Pietro na montanha"
+    },
+    {
+      "src": "img/galeria/7/2.jpg",
+      "texto": "Gianna y Pietro junto al mar",
+      "en": "Gianna and Pietro by the sea",
+      "fr": "Gianna et Pietro au bord de la mer",
+      "it": "Gianna e Pietro in riva al mare",
+      "pt": "Gianna e Pietro à beira-mar"
+    },
+    {
+      "src": "img/galeria/7/3.jpg",
+      "texto": "Santa Gianna Beretta Molla",
+      "en": "Saint Gianna Beretta Molla",
+      "fr": "Sainte Gianna Beretta Molla",
+      "it": "Santa Gianna Beretta Molla",
+      "pt": "Santa Gianna Beretta Molla"
+    },
+    {
+      "src": "img/galeria/7/4.jpg",
+      "texto": "Boda de Gianna y Pietro (1955)",
+      "en": "Wedding of Gianna and Pietro (1955)",
+      "fr": "Mariage de Gianna et Pietro (1955)",
+      "it": "Matrimonio di Gianna e Pietro (1955)",
+      "pt": "Casamento de Gianna e Pietro (1955)"
+    },
+    {
+      "src": "img/galeria/7/5.jpg",
+      "texto": "Gianna y Pietro con su hija",
+      "en": "Gianna and Pietro with their daughter",
+      "fr": "Gianna et Pietro avec leur fille",
+      "it": "Gianna e Pietro con la loro figlia",
+      "pt": "Gianna e Pietro com a sua filha"
+    },
+    {
+      "src": "img/galeria/7/6.jpg",
+      "texto": "Gianna y Pietro en el jardín",
+      "en": "Gianna and Pietro in the garden",
+      "fr": "Gianna et Pietro au jardin",
+      "it": "Gianna e Pietro in giardino",
+      "pt": "Gianna e Pietro no jardim"
+    },
+    {
+      "src": "img/galeria/7/7.jpg",
+      "texto": "Gianna con su primer hijo, Pierluigi (1956)",
+      "en": "Gianna with her first child, Pierluigi (1956)",
+      "fr": "Gianna avec son premier enfant, Pierluigi (1956)",
+      "it": "Gianna con il suo primo figlio, Pierluigi (1956)",
+      "pt": "Gianna com o seu primeiro filho, Pierluigi (1956)"
+    },
+    {
+      "src": "img/galeria/7/8.jpg",
+      "texto": "Pietro y su hija Gianna Emanuela con san Juan Pablo II",
+      "en": "Pietro and his daughter Gianna Emanuela with Saint John Paul II",
+      "fr": "Pietro et sa fille Gianna Emanuela avec saint Jean-Paul II",
+      "it": "Pietro e la figlia Gianna Emanuela con san Giovanni Paolo II",
+      "pt": "Pietro e a sua filha Gianna Emanuela com São João Paulo II"
+    },
+    {
+      "src": "img/galeria/7/9.jpg",
+      "texto": "Gianna Emanuela Molla con el libro «Caminos de Santidad Matrimonial»",
+      "en": "Gianna Emanuela Molla with the book «Caminos de Santidad Matrimonial»",
+      "fr": "Gianna Emanuela Molla avec le livre «Caminos de Santidad Matrimonial»",
+      "it": "Gianna Emanuela Molla con il libro «Caminos de Santidad Matrimonial»",
+      "pt": "Gianna Emanuela Molla com o livro «Caminos de Santidad Matrimonial»"
+    }
   ]
 }
