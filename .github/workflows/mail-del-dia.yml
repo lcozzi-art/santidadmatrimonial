@@ -31,8 +31,10 @@ jobs:
       - name: Fecha de hoy en Roma
         id: dia
         run: echo "fecha=$(TZ=Europe/Rome date +%F)" >> "$GITHUB_OUTPUT"
+      # Las corridas "del día" (programadas, o manuales sin fecha) envían una sola
+      # vez por día. Una corrida manual con fecha siempre envía (sirve para probar).
       - name: ¿Ya se envió hoy?
-        if: github.event_name == 'schedule'
+        if: (github.event.inputs.fecha || '') == ''
         id: marca
         uses: actions/cache/restore@v4
         with:
@@ -41,7 +43,7 @@ jobs:
           lookup-only: true
       - name: Enviar mail
         id: envio
-        if: github.event_name != 'schedule' || steps.marca.outputs.cache-hit != 'true'
+        if: (github.event.inputs.fecha || '') != '' || steps.marca.outputs.cache-hit != 'true'
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -50,10 +52,10 @@ jobs:
           AUTOMATICO: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: python herramientas/mail-del-dia.py
       - name: Marcar el día como enviado
-        if: github.event_name == 'schedule' && steps.envio.outputs.enviado == '1'
+        if: (github.event.inputs.fecha || '') == '' && steps.envio.outputs.enviado == '1'
         run: mkdir -p .enviado && touch .enviado/${{ steps.dia.outputs.fecha }}
       - name: Guardar la marca
-        if: github.event_name == 'schedule' && steps.envio.outputs.enviado == '1'
+        if: (github.event.inputs.fecha || '') == '' && steps.envio.outputs.enviado == '1'
         uses: actions/cache/save@v4
         with:
           path: .enviado
