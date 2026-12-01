@@ -698,11 +698,11 @@
     },
     {
       "src": "img/galeria/325/4.jpg",
-      "texto": "La Santa Faz que veneraba en su casa",
-      "en": "The Holy Face he venerated in his home",
-      "fr": "La Sainte Face qu'il vénérait chez lui",
-      "it": "Il Santo Volto che venerava in casa sua",
-      "pt": "A Santa Face que venerava em sua casa"
+      "texto": "La Santa Faz que veneraba",
+      "en": "The Holy Face he venerated",
+      "fr": "La Sainte Face qu'il vénérait",
+      "it": "Il Santo Volto che venerava",
+      "pt": "A Santa Face que venerava"
     }
   ]
 }
