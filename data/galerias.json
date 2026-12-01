@@ -358,5 +358,79 @@
    "it": "Sergio e Domenica con una delle figlie religiose",
    "pt": "Sergio e Domenica com uma de suas filhas religiosas"
   }
+ ],
+ "32": [
+  {
+   "src": "img/galeria/32/1.jpg",
+   "texto": "Catherine y Eddie",
+   "en": "Catherine and Eddie",
+   "fr": "Catherine et Eddie",
+   "it": "Catherine ed Eddie",
+   "pt": "Catherine e Eddie"
+  },
+  {
+   "src": "img/galeria/32/2.jpg",
+   "texto": "Catherine de joven, con traje ruso",
+   "en": "Young Catherine in Russian dress",
+   "fr": "Catherine jeune, en costume russe",
+   "it": "Catherine da giovane, in abito russo",
+   "pt": "Catherine jovem, com traje russo"
+  },
+  {
+   "src": "img/galeria/32/3.jpg",
+   "texto": "Catherine de niña",
+   "en": "Catherine as a girl",
+   "fr": "Catherine enfant",
+   "it": "Catherine da bambina",
+   "pt": "Catherine menina"
+  },
+  {
+   "src": "img/galeria/32/4.jpg",
+   "texto": "Catherine y Eddie en Combermere",
+   "en": "Catherine and Eddie in Combermere",
+   "fr": "Catherine et Eddie à Combermere",
+   "it": "Catherine ed Eddie a Combermere",
+   "pt": "Catherine e Eddie em Combermere"
+  },
+  {
+   "src": "img/galeria/32/5.jpg",
+   "texto": "Catherine",
+   "en": "Catherine",
+   "fr": "Catherine",
+   "it": "Catherine",
+   "pt": "Catherine"
+  },
+  {
+   "src": "img/galeria/32/6.jpg",
+   "texto": "Catherine y Eddie en la iglesia",
+   "en": "Catherine and Eddie in church",
+   "fr": "Catherine et Eddie à l'église",
+   "it": "Catherine ed Eddie in chiesa",
+   "pt": "Catherine e Eddie na igreja"
+  },
+  {
+   "src": "img/galeria/32/7.jpg",
+   "texto": "Catherine con el papa Juan Pablo II",
+   "en": "Catherine with Pope John Paul II",
+   "fr": "Catherine avec le pape Jean-Paul II",
+   "it": "Catherine con papa Giovanni Paolo II",
+   "pt": "Catherine com o papa João Paulo II"
+  },
+  {
+   "src": "img/galeria/32/8.jpg",
+   "texto": "Eddie Doherty, sacerdote",
+   "en": "Eddie Doherty, priest",
+   "fr": "Eddie Doherty, prêtre",
+   "it": "Eddie Doherty, sacerdote",
+   "pt": "Eddie Doherty, sacerdote"
+  },
+  {
+   "src": "img/galeria/32/9.jpg",
+   "texto": "Portada del libro «Victorious Exile», sobre la vida de Catherine",
+   "en": "Cover of the book “Victorious Exile”, about Catherine’s life",
+   "fr": "Couverture du livre « Victorious Exile », sur la vie de Catherine",
+   "it": "Copertina del libro «Victorious Exile», sulla vita di Catherine",
+   "pt": "Capa do livro «Victorious Exile», sobre a vida de Catherine"
+  }
  ]
 }
