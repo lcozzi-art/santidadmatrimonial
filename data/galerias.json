@@ -794,5 +794,71 @@
       "it": "Gianna Emanuela Molla con il libro «Caminos de Santidad Matrimonial»",
       "pt": "Gianna Emanuela Molla com o livro «Caminos de Santidad Matrimonial»"
     }
+  ],
+  "10": [
+    {
+      "src": "img/galeria/10/1.jpg",
+      "texto": "Malcolm y Margarita de jóvenes",
+      "en": "Malcolm and Margaret when young",
+      "fr": "Malcolm et Marguerite jeunes",
+      "it": "Malcolm e Margherita da giovani",
+      "pt": "Malcolm e Margarida jovens"
+    },
+    {
+      "src": "img/galeria/10/2.jpg",
+      "texto": "Margarita leyendo junto a Malcolm",
+      "en": "Margaret reading beside Malcolm",
+      "fr": "Marguerite lisant aux côtés de Malcolm",
+      "it": "Margherita che legge accanto a Malcolm",
+      "pt": "Margarida lendo ao lado de Malcolm"
+    },
+    {
+      "src": "img/galeria/10/3.jpg",
+      "texto": "Vitral de santa Margarita",
+      "en": "Stained-glass window of Saint Margaret",
+      "fr": "Vitrail de sainte Marguerite",
+      "it": "Vetrata di santa Margherita",
+      "pt": "Vitral de Santa Margarida"
+    },
+    {
+      "src": "img/galeria/10/4.jpg",
+      "texto": "Margarita y Malcolm Canmore (mural)",
+      "en": "Margaret and Malcolm Canmore (mural)",
+      "fr": "Marguerite et Malcolm Canmore (peinture murale)",
+      "it": "Margherita e Malcolm Canmore (murale)",
+      "pt": "Margarida e Malcolm Canmore (mural)"
+    },
+    {
+      "src": "img/galeria/10/5.jpg",
+      "texto": "Malcolm y Margarita en un antiguo manuscrito escocés",
+      "en": "Malcolm and Margaret in an old Scottish manuscript",
+      "fr": "Malcolm et Marguerite dans un ancien manuscrit écossais",
+      "it": "Malcolm e Margherita in un antico manoscritto scozzese",
+      "pt": "Malcolm e Margarida num antigo manuscrito escocês"
+    },
+    {
+      "src": "img/galeria/10/6.jpg",
+      "texto": "Santa Margarita dando de comer a los niños",
+      "en": "Saint Margaret feeding the children",
+      "fr": "Sainte Marguerite donnant à manger aux enfants",
+      "it": "Santa Margherita che dà da mangiare ai bambini",
+      "pt": "Santa Margarida dando de comer às crianças"
+    },
+    {
+      "src": "img/galeria/10/7.jpg",
+      "texto": "Santa Margarita repartiendo pan a los pobres",
+      "en": "Saint Margaret giving bread to the poor",
+      "fr": "Sainte Marguerite distribuant du pain aux pauvres",
+      "it": "Santa Margherita che distribuisce il pane ai poveri",
+      "pt": "Santa Margarida distribuindo pão aos pobres"
+    },
+    {
+      "src": "img/galeria/10/8.jpg",
+      "texto": "Santa Margarita, reina de Escocia",
+      "en": "Saint Margaret, Queen of Scotland",
+      "fr": "Sainte Marguerite, reine d'Écosse",
+      "it": "Santa Margherita, regina di Scozia",
+      "pt": "Santa Margarida, rainha da Escócia"
+    }
   ]
 }
