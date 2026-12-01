@@ -86,5 +86,47 @@
    "src": "img/galeria/8/11.jpg",
    "texto": "San Luis administrando justicia"
   }
+ ],
+ "9": [
+  {
+   "src": "img/galeria/9/1.jpg",
+   "texto": "Luis y Celia Martin"
+  },
+  {
+   "src": "img/galeria/9/2.jpg",
+   "texto": "La familia Martin"
+  },
+  {
+   "src": "img/galeria/9/3.jpg",
+   "texto": "San Luis y Santa Celia"
+  },
+  {
+   "src": "img/galeria/9/4.jpg",
+   "texto": "Celia, Luis y sus cinco hijas"
+  },
+  {
+   "src": "img/galeria/9/5.jpg",
+   "texto": "Luis y Celia"
+  },
+  {
+   "src": "img/galeria/9/6.jpg",
+   "texto": "Luis y Teresita"
+  },
+  {
+   "src": "img/galeria/9/7.jpg",
+   "texto": "Luis a los 58 años"
+  },
+  {
+   "src": "img/galeria/9/8.jpg",
+   "texto": "Luis en sus últimos años, con su familia"
+  },
+  {
+   "src": "img/galeria/9/9.jpg",
+   "texto": "Afiche de la beatificación (Lisieux, 19 de octubre de 2008)"
+  },
+  {
+   "src": "img/galeria/9/10.jpg",
+   "texto": "Luis y Celia Martin"
+  }
  ]
 }
