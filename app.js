@@ -150,7 +150,7 @@
   var ICONO_FOTOS = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>';
   function galeriaFotos(m) {
     var l = [];
-    (galerias[m.id] || []).forEach(function (f) { l.push({ src: BASE + f.src, texto: f.texto || "" }); });
+    (galerias[m.id] || []).forEach(function (f) { l.push({ src: BASE + f.src, texto: f[LOCALE] || f.texto || "" }); });
     return l;
   }
   function galeriaHTML(m) {
@@ -663,7 +663,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-01-galeria7";
+  var DATOS_V = "2026-12-01-galeria8";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });

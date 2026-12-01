@@ -2,131 +2,361 @@
  "22": [
   {
    "src": "img/galeria/22/1.jpg",
-   "texto": "Enrique y Cecilia"
+   "texto": "Enrique y Cecilia",
+   "en": "Enrique and Cecilia",
+   "fr": "Enrique et Cecilia",
+   "it": "Enrique e Cecilia",
+   "pt": "Enrique e Cecilia"
   },
   {
    "src": "img/galeria/22/2.jpg",
-   "texto": "Escuela naval"
+   "texto": "Escuela naval",
+   "en": "Naval academy",
+   "fr": "École navale",
+   "it": "Accademia navale",
+   "pt": "Escola naval"
   },
   {
    "src": "img/galeria/22/3.jpg",
-   "texto": "Enrique joven"
+   "texto": "Enrique joven",
+   "en": "Young Enrique",
+   "fr": "Enrique jeune",
+   "it": "Enrique da giovane",
+   "pt": "Enrique jovem"
   },
   {
    "src": "img/galeria/22/4.jpg",
-   "texto": "Enrique y Cecilia"
+   "texto": "Enrique y Cecilia",
+   "en": "Enrique and Cecilia",
+   "fr": "Enrique et Cecilia",
+   "it": "Enrique e Cecilia",
+   "pt": "Enrique e Cecilia"
   },
   {
    "src": "img/galeria/22/5.jpg",
-   "texto": "Boda"
+   "texto": "Boda",
+   "en": "Wedding",
+   "fr": "Mariage",
+   "it": "Matrimonio",
+   "pt": "Casamento"
   },
   {
    "src": "img/galeria/22/6.jpg",
-   "texto": "Flia Shaw"
+   "texto": "Flia Shaw",
+   "en": "The Shaw family",
+   "fr": "La famille Shaw",
+   "it": "La famiglia Shaw",
+   "pt": "A família Shaw"
   },
   {
    "src": "img/galeria/22/7.jpg",
-   "texto": "Hijos"
+   "texto": "Hijos",
+   "en": "With his children",
+   "fr": "Avec ses enfants",
+   "it": "Con i suoi figli",
+   "pt": "Com os filhos"
   },
   {
    "src": "img/galeria/22/8.jpg",
-   "texto": "Enrique playa con hijos"
+   "texto": "Enrique playa con hijos",
+   "en": "Enrique at the beach with his children",
+   "fr": "Enrique à la plage avec ses enfants",
+   "it": "Enrique al mare con i figli",
+   "pt": "Enrique na praia com os filhos"
   },
   {
    "src": "img/galeria/22/9.jpg",
-   "texto": "Enrique"
+   "texto": "Enrique",
+   "en": "Enrique",
+   "fr": "Enrique",
+   "it": "Enrique",
+   "pt": "Enrique"
   },
   {
    "src": "img/galeria/22/10.jpg",
-   "texto": "Enrique Shaw"
+   "texto": "Enrique Shaw",
+   "en": "Enrique Shaw",
+   "fr": "Enrique Shaw",
+   "it": "Enrique Shaw",
+   "pt": "Enrique Shaw"
   }
  ],
  "8": [
   {
    "src": "img/galeria/8/1.jpg",
-   "texto": "Coronación de Luis y Margarita"
+   "texto": "Coronación de Luis y Margarita",
+   "en": "Coronation of Louis and Margaret",
+   "fr": "Couronnement de Louis et Marguerite",
+   "it": "Incoronazione di Luigi e Margherita",
+   "pt": "Coroação de Luís e Margarida"
   },
   {
    "src": "img/galeria/8/2.jpg",
-   "texto": "Luis, prisionero en Egipto durante la séptima cruzada"
+   "texto": "Luis, prisionero en Egipto durante la séptima cruzada",
+   "en": "Louis, a prisoner in Egypt during the Seventh Crusade",
+   "fr": "Louis, prisonnier en Égypte pendant la septième croisade",
+   "it": "Luigi, prigioniero in Egitto durante la settima crociata",
+   "pt": "Luís, prisioneiro no Egito durante a sétima cruzada"
   },
   {
    "src": "img/galeria/8/3.jpg",
-   "texto": "Luis parte a la cruzada"
+   "texto": "Luis parte a la cruzada",
+   "en": "Louis sets out on crusade",
+   "fr": "Louis part en croisade",
+   "it": "Luigi parte per la crociata",
+   "pt": "Luís parte para a cruzada"
   },
   {
    "src": "img/galeria/8/4.jpg",
-   "texto": "Desembarco de los cruzados en Egipto"
+   "texto": "Desembarco de los cruzados en Egipto",
+   "en": "The crusaders land in Egypt",
+   "fr": "Débarquement des croisés en Égypte",
+   "it": "Sbarco dei crociati in Egitto",
+   "pt": "Desembarque dos cruzados no Egito"
   },
   {
    "src": "img/galeria/8/5.jpg",
-   "texto": "Luis da limosna a los pobres"
+   "texto": "Luis da limosna a los pobres",
+   "en": "Louis gives alms to the poor",
+   "fr": "Louis fait l'aumône aux pauvres",
+   "it": "Luigi fa l'elemosina ai poveri",
+   "pt": "Luís dá esmola aos pobres"
   },
   {
    "src": "img/galeria/8/6.jpg",
-   "texto": "Luis y el papa"
+   "texto": "Luis y el papa",
+   "en": "Louis and the pope",
+   "fr": "Louis et le pape",
+   "it": "Luigi e il papa",
+   "pt": "Luís e o papa"
   },
   {
    "src": "img/galeria/8/7.jpg",
-   "texto": "Luis arrodillado ante el papa"
+   "texto": "Luis arrodillado ante el papa",
+   "en": "Louis kneeling before the pope",
+   "fr": "Louis agenouillé devant le pape",
+   "it": "Luigi in ginocchio davanti al papa",
+   "pt": "Luís ajoelhado diante do papa"
   },
   {
    "src": "img/galeria/8/8.jpg",
-   "texto": "Margarita de Provenza y Luis IX"
+   "texto": "Margarita de Provenza y Luis IX",
+   "en": "Margaret of Provence and Louis IX",
+   "fr": "Marguerite de Provence et Louis IX",
+   "it": "Margherita di Provenza e Luigi IX",
+   "pt": "Margarida de Provença e Luís IX"
   },
   {
    "src": "img/galeria/8/9.jpg",
-   "texto": "San Luis, rey de Francia"
+   "texto": "San Luis, rey de Francia",
+   "en": "Saint Louis, King of France",
+   "fr": "Saint Louis, roi de France",
+   "it": "San Luigi, re di Francia",
+   "pt": "São Luís, rei da França"
   },
   {
    "src": "img/galeria/8/10.jpg",
-   "texto": "San Luis y la corona de espinas"
+   "texto": "San Luis y la corona de espinas",
+   "en": "Saint Louis and the crown of thorns",
+   "fr": "Saint Louis et la couronne d'épines",
+   "it": "San Luigi e la corona di spine",
+   "pt": "São Luís e a coroa de espinhos"
   },
   {
    "src": "img/galeria/8/11.jpg",
-   "texto": "San Luis administrando justicia"
+   "texto": "San Luis administrando justicia",
+   "en": "Saint Louis administering justice",
+   "fr": "Saint Louis rendant la justice",
+   "it": "San Luigi amministra la giustizia",
+   "pt": "São Luís administrando a justiça"
   }
  ],
  "9": [
   {
    "src": "img/galeria/9/1.jpg",
-   "texto": "Luis y Celia Martin"
+   "texto": "Luis y Celia Martin",
+   "en": "Louis and Zélie Martin",
+   "fr": "Louis et Zélie Martin",
+   "it": "Luigi e Zelia Martin",
+   "pt": "Luís e Zélia Martin"
   },
   {
    "src": "img/galeria/9/2.jpg",
-   "texto": "La familia Martin"
+   "texto": "La familia Martin",
+   "en": "The Martin family",
+   "fr": "La famille Martin",
+   "it": "La famiglia Martin",
+   "pt": "A família Martin"
   },
   {
    "src": "img/galeria/9/3.jpg",
-   "texto": "San Luis y Santa Celia"
+   "texto": "San Luis y Santa Celia",
+   "en": "Saint Louis and Saint Zélie",
+   "fr": "Saint Louis et sainte Zélie",
+   "it": "San Luigi e santa Zelia",
+   "pt": "São Luís e santa Zélia"
   },
   {
    "src": "img/galeria/9/4.jpg",
-   "texto": "Celia, Luis y sus cinco hijas"
+   "texto": "Celia, Luis y sus cinco hijas",
+   "en": "Zélie, Louis and their five daughters",
+   "fr": "Zélie, Louis et leurs cinq filles",
+   "it": "Zelia, Luigi e le loro cinque figlie",
+   "pt": "Zélia, Luís e suas cinco filhas"
   },
   {
    "src": "img/galeria/9/5.jpg",
-   "texto": "Luis y Celia"
+   "texto": "Luis y Celia",
+   "en": "Louis and Zélie",
+   "fr": "Louis et Zélie",
+   "it": "Luigi e Zelia",
+   "pt": "Luís e Zélia"
   },
   {
    "src": "img/galeria/9/6.jpg",
-   "texto": "Luis y Teresita"
+   "texto": "Luis y Teresita",
+   "en": "Louis and little Thérèse",
+   "fr": "Louis et la petite Thérèse",
+   "it": "Luigi e la piccola Teresa",
+   "pt": "Luís e Teresinha"
   },
   {
    "src": "img/galeria/9/7.jpg",
-   "texto": "Luis a los 58 años"
+   "texto": "Luis a los 58 años",
+   "en": "Louis at 58",
+   "fr": "Louis à 58 ans",
+   "it": "Luigi a 58 anni",
+   "pt": "Luís aos 58 anos"
   },
   {
    "src": "img/galeria/9/8.jpg",
-   "texto": "Luis en sus últimos años, con su familia"
+   "texto": "Luis en sus últimos años, con su familia",
+   "en": "Louis in his last years, with his family",
+   "fr": "Louis dans ses dernières années, avec sa famille",
+   "it": "Luigi negli ultimi anni, con la sua famiglia",
+   "pt": "Luís em seus últimos anos, com a família"
   },
   {
    "src": "img/galeria/9/9.jpg",
-   "texto": "Afiche de la beatificación (Lisieux, 19 de octubre de 2008)"
+   "texto": "Afiche de la beatificación (Lisieux, 19 de octubre de 2008)",
+   "en": "Beatification poster (Lisieux, October 19, 2008)",
+   "fr": "Affiche de la béatification (Lisieux, 19 octobre 2008)",
+   "it": "Manifesto della beatificazione (Lisieux, 19 ottobre 2008)",
+   "pt": "Cartaz da beatificação (Lisieux, 19 de outubro de 2008)"
   },
   {
    "src": "img/galeria/9/10.jpg",
-   "texto": "Luis y Celia Martin"
+   "texto": "Luis y Celia Martin",
+   "en": "Louis and Zélie Martin",
+   "fr": "Louis et Zélie Martin",
+   "it": "Luigi e Zelia Martin",
+   "pt": "Luís e Zélia Martin"
+  }
+ ],
+ "27": [
+  {
+   "src": "img/galeria/27/1.jpg",
+   "texto": "Sergio Bernardini",
+   "en": "Sergio Bernardini",
+   "fr": "Sergio Bernardini",
+   "it": "Sergio Bernardini",
+   "pt": "Sergio Bernardini"
+  },
+  {
+   "src": "img/galeria/27/2.jpg",
+   "texto": "Sergio y Domenica, recién casados (19 de mayo de 1914)",
+   "en": "Sergio and Domenica, newlyweds (May 19, 1914)",
+   "fr": "Sergio et Domenica, jeunes mariés (19 mai 1914)",
+   "it": "Sergio e Domenica, sposi novelli (19 maggio 1914)",
+   "pt": "Sergio e Domenica, recém-casados (19 de maio de 1914)"
+  },
+  {
+   "src": "img/galeria/27/3.jpg",
+   "texto": "Sergio y Domenica en sus bodas de oro",
+   "en": "Sergio and Domenica on their golden anniversary",
+   "fr": "Sergio et Domenica à leurs noces d'or",
+   "it": "Sergio e Domenica alle nozze d'oro",
+   "pt": "Sergio e Domenica em suas bodas de ouro"
+  },
+  {
+   "src": "img/galeria/27/4.jpg",
+   "texto": "Domenica con tres de sus hijas misioneras",
+   "en": "Domenica with three of her missionary daughters",
+   "fr": "Domenica avec trois de ses filles missionnaires",
+   "it": "Domenica con tre delle sue figlie missionarie",
+   "pt": "Domenica com três de suas filhas missionárias"
+  },
+  {
+   "src": "img/galeria/27/5.jpg",
+   "texto": "Sergio y Domenica con sus hijos religiosos",
+   "en": "Sergio and Domenica with their children in religious life",
+   "fr": "Sergio et Domenica avec leurs enfants religieux",
+   "it": "Sergio e Domenica con i figli religiosi",
+   "pt": "Sergio e Domenica com seus filhos religiosos"
+  },
+  {
+   "src": "img/galeria/27/6.jpg",
+   "texto": "Sergio y Domenica frente a su casa",
+   "en": "Sergio and Domenica in front of their house",
+   "fr": "Sergio et Domenica devant leur maison",
+   "it": "Sergio e Domenica davanti a casa",
+   "pt": "Sergio e Domenica em frente à sua casa"
+  },
+  {
+   "src": "img/galeria/27/7.jpg",
+   "texto": "Sergio y Domenica con su familia (Módena, 1963)",
+   "en": "Sergio and Domenica with their family (Modena, 1963)",
+   "fr": "Sergio et Domenica avec leur famille (Modène, 1963)",
+   "it": "Sergio e Domenica con la famiglia (Modena, 1963)",
+   "pt": "Sergio e Domenica com a família (Módena, 1963)"
+  },
+  {
+   "src": "img/galeria/27/8.jpg",
+   "texto": "Sergio y Domenica con su familia",
+   "en": "Sergio and Domenica with their family",
+   "fr": "Sergio et Domenica avec leur famille",
+   "it": "Sergio e Domenica con la famiglia",
+   "pt": "Sergio e Domenica com a família"
+  },
+  {
+   "src": "img/galeria/27/9.jpg",
+   "texto": "Sergio y Domenica con sus hijas casadas",
+   "en": "Sergio and Domenica with their married daughters",
+   "fr": "Sergio et Domenica avec leurs filles mariées",
+   "it": "Sergio e Domenica con le figlie sposate",
+   "pt": "Sergio e Domenica com as filhas casadas"
+  },
+  {
+   "src": "img/galeria/27/10.jpg",
+   "texto": "Los esposos Bernardini",
+   "en": "The Bernardini couple",
+   "fr": "Les époux Bernardini",
+   "it": "I coniugi Bernardini",
+   "pt": "O casal Bernardini"
+  },
+  {
+   "src": "img/galeria/27/11.jpg",
+   "texto": "Domenica con sus hijas",
+   "en": "Domenica with her daughters",
+   "fr": "Domenica avec ses filles",
+   "it": "Domenica con le figlie",
+   "pt": "Domenica com as filhas"
+  },
+  {
+   "src": "img/galeria/27/12.jpg",
+   "texto": "Domenica y Sergio en un almuerzo familiar al aire libre",
+   "en": "Domenica and Sergio at a family picnic",
+   "fr": "Domenica et Sergio lors d'un pique-nique en famille",
+   "it": "Domenica e Sergio a un picnic in famiglia",
+   "pt": "Domenica e Sergio num piquenique em família"
+  },
+  {
+   "src": "img/galeria/27/13.jpg",
+   "texto": "Sergio y Domenica con una de sus hijas religiosas",
+   "en": "Sergio and Domenica with one of their daughters in religious life",
+   "fr": "Sergio et Domenica avec l'une de leurs filles religieuses",
+   "it": "Sergio e Domenica con una delle figlie religiose",
+   "pt": "Sergio e Domenica com uma de suas filhas religiosas"
   }
  ]
 }
