@@ -600,6 +600,14 @@
     },
     {
       "src": "img/galeria/106/2.jpg",
+      "texto": "Zita de joven",
+      "en": "Zita as a young woman",
+      "fr": "Zita jeune",
+      "it": "Zita da giovane",
+      "pt": "Zita quando jovem"
+    },
+    {
+      "src": "img/galeria/106/3.jpg",
       "texto": "Carlos y Zita",
       "en": "Charles and Zita",
       "fr": "Charles et Zita",
@@ -607,55 +615,7 @@
       "pt": "Carlos e Zita"
     },
     {
-      "src": "img/galeria/106/3.jpg",
-      "texto": "Carlos y Zita en el exilio con siete de sus hijos",
-      "en": "Charles and Zita in exile with seven of their children",
-      "fr": "Charles et Zita en exil avec sept de leurs enfants",
-      "it": "Carlo e Zita in esilio con sette dei loro figli",
-      "pt": "Carlos e Zita no exílio com sete dos seus filhos"
-    },
-    {
       "src": "img/galeria/106/4.jpg",
-      "texto": "Corazones de Carlos y Zita en la capilla de Loreto, abadía de Muri (Suiza)",
-      "en": "Hearts of Charles and Zita in the Loreto Chapel, Muri Abbey (Switzerland)",
-      "fr": "Cœurs de Charles et Zita dans la chapelle de Lorette, abbaye de Muri (Suisse)",
-      "it": "Cuori di Carlo e Zita nella cappella di Loreto, abbazia di Muri (Svizzera)",
-      "pt": "Corações de Carlos e Zita na Capela de Loreto, Abadia de Muri (Suíça)"
-    },
-    {
-      "src": "img/galeria/106/5.jpg",
-      "texto": "Carlos, con uniforme de húsar, junto a Zita",
-      "en": "Charles in hussar uniform beside Zita",
-      "fr": "Charles en uniforme de hussard aux côtés de Zita",
-      "it": "Carlo in uniforme da ussaro accanto a Zita",
-      "pt": "Carlos com uniforme de hussardo ao lado de Zita"
-    },
-    {
-      "src": "img/galeria/106/6.jpg",
-      "texto": "Carlos y Zita con el príncipe heredero Otto y tres de sus hijos (pintura)",
-      "en": "Charles and Zita with Crown Prince Otto and three of their children (painting)",
-      "fr": "Charles et Zita avec le prince héritier Otto et trois de leurs enfants (peinture)",
-      "it": "Carlo e Zita con il principe ereditario Otto e tre dei loro figli (dipinto)",
-      "pt": "Carlos e Zita com o príncipe herdeiro Otto e três dos seus filhos (pintura)"
-    },
-    {
-      "src": "img/galeria/106/7.jpg",
-      "texto": "Boda de Carlos y Zita en Schwarzau (1911)",
-      "en": "Wedding of Charles and Zita at Schwarzau (1911)",
-      "fr": "Mariage de Charles et Zita à Schwarzau (1911)",
-      "it": "Matrimonio di Carlo e Zita a Schwarzau (1911)",
-      "pt": "Casamento de Carlos e Zita em Schwarzau (1911)"
-    },
-    {
-      "src": "img/galeria/106/8.jpg",
-      "texto": "La emperatriz Zita",
-      "en": "Empress Zita",
-      "fr": "L'impératrice Zita",
-      "it": "L'imperatrice Zita",
-      "pt": "A imperatriz Zita"
-    },
-    {
-      "src": "img/galeria/106/9.jpg",
       "texto": "Retrato de Carlos y Zita",
       "en": "Portrait of Charles and Zita",
       "fr": "Portrait de Charles et Zita",
@@ -663,7 +623,31 @@
       "pt": "Retrato de Carlos e Zita"
     },
     {
-      "src": "img/galeria/106/10.jpg",
+      "src": "img/galeria/106/5.jpg",
+      "texto": "Boda de Carlos y Zita en Schwarzau (1911)",
+      "en": "Wedding of Charles and Zita at Schwarzau (1911)",
+      "fr": "Mariage de Charles et Zita à Schwarzau (1911)",
+      "it": "Matrimonio di Carlo e Zita a Schwarzau (1911)",
+      "pt": "Casamento de Carlos e Zita em Schwarzau (1911)"
+    },
+    {
+      "src": "img/galeria/106/6.jpg",
+      "texto": "Carlos, con uniforme de húsar, junto a Zita",
+      "en": "Charles in hussar uniform beside Zita",
+      "fr": "Charles en uniforme de hussard aux côtés de Zita",
+      "it": "Carlo in uniforme da ussaro accanto a Zita",
+      "pt": "Carlos com uniforme de hussardo ao lado de Zita"
+    },
+    {
+      "src": "img/galeria/106/7.jpg",
+      "texto": "Carlos y Zita con el príncipe heredero Otto y tres de sus hijos (pintura)",
+      "en": "Charles and Zita with Crown Prince Otto and three of their children (painting)",
+      "fr": "Charles et Zita avec le prince héritier Otto et trois de leurs enfants (peinture)",
+      "it": "Carlo e Zita con il principe ereditario Otto e tre dei loro figli (dipinto)",
+      "pt": "Carlos e Zita com o príncipe herdeiro Otto e três dos seus filhos (pintura)"
+    },
+    {
+      "src": "img/galeria/106/8.jpg",
       "texto": "Zita de Borbón-Parma",
       "en": "Zita of Bourbon-Parma",
       "fr": "Zita de Bourbon-Parme",
@@ -671,12 +655,28 @@
       "pt": "Zita de Bourbon-Parma"
     },
     {
+      "src": "img/galeria/106/9.jpg",
+      "texto": "Carlos y Zita en el exilio con siete de sus hijos",
+      "en": "Charles and Zita in exile with seven of their children",
+      "fr": "Charles et Zita en exil avec sept de leurs enfants",
+      "it": "Carlo e Zita in esilio con sette dei loro figli",
+      "pt": "Carlos e Zita no exílio com sete dos seus filhos"
+    },
+    {
+      "src": "img/galeria/106/10.jpg",
+      "texto": "La emperatriz Zita",
+      "en": "Empress Zita",
+      "fr": "L'impératrice Zita",
+      "it": "L'imperatrice Zita",
+      "pt": "A imperatriz Zita"
+    },
+    {
       "src": "img/galeria/106/11.jpg",
-      "texto": "Zita de joven",
-      "en": "Zita as a young woman",
-      "fr": "Zita jeune",
-      "it": "Zita da giovane",
-      "pt": "Zita quando jovem"
+      "texto": "Corazones de Carlos y Zita en la capilla de Loreto, abadía de Muri (Suiza)",
+      "en": "Hearts of Charles and Zita in the Loreto Chapel, Muri Abbey (Switzerland)",
+      "fr": "Cœurs de Charles et Zita dans la chapelle de Lorette, abbaye de Muri (Suisse)",
+      "it": "Cuori di Carlo e Zita nella cappella di Loreto, abbazia di Muri (Svizzera)",
+      "pt": "Corações de Carlos e Zita na Capela de Loreto, Abadia de Muri (Suíça)"
     }
   ],
   "325": [
