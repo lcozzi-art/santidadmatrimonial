@@ -1844,5 +1844,47 @@
       "it": "Santa Caterina di Svezia, figlia di Brigida",
       "pt": "Santa Catarina da Suécia, filha de Brígida"
     }
+  ],
+  "2": [
+    {
+      "src": "img/galeria/2/1.jpg",
+      "texto": "Ícono de Áquila, Priscila y San Pablo",
+      "en": "Icon of Aquila, Priscilla and Saint Paul",
+      "fr": "Icône d’Aquila, Priscille et saint Paul",
+      "it": "Icona di Aquila, Priscilla e San Paolo",
+      "pt": "Ícone de Áquila, Priscila e São Paulo"
+    },
+    {
+      "src": "img/galeria/2/2.jpg",
+      "texto": "Áquila y Priscila con San Pablo",
+      "en": "Aquila and Priscilla with Saint Paul",
+      "fr": "Aquila et Priscille avec saint Paul",
+      "it": "Aquila e Priscilla con San Paolo",
+      "pt": "Áquila e Priscila com São Paulo"
+    },
+    {
+      "src": "img/galeria/2/3.jpg",
+      "texto": "Áquila, Priscila y Apolos",
+      "en": "Aquila, Priscilla and Apollos",
+      "fr": "Aquila, Priscille et Apollos",
+      "it": "Aquila, Priscilla e Apollo",
+      "pt": "Áquila, Priscila e Apolo"
+    },
+    {
+      "src": "img/galeria/2/4.jpg",
+      "texto": "Áquila y Priscila reciben a San Pablo en su taller",
+      "en": "Aquila and Priscilla welcome Saint Paul to their workshop",
+      "fr": "Aquila et Priscille accueillent saint Paul dans leur atelier",
+      "it": "Aquila e Priscilla accolgono San Paolo nella loro bottega",
+      "pt": "Áquila e Priscila recebem São Paulo em sua oficina"
+    },
+    {
+      "src": "img/galeria/2/5.jpg",
+      "texto": "Áquila y Priscila trabajan con San Pablo fabricando tiendas",
+      "en": "Aquila and Priscilla work with Saint Paul making tents",
+      "fr": "Aquila et Priscille fabriquent des tentes avec saint Paul",
+      "it": "Aquila e Priscilla fabbricano tende con San Paolo",
+      "pt": "Áquila e Priscila fabricam tendas com São Paulo"
+    }
   ]
 }
