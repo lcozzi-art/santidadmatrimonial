@@ -1082,5 +1082,63 @@
       "it": "Beatificazione di Hildegard nella cattedrale di Vienna, 2012",
       "pt": "Beatificação de Hildegard na catedral de Viena, 2012"
     }
+  ],
+  "40": [
+    {
+      "src": "img/galeria/40/1.jpg",
+      "texto": "Tomás y Paquita de jóvenes",
+      "en": "Tomás and Paquita as a young couple",
+      "fr": "Tomás et Paquita jeunes",
+      "it": "Tomás e Paquita da giovani",
+      "pt": "Tomás e Paquita quando jovens"
+    },
+    {
+      "src": "img/galeria/40/2.jpg",
+      "texto": "Tomás y Paquita Alvira",
+      "en": "Tomás and Paquita Alvira",
+      "fr": "Tomás et Paquita Alvira",
+      "it": "Tomás e Paquita Alvira",
+      "pt": "Tomás e Paquita Alvira"
+    },
+    {
+      "src": "img/galeria/40/3.jpg",
+      "texto": "Tomás y Paquita con sus nueve hijos",
+      "en": "Tomás and Paquita with their nine children",
+      "fr": "Tomás et Paquita avec leurs neuf enfants",
+      "it": "Tomás e Paquita con i loro nove figli",
+      "pt": "Tomás e Paquita com os seus nove filhos"
+    },
+    {
+      "src": "img/galeria/40/4.jpg",
+      "texto": "Tomás y Paquita en sus bodas de oro, con sus hijos",
+      "en": "Tomás and Paquita on their golden wedding anniversary, with their children",
+      "fr": "Tomás et Paquita à leurs noces d'or, avec leurs enfants",
+      "it": "Tomás e Paquita nelle nozze d'oro, con i figli",
+      "pt": "Tomás e Paquita nas suas bodas de ouro, com os filhos"
+    },
+    {
+      "src": "img/galeria/40/5.jpg",
+      "texto": "Con San Juan Pablo II en Roma, 1985",
+      "en": "With Saint John Paul II in Rome, 1985",
+      "fr": "Avec saint Jean-Paul II à Rome, 1985",
+      "it": "Con San Giovanni Paolo II a Roma, 1985",
+      "pt": "Com São João Paulo II em Roma, 1985"
+    },
+    {
+      "src": "img/galeria/40/6.jpg",
+      "texto": "Estampa con la oración para la devoción privada",
+      "en": "Holy card with the prayer for private devotion",
+      "fr": "Image pieuse avec la prière pour la dévotion privée",
+      "it": "Santino con la preghiera per la devozione privata",
+      "pt": "Santinho com a oração para devoção privada"
+    },
+    {
+      "src": "img/galeria/40/7.jpg",
+      "texto": "Tomás y Paquita en Roma",
+      "en": "Tomás and Paquita in Rome",
+      "fr": "Tomás et Paquita à Rome",
+      "it": "Tomás e Paquita a Roma",
+      "pt": "Tomás e Paquita em Roma"
+    }
   ]
 }
