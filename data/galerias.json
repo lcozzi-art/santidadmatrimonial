@@ -1176,6 +1176,14 @@
     },
     {
       "src": "img/galeria/34/5.jpg",
+      "texto": "Retrato de Cyprien y Daphrose",
+      "en": "Portrait of Cyprien and Daphrose",
+      "fr": "Portrait de Cyprien et Daphrose",
+      "it": "Ritratto di Cyprien e Daphrose",
+      "pt": "Retrato de Cyprien e Daphrose"
+    },
+    {
+      "src": "img/galeria/34/6.jpg",
       "texto": "Cyprien y Daphrose durante una misa",
       "en": "Cyprien and Daphrose during Mass",
       "fr": "Cyprien et Daphrose pendant une messe",
@@ -1183,7 +1191,7 @@
       "pt": "Cyprien e Daphrose durante uma missa"
     },
     {
-      "src": "img/galeria/34/6.jpg",
+      "src": "img/galeria/34/7.jpg",
       "texto": "La familia Rugamba",
       "en": "The Rugamba family",
       "fr": "La famille Rugamba",
@@ -1191,7 +1199,7 @@
       "pt": "A família Rugamba"
     },
     {
-      "src": "img/galeria/34/7.jpg",
+      "src": "img/galeria/34/8.jpg",
       "texto": "Cyprien y Daphrose Rugamba",
       "en": "Cyprien and Daphrose Rugamba",
       "fr": "Cyprien et Daphrose Rugamba",
