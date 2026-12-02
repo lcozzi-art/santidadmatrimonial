@@ -798,23 +798,23 @@
   "10": [
     {
       "src": "img/galeria/10/1.jpg",
-      "texto": "Malcolm y Margarita de jóvenes",
-      "en": "Malcolm and Margaret when young",
-      "fr": "Malcolm et Marguerite jeunes",
-      "it": "Malcolm e Margherita da giovani",
-      "pt": "Malcolm e Margarida jovens"
+      "texto": "Desembarco en Escocia ante el rey Malcolm",
+      "en": "Landing in Scotland before King Malcolm",
+      "fr": "Débarquement en Écosse devant le roi Malcolm",
+      "it": "Lo sbarco in Scozia davanti al re Malcolm",
+      "pt": "Desembarque na Escócia diante do rei Malcolm"
     },
     {
       "src": "img/galeria/10/2.jpg",
-      "texto": "Margarita leyendo junto a Malcolm",
-      "en": "Margaret reading beside Malcolm",
-      "fr": "Marguerite lisant aux côtés de Malcolm",
-      "it": "Margherita che legge accanto a Malcolm",
-      "pt": "Margarida lendo ao lado de Malcolm"
+      "texto": "Margarita lee las Escrituras a Malcolm",
+      "en": "Margaret reads the Scriptures to Malcolm",
+      "fr": "Marguerite lit les Écritures à Malcolm",
+      "it": "Margherita legge le Scritture a Malcolm",
+      "pt": "Margarida lê as Escrituras para Malcolm"
     },
     {
       "src": "img/galeria/10/3.jpg",
-      "texto": "Vitral de santa Margarita",
+      "texto": "Vitral de Santa Margarita",
       "en": "Stained-glass window of Saint Margaret",
       "fr": "Vitrail de sainte Marguerite",
       "it": "Vetrata di santa Margherita",
@@ -838,11 +838,11 @@
     },
     {
       "src": "img/galeria/10/6.jpg",
-      "texto": "Santa Margarita dando de comer a los niños",
-      "en": "Saint Margaret feeding the children",
-      "fr": "Sainte Marguerite donnant à manger aux enfants",
-      "it": "Santa Margherita che dà da mangiare ai bambini",
-      "pt": "Santa Margarida dando de comer às crianças"
+      "texto": "Santa Margarita y sus niños",
+      "en": "Saint Margaret and her children",
+      "fr": "Sainte Marguerite et ses enfants",
+      "it": "Santa Margherita e i suoi bambini",
+      "pt": "Santa Margarida e os seus filhos"
     },
     {
       "src": "img/galeria/10/7.jpg",
@@ -854,11 +854,11 @@
     },
     {
       "src": "img/galeria/10/8.jpg",
-      "texto": "Santa Margarita, reina de Escocia",
-      "en": "Saint Margaret, Queen of Scotland",
-      "fr": "Sainte Marguerite, reine d'Écosse",
-      "it": "Santa Margherita, regina di Scozia",
-      "pt": "Santa Margarida, rainha da Escócia"
+      "texto": "Santa Margarita, la Perla de Escocia",
+      "en": "Saint Margaret, the Pearl of Scotland",
+      "fr": "Sainte Marguerite, la Perle d'Écosse",
+      "it": "Santa Margherita, la Perla di Scozia",
+      "pt": "Santa Margarida, a Pérola da Escócia"
     }
   ]
 }
