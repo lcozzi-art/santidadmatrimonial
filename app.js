@@ -549,12 +549,14 @@
     opciones("f-mes", MESES_LARGOS);
 
     $("episodios").innerHTML = episodios.map(function (ep) {
+      // Each episode links to its couple's ficha (matched by the same YouTube video).
+      ep._ficha = ep.podcastId ? datos.find(function (m) { return m.podcastId === ep.podcastId; }) : null;
       var mini = ytThumb(ep.podcast);
       return '<li class="ep"><div class="foto"><div class="emblema">' + ANILLOS + '</div>' +
         (mini ? '<img src="' + mini + '" alt="" loading="lazy" onerror="this.remove()">' : '') + '</div>' +
         '<div class="ep-body">' + (ep.numero ? '<span class="ep-num">' + t("Episodio {n}", { n: ep.numero }) + '</span>' : '') + '<h3>' + esc(ep.nombre) + '</h3>' + (ep.descripcion ? '<p>' + esc(ep.descripcion) + '</p>' : '') +
         '<div class="ep-links">' + (ep.podcast ? '<a href="' + esc(ep.podcast) + '"' + ytAttr(ep.podcastId) + ' target="_blank" rel="noopener">' + t("Escuchar") + '</a>' : '') +
-        (ep.articulo ? '<a href="' + esc(ep.articulo) + '" target="_blank" rel="noopener">' + t("Leer artículo") + '</a>' : '') + '</div></div></li>';
+        (ep._ficha ? '<a href="#m' + ep._ficha.id + '">' + t("Ver ficha") + '</a>' : '') + '</div></div></li>';
     }).join("");
     // Films: the thumbnail plays the video in place; the couple's name opens its ficha.
     $("lista-peliculas").innerHTML = peliculas.map(function (p) {
