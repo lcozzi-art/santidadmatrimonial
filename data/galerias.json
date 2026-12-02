@@ -1206,5 +1206,103 @@
       "it": "Cyprien e Daphrose Rugamba",
       "pt": "Cyprien e Daphrose Rugamba"
     }
+  ],
+  "37": [
+    {
+      "src": "img/galeria/37/1.jpg",
+      "texto": "George durante la Primera Guerra Mundial",
+      "en": "Georges during the First World War",
+      "fr": "Georges pendant la Première Guerre mondiale",
+      "it": "Georges durante la Prima guerra mondiale",
+      "pt": "Georges durante a Primeira Guerra Mundial"
+    },
+    {
+      "src": "img/galeria/37/2.jpg",
+      "texto": "Retrato de Pauline",
+      "en": "Portrait of Pauline",
+      "fr": "Portrait de Pauline",
+      "it": "Ritratto di Pauline",
+      "pt": "Retrato de Pauline"
+    },
+    {
+      "src": "img/galeria/37/3.jpg",
+      "texto": "Casamiento de George y Pauline, 1921",
+      "en": "Wedding of Georges and Pauline, 1921",
+      "fr": "Mariage de Georges et Pauline, 1921",
+      "it": "Matrimonio di Georges e Pauline, 1921",
+      "pt": "Casamento de Georges e Pauline, 1921"
+    },
+    {
+      "src": "img/galeria/37/4.jpg",
+      "texto": "La familia Vanier en la nieve",
+      "en": "The Vanier family in the snow",
+      "fr": "La famille Vanier dans la neige",
+      "it": "La famiglia Vanier sulla neve",
+      "pt": "A família Vanier na neve"
+    },
+    {
+      "src": "img/galeria/37/5.jpg",
+      "texto": "George y Pauline en su despacho",
+      "en": "Georges and Pauline in their office",
+      "fr": "Georges et Pauline dans leur bureau",
+      "it": "Georges e Pauline nel loro studio",
+      "pt": "Georges e Pauline no escritório"
+    },
+    {
+      "src": "img/galeria/37/6.jpg",
+      "texto": "Pauline",
+      "en": "Pauline",
+      "fr": "Pauline",
+      "it": "Pauline",
+      "pt": "Pauline"
+    },
+    {
+      "src": "img/galeria/37/7.jpg",
+      "texto": "George y Pauline",
+      "en": "Georges and Pauline",
+      "fr": "Georges et Pauline",
+      "it": "Georges e Pauline",
+      "pt": "Georges e Pauline"
+    },
+    {
+      "src": "img/galeria/37/8.jpg",
+      "texto": "George con la reina Isabel II",
+      "en": "Georges with Queen Elizabeth II",
+      "fr": "Georges avec la reine Elizabeth II",
+      "it": "Georges con la regina Elisabetta II",
+      "pt": "Georges com a rainha Isabel II"
+    },
+    {
+      "src": "img/galeria/37/9.jpg",
+      "texto": "George y Pauline, foto dedicada de 1963",
+      "en": "Georges and Pauline, signed photo from 1963",
+      "fr": "Georges et Pauline, photo dédicacée de 1963",
+      "it": "Georges e Pauline, foto con dedica del 1963",
+      "pt": "Georges e Pauline, foto autografada de 1963"
+    },
+    {
+      "src": "img/galeria/37/10.jpg",
+      "texto": "George y Pauline en el jardín",
+      "en": "Georges and Pauline in the garden",
+      "fr": "Georges et Pauline au jardin",
+      "it": "Georges e Pauline in giardino",
+      "pt": "Georges e Pauline no jardim"
+    },
+    {
+      "src": "img/galeria/37/11.jpg",
+      "texto": "George y Pauline en una recepción oficial",
+      "en": "Georges and Pauline at an official reception",
+      "fr": "Georges et Pauline lors d'une réception officielle",
+      "it": "Georges e Pauline a un ricevimento ufficiale",
+      "pt": "Georges e Pauline numa receção oficial"
+    },
+    {
+      "src": "img/galeria/37/12.jpg",
+      "texto": "Pauline en El Arca, fundada por su hijo Jean",
+      "en": "Pauline at L'Arche, founded by her son Jean",
+      "fr": "Pauline à L'Arche, fondée par son fils Jean",
+      "it": "Pauline a L'Arche, fondata dal figlio Jean",
+      "pt": "Pauline na L'Arche, fundada pelo seu filho Jean"
+    }
   ]
 }
