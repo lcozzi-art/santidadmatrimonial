@@ -1878,5 +1878,71 @@
       "it": "Aquila e Priscilla fabbricano tende con San Paolo",
       "pt": "Áquila e Priscila fabricam tendas com São Paulo"
     }
+  ],
+  "30": [
+    {
+      "src": "img/galeria/30/1.jpg",
+      "texto": "Arístides en una conferencia",
+      "en": "Arístides giving a lecture",
+      "fr": "Arístides lors d’une conférence",
+      "it": "Arístides durante una conferenza",
+      "pt": "Arístides em uma conferência"
+    },
+    {
+      "src": "img/galeria/30/2.jpg",
+      "texto": "Arístides, canciller de Venezuela, de visita en los Países Bajos (1972)",
+      "en": "Arístides, Foreign Minister of Venezuela, visiting the Netherlands (1972)",
+      "fr": "Arístides, ministre des Affaires étrangères du Venezuela, en visite aux Pays-Bas (1972)",
+      "it": "Arístides, ministro degli Esteri del Venezuela, in visita nei Paesi Bassi (1972)",
+      "pt": "Arístides, chanceler da Venezuela, em visita aos Países Baixos (1972)"
+    },
+    {
+      "src": "img/galeria/30/3.jpg",
+      "texto": "Retrato de Arístides",
+      "en": "Portrait of Arístides",
+      "fr": "Portrait d’Arístides",
+      "it": "Ritratto di Arístides",
+      "pt": "Retrato de Arístides"
+    },
+    {
+      "src": "img/galeria/30/4.jpg",
+      "texto": "Arístides representando a Venezuela en una asamblea internacional",
+      "en": "Arístides representing Venezuela at an international assembly",
+      "fr": "Arístides représentant le Venezuela lors d’une assemblée internationale",
+      "it": "Arístides rappresenta il Venezuela in un’assemblea internazionale",
+      "pt": "Arístides representando a Venezuela em uma assembleia internacional"
+    },
+    {
+      "src": "img/galeria/30/5.jpg",
+      "texto": "Portada de Prensa Libre (Guatemala) del 19 de enero de 1986, que anuncia la muerte de los Calvani en un accidente aéreo",
+      "en": "Front page of Prensa Libre (Guatemala), 19 January 1986, reporting the Calvanis’ death in a plane crash",
+      "fr": "Une de Prensa Libre (Guatemala) du 19 janvier 1986, annonçant la mort des Calvani dans un accident d’avion",
+      "it": "Prima pagina di Prensa Libre (Guatemala) del 19 gennaio 1986, che annuncia la morte dei Calvani in un incidente aereo",
+      "pt": "Capa do Prensa Libre (Guatemala) de 19 de janeiro de 1986, anunciando a morte dos Calvani em um acidente aéreo"
+    },
+    {
+      "src": "img/galeria/30/6.jpg",
+      "texto": "Arístides y Adela con sus hijos",
+      "en": "Arístides and Adela with their children",
+      "fr": "Arístides et Adela avec leurs enfants",
+      "it": "Arístides e Adela con i loro figli",
+      "pt": "Arístides e Adela com seus filhos"
+    },
+    {
+      "src": "img/galeria/30/7.jpg",
+      "texto": "Arístides recibido en el aeropuerto de Schiphol (Ámsterdam) por el secretario de Estado Westerterp",
+      "en": "Arístides welcomed at Schiphol Airport (Amsterdam) by State Secretary Westerterp",
+      "fr": "Arístides accueilli à l’aéroport de Schiphol (Amsterdam) par le secrétaire d’État Westerterp",
+      "it": "Arístides accolto all’aeroporto di Schiphol (Amsterdam) dal segretario di Stato Westerterp",
+      "pt": "Arístides recebido no aeroporto de Schiphol (Amsterdã) pelo secretário de Estado Westerterp"
+    },
+    {
+      "src": "img/galeria/30/8.jpg",
+      "texto": "Arístides hablando ante una multitud",
+      "en": "Arístides addressing a crowd",
+      "fr": "Arístides s’adressant à la foule",
+      "it": "Arístides parla davanti a una folla",
+      "pt": "Arístides falando diante de uma multidão"
+    }
   ]
 }
