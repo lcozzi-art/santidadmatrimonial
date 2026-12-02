@@ -1502,27 +1502,27 @@
     },
     {
       "src": "img/galeria/36/7.jpg",
-      "texto": "Gwen con la Madre Teresa, en un dibujo",
-      "en": "Gwen with Mother Teresa, in a drawing",
-      "fr": "Gwen avec Mère Teresa, dans un dessin",
-      "it": "Gwen con Madre Teresa, in un disegno",
-      "pt": "Gwen com Madre Teresa, num desenho"
+      "texto": "Gwen con la Madre Teresa",
+      "en": "Gwen with Mother Teresa",
+      "fr": "Gwen avec Mère Teresa",
+      "it": "Gwen con Madre Teresa",
+      "pt": "Gwen com Madre Teresa"
     },
     {
       "src": "img/galeria/36/8.jpg",
-      "texto": "Jerry en uno de sus primeros programas de televisión, con la Madre Angélica",
-      "en": "Jerry in one of his first television programs, with Mother Angelica",
-      "fr": "Jerry dans l'une de ses premières émissions de télévision, avec Mère Angelica",
-      "it": "Jerry in uno dei suoi primi programmi televisivi, con Madre Angelica",
-      "pt": "Jerry num dos seus primeiros programas de televisão, com Madre Angélica"
+      "texto": "Jerry en uno de sus primeros programas de televisión, con la Madre Angélica, fundadora de EWTN",
+      "en": "Jerry in one of his first television programs, with Mother Angelica, founder of EWTN",
+      "fr": "Jerry dans l'une de ses premières émissions de télévision, avec Mère Angelica, fondatrice d'EWTN",
+      "it": "Jerry in uno dei suoi primi programmi televisivi, con Madre Angelica, fondatrice di EWTN",
+      "pt": "Jerry num dos seus primeiros programas de televisão, com Madre Angélica, fundadora da EWTN"
     },
     {
       "src": "img/galeria/36/9.jpg",
-      "texto": "El Catecismo familiar del Apostolado, en video",
-      "en": "The Apostolate's Family Catechism on video",
-      "fr": "Le Catéchisme familial de l'Apostolat, en vidéo",
-      "it": "Il Catechismo familiare dell'Apostolato, in video",
-      "pt": "O Catecismo familiar do Apostolado, em vídeo"
+      "texto": "El Catecismo del Apostolado Familiar, publicado en video",
+      "en": "The Apostolate's Family Catechism, released on video",
+      "fr": "Le Catéchisme de l'Apostolat familial, publié en vidéo",
+      "it": "Il Catechismo dell'Apostolato familiare, pubblicato in video",
+      "pt": "O Catecismo do Apostolado Familiar, publicado em vídeo"
     },
     {
       "src": "img/galeria/36/10.jpg",
@@ -1542,11 +1542,11 @@
     },
     {
       "src": "img/galeria/36/12.jpg",
-      "texto": "Los Coniker entregan a San Juan Pablo II un cuadro de la Virgen de Guadalupe",
-      "en": "The Conikers present Saint John Paul II with a picture of Our Lady of Guadalupe",
-      "fr": "Les Coniker offrent à saint Jean-Paul II un tableau de Notre-Dame de Guadalupe",
-      "it": "I Coniker consegnano a San Giovanni Paolo II un quadro della Madonna di Guadalupe",
-      "pt": "Os Coniker entregam a São João Paulo II um quadro de Nossa Senhora de Guadalupe"
+      "texto": "Los Coniker entregan a San Juan Pablo II un cuadro de la Virgen, en uno de sus muchos encuentros",
+      "en": "The Conikers present Saint John Paul II with a picture of Our Lady, at one of their many meetings",
+      "fr": "Les Coniker offrent à saint Jean-Paul II un tableau de la Vierge, lors de l'une de leurs nombreuses rencontres",
+      "it": "I Coniker consegnano a San Giovanni Paolo II un quadro della Madonna, in uno dei loro numerosi incontri",
+      "pt": "Os Coniker entregam a São João Paulo II um quadro de Nossa Senhora, num dos seus muitos encontros"
     },
     {
       "src": "img/galeria/36/13.jpg",
