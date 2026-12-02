@@ -1556,5 +1556,63 @@
       "it": "Gwen e Jerry Coniker",
       "pt": "Gwen e Jerry Coniker"
     }
+  ],
+  "26": [
+    {
+      "src": "img/galeria/26/1.jpg",
+      "texto": "Euphemia, la sobrina que Pierre y Juliette criaron como hija",
+      "en": "Euphemia, the niece Pierre and Juliette raised as their daughter",
+      "fr": "Euphémie, la nièce que Pierre et Juliette ont élevée comme leur fille",
+      "it": "Euphemia, la nipote che Pierre e Juliette crebbero come una figlia",
+      "pt": "Euphemia, a sobrinha que Pierre e Juliette criaram como filha"
+    },
+    {
+      "src": "img/galeria/26/2.jpg",
+      "texto": "Juliette Noel",
+      "en": "Juliette Noel",
+      "fr": "Juliette Noël",
+      "it": "Juliette Noël",
+      "pt": "Juliette Noël"
+    },
+    {
+      "src": "img/galeria/26/3.jpg",
+      "texto": "Pierre Toussaint en sus últimos años",
+      "en": "Pierre Toussaint in his later years",
+      "fr": "Pierre Toussaint dans ses dernières années",
+      "it": "Pierre Toussaint negli ultimi anni",
+      "pt": "Pierre Toussaint nos seus últimos anos"
+    },
+    {
+      "src": "img/galeria/26/4.jpg",
+      "texto": "Homenaje a Pierre Toussaint en la catedral de San Patricio de Nueva York",
+      "en": "Tribute to Pierre Toussaint at St. Patrick's Cathedral in New York",
+      "fr": "Hommage à Pierre Toussaint dans la cathédrale Saint-Patrick de New York",
+      "it": "Omaggio a Pierre Toussaint nella cattedrale di San Patrizio a New York",
+      "pt": "Homenagem a Pierre Toussaint na catedral de São Patrício de Nova Iorque"
+    },
+    {
+      "src": "img/galeria/26/5.jpg",
+      "texto": "Medalla de la Arquidiócesis de Nueva York con la imagen de Pierre Toussaint",
+      "en": "Archdiocese of New York medal bearing the image of Pierre Toussaint",
+      "fr": "Médaille de l'archidiocèse de New York à l'effigie de Pierre Toussaint",
+      "it": "Medaglia dell'Arcidiocesi di New York con l'effigie di Pierre Toussaint",
+      "pt": "Medalha da Arquidiocese de Nova Iorque com a imagem de Pierre Toussaint"
+    },
+    {
+      "src": "img/galeria/26/6.jpg",
+      "texto": "Pierre Toussaint en oración",
+      "en": "Pierre Toussaint in prayer",
+      "fr": "Pierre Toussaint en prière",
+      "it": "Pierre Toussaint in preghiera",
+      "pt": "Pierre Toussaint em oração"
+    },
+    {
+      "src": "img/galeria/26/7.jpg",
+      "texto": "Retrato de Pierre Toussaint",
+      "en": "Portrait of Pierre Toussaint",
+      "fr": "Portrait de Pierre Toussaint",
+      "it": "Ritratto di Pierre Toussaint",
+      "pt": "Retrato de Pierre Toussaint"
+    }
   ]
 }
