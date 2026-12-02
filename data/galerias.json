@@ -1720,5 +1720,71 @@
       "it": "Giovanni Paolo II in preghiera davanti alla tomba dell'amico Jérôme",
       "pt": "João Paulo II rezando diante do túmulo do seu amigo Jérôme"
     }
+  ],
+  "20": [
+    {
+      "src": "img/galeria/20/1.jpg",
+      "texto": "Carlo Tancredi con uniforme de la época napoleónica",
+      "en": "Carlo Tancredi in a Napoleonic-era uniform",
+      "fr": "Carlo Tancredi en uniforme de l’époque napoléonienne",
+      "it": "Carlo Tancredi in uniforme di epoca napoleonica",
+      "pt": "Carlo Tancredi com uniforme da época napoleônica"
+    },
+    {
+      "src": "img/galeria/20/2.jpg",
+      "texto": "Retrato de Carlo Tancredi",
+      "en": "Portrait of Carlo Tancredi",
+      "fr": "Portrait de Carlo Tancredi",
+      "it": "Ritratto di Carlo Tancredi",
+      "pt": "Retrato de Carlo Tancredi"
+    },
+    {
+      "src": "img/galeria/20/3.jpg",
+      "texto": "Retrato de Giulia",
+      "en": "Portrait of Giulia",
+      "fr": "Portrait de Giulia",
+      "it": "Ritratto di Giulia",
+      "pt": "Retrato de Giulia"
+    },
+    {
+      "src": "img/galeria/20/4.jpg",
+      "texto": "Giulia (Juliette Colbert) de joven",
+      "en": "Giulia (Juliette Colbert) as a young woman",
+      "fr": "Giulia (Juliette Colbert) jeune",
+      "it": "Giulia (Juliette Colbert) da giovane",
+      "pt": "Giulia (Juliette Colbert) quando jovem"
+    },
+    {
+      "src": "img/galeria/20/5.jpg",
+      "texto": "El marqués de Barolo",
+      "en": "The Marquis of Barolo",
+      "fr": "Le marquis de Barolo",
+      "it": "Il marchese di Barolo",
+      "pt": "O marquês de Barolo"
+    },
+    {
+      "src": "img/galeria/20/6.jpg",
+      "texto": "La marquesa de Barolo",
+      "en": "The Marchioness of Barolo",
+      "fr": "La marquise de Barolo",
+      "it": "La marchesa di Barolo",
+      "pt": "A marquesa de Barolo"
+    },
+    {
+      "src": "img/galeria/20/7.jpg",
+      "texto": "Giulia y Carlo Tancredi",
+      "en": "Giulia and Carlo Tancredi",
+      "fr": "Giulia et Carlo Tancredi",
+      "it": "Giulia e Carlo Tancredi",
+      "pt": "Giulia e Carlo Tancredi"
+    },
+    {
+      "src": "img/galeria/20/8.jpg",
+      "texto": "Carlo Tancredi y Giulia con los niños pobres",
+      "en": "Carlo Tancredi and Giulia with poor children",
+      "fr": "Carlo Tancredi et Giulia avec des enfants pauvres",
+      "it": "Carlo Tancredi e Giulia con i bambini poveri",
+      "pt": "Carlo Tancredi e Giulia com as crianças pobres"
+    }
   ]
 }
