@@ -1948,54 +1948,14 @@
   "31": [
     {
       "src": "img/galeria/31/1.jpg",
-      "texto": "La familia Pedreira de Castro en 1883",
-      "en": "The Pedreira de Castro family in 1883",
-      "fr": "La famille Pedreira de Castro en 1883",
-      "it": "La famiglia Pedreira de Castro nel 1883",
-      "pt": "A família Pedreira de Castro em 1883"
+      "texto": "Zélia a los 19 años",
+      "en": "Zélia at age 19",
+      "fr": "Zélia à 19 ans",
+      "it": "Zélia a 19 anni",
+      "pt": "Zélia aos 19 anos"
     },
     {
       "src": "img/galeria/31/2.jpg",
-      "texto": "Retrato de Zélia",
-      "en": "Portrait of Zélia",
-      "fr": "Portrait de Zélia",
-      "it": "Ritratto di Zélia",
-      "pt": "Retrato de Zélia"
-    },
-    {
-      "src": "img/galeria/31/3.jpg",
-      "texto": "Jerônimo y Zélia con sus hijos",
-      "en": "Jerônimo and Zélia with their children",
-      "fr": "Jerônimo et Zélia avec leurs enfants",
-      "it": "Jerônimo e Zélia con i loro figli",
-      "pt": "Jerônimo e Zélia com seus filhos"
-    },
-    {
-      "src": "img/galeria/31/4.jpg",
-      "texto": "Zélia a los 30 años",
-      "en": "Zélia at age 30",
-      "fr": "Zélia à 30 ans",
-      "it": "Zélia a 30 anni",
-      "pt": "Zélia aos 30 anos"
-    },
-    {
-      "src": "img/galeria/31/5.jpg",
-      "texto": "Zélia con el hábito religioso y Jerônimo en sus últimos años",
-      "en": "Zélia in religious habit and Jerônimo in his final years",
-      "fr": "Zélia en habit religieux et Jerônimo dans ses dernières années",
-      "it": "Zélia con l’abito religioso e Jerônimo negli ultimi anni",
-      "pt": "Zélia com o hábito religioso e Jerônimo em seus últimos anos"
-    },
-    {
-      "src": "img/galeria/31/6.jpg",
-      "texto": "Ocho hijos religiosos de Zélia, reunidos en enero de 1933 en el monasterio del Buen Pastor, Río de Janeiro",
-      "en": "Eight of Zélia’s children in religious life, gathered in January 1933 at the Good Shepherd monastery, Rio de Janeiro",
-      "fr": "Huit enfants religieux de Zélia, réunis en janvier 1933 au monastère du Bon Pasteur, Rio de Janeiro",
-      "it": "Otto figli religiosi di Zélia, riuniti nel gennaio 1933 nel monastero del Buon Pastore, Rio de Janeiro",
-      "pt": "Oito filhos religiosos de Zélia, reunidos em janeiro de 1933 no mosteiro do Bom Pastor, Rio de Janeiro"
-    },
-    {
-      "src": "img/galeria/31/7.jpg",
       "texto": "Jerônimo y Zélia",
       "en": "Jerônimo and Zélia",
       "fr": "Jerônimo et Zélia",
@@ -2003,7 +1963,15 @@
       "pt": "Jerônimo e Zélia"
     },
     {
-      "src": "img/galeria/31/8.jpg",
+      "src": "img/galeria/31/3.jpg",
+      "texto": "Retrato de Zélia",
+      "en": "Portrait of Zélia",
+      "fr": "Portrait de Zélia",
+      "it": "Ritratto di Zélia",
+      "pt": "Retrato de Zélia"
+    },
+    {
+      "src": "img/galeria/31/4.jpg",
       "texto": "La familia en 1883 (versión en sepia)",
       "en": "The family in 1883 (sepia version)",
       "fr": "La famille en 1883 (version sépia)",
@@ -2011,12 +1979,36 @@
       "pt": "A família em 1883 (versão em sépia)"
     },
     {
-      "src": "img/galeria/31/9.jpg",
-      "texto": "Zélia a los 19 años",
-      "en": "Zélia at age 19",
-      "fr": "Zélia à 19 ans",
-      "it": "Zélia a 19 anni",
-      "pt": "Zélia aos 19 anos"
+      "src": "img/galeria/31/5.jpg",
+      "texto": "Zélia a los 30 años",
+      "en": "Zélia at age 30",
+      "fr": "Zélia à 30 ans",
+      "it": "Zélia a 30 anni",
+      "pt": "Zélia aos 30 anos"
+    },
+    {
+      "src": "img/galeria/31/6.jpg",
+      "texto": "Jerônimo y Zélia con sus hijos",
+      "en": "Jerônimo and Zélia with their children",
+      "fr": "Jerônimo et Zélia avec leurs enfants",
+      "it": "Jerônimo e Zélia con i loro figli",
+      "pt": "Jerônimo e Zélia com seus filhos"
+    },
+    {
+      "src": "img/galeria/31/7.jpg",
+      "texto": "Zélia con el hábito religioso y Jerônimo en sus últimos años",
+      "en": "Zélia in religious habit and Jerônimo in his final years",
+      "fr": "Zélia en habit religieux et Jerônimo dans ses dernières années",
+      "it": "Zélia con l’abito religioso e Jerônimo negli ultimi anni",
+      "pt": "Zélia com o hábito religioso e Jerônimo em seus últimos anos"
+    },
+    {
+      "src": "img/galeria/31/8.jpg",
+      "texto": "Ocho hijos religiosos de Zélia, reunidos en enero de 1933 en el monasterio del Buen Pastor, Río de Janeiro",
+      "en": "Eight of Zélia’s children in religious life, gathered in January 1933 at the Good Shepherd monastery, Rio de Janeiro",
+      "fr": "Huit enfants religieux de Zélia, réunis en janvier 1933 au monastère du Bon Pasteur, Rio de Janeiro",
+      "it": "Otto figli religiosi di Zélia, riuniti nel gennaio 1933 nel monastero del Buon Pastore, Rio de Janeiro",
+      "pt": "Oito filhos religiosos de Zélia, reunidos em janeiro de 1933 no mosteiro do Bom Pastor, Rio de Janeiro"
     }
   ]
 }
