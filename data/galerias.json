@@ -922,62 +922,14 @@
   "13": [
     {
       "src": "img/galeria/13/1.jpg",
-      "texto": "Tomás Moro preso en la Torre de Londres, visitado por su esposa y su hija",
-      "en": "Thomas More imprisoned in the Tower of London, visited by his wife and daughter",
-      "fr": "Thomas More emprisonné à la Tour de Londres, visité par sa femme et sa fille",
-      "it": "Tommaso Moro prigioniero nella Torre di Londra, visitato dalla moglie e dalla figlia",
-      "pt": "Tomás Morus preso na Torre de Londres, visitado pela esposa e pela filha"
+      "texto": "Retrato de Tomás Moro",
+      "en": "Portrait of Thomas More",
+      "fr": "Portrait de Thomas More",
+      "it": "Ritratto di Tommaso Moro",
+      "pt": "Retrato de Tomás Morus"
     },
     {
       "src": "img/galeria/13/2.jpg",
-      "texto": "Su hija Margaret lo despide camino al cadalso",
-      "en": "His daughter Margaret bids him farewell on the way to the scaffold",
-      "fr": "Sa fille Margaret lui fait ses adieux sur le chemin de l'échafaud",
-      "it": "La figlia Margaret lo saluta mentre va al patibolo",
-      "pt": "A filha Margaret despede-se dele a caminho do cadafalso"
-    },
-    {
-      "src": "img/galeria/13/3.jpg",
-      "texto": "Despedida de Tomás Moro y su hija Margaret",
-      "en": "Farewell between Thomas More and his daughter Margaret",
-      "fr": "Adieux de Thomas More et de sa fille Margaret",
-      "it": "L'addio tra Tommaso Moro e la figlia Margaret",
-      "pt": "Despedida de Tomás Morus e sua filha Margaret"
-    },
-    {
-      "src": "img/galeria/13/4.jpg",
-      "texto": "El último abrazo de Margaret a su padre (grabado de Henry Marriott Paget)",
-      "en": "Margaret's last embrace of her father (engraving by Henry Marriott Paget)",
-      "fr": "La dernière étreinte de Margaret à son père (gravure de Henry Marriott Paget)",
-      "it": "L'ultimo abbraccio di Margaret al padre (incisione di Henry Marriott Paget)",
-      "pt": "O último abraço de Margaret ao pai (gravura de Henry Marriott Paget)"
-    },
-    {
-      "src": "img/galeria/13/5.jpg",
-      "texto": "La familia de Tomás Moro tras su martirio (6 de julio de 1535)",
-      "en": "Thomas More's family after his martyrdom (6 July 1535)",
-      "fr": "La famille de Thomas More après son martyre (6 juillet 1535)",
-      "it": "La famiglia di Tommaso Moro dopo il suo martirio (6 luglio 1535)",
-      "pt": "A família de Tomás Morus após o seu martírio (6 de julho de 1535)"
-    },
-    {
-      "src": "img/galeria/13/6.jpg",
-      "texto": "Tomás Moro ante el cardenal Wolsey en el Parlamento",
-      "en": "Thomas More before Cardinal Wolsey in Parliament",
-      "fr": "Thomas More devant le cardinal Wolsey au Parlement",
-      "it": "Tommaso Moro davanti al cardinale Wolsey in Parlamento",
-      "pt": "Tomás Morus diante do cardeal Wolsey no Parlamento"
-    },
-    {
-      "src": "img/galeria/13/7.jpg",
-      "texto": "Tomás Moro y su familia",
-      "en": "Thomas More and his family",
-      "fr": "Thomas More et sa famille",
-      "it": "Tommaso Moro e la sua famiglia",
-      "pt": "Tomás Morus e a sua família"
-    },
-    {
-      "src": "img/galeria/13/8.jpg",
       "texto": "Tomás Moro escribiendo de noche",
       "en": "Thomas More writing at night",
       "fr": "Thomas More écrivant la nuit",
@@ -985,12 +937,52 @@
       "pt": "Tomás Morus escrevendo à noite"
     },
     {
-      "src": "img/galeria/13/9.jpg",
-      "texto": "Retrato de Tomás Moro",
-      "en": "Portrait of Thomas More",
-      "fr": "Portrait de Thomas More",
-      "it": "Ritratto di Tommaso Moro",
-      "pt": "Retrato de Tomás Morus"
+      "src": "img/galeria/13/3.jpg",
+      "texto": "Tomás Moro y su familia",
+      "en": "Thomas More and his family",
+      "fr": "Thomas More et sa famille",
+      "it": "Tommaso Moro e la sua famiglia",
+      "pt": "Tomás Morus e a sua família"
+    },
+    {
+      "src": "img/galeria/13/4.jpg",
+      "texto": "Tomás Moro ante el cardenal Wolsey en el Parlamento",
+      "en": "Thomas More before Cardinal Wolsey in Parliament",
+      "fr": "Thomas More devant le cardinal Wolsey au Parlement",
+      "it": "Tommaso Moro davanti al cardinale Wolsey in Parlamento",
+      "pt": "Tomás Morus diante do cardeal Wolsey no Parlamento"
+    },
+    {
+      "src": "img/galeria/13/5.jpg",
+      "texto": "Tomás Moro preso en la Torre de Londres, visitado por su esposa y su hija",
+      "en": "Thomas More imprisoned in the Tower of London, visited by his wife and daughter",
+      "fr": "Thomas More emprisonné à la Tour de Londres, visité par sa femme et sa fille",
+      "it": "Tommaso Moro prigioniero nella Torre di Londra, visitato dalla moglie e dalla figlia",
+      "pt": "Tomás Morus preso na Torre de Londres, visitado pela esposa e pela filha"
+    },
+    {
+      "src": "img/galeria/13/6.jpg",
+      "texto": "Despedida de Tomás Moro y su hija Margaret",
+      "en": "Farewell between Thomas More and his daughter Margaret",
+      "fr": "Adieux de Thomas More et de sa fille Margaret",
+      "it": "L'addio tra Tommaso Moro e la figlia Margaret",
+      "pt": "Despedida de Tomás Morus e sua filha Margaret"
+    },
+    {
+      "src": "img/galeria/13/7.jpg",
+      "texto": "Su hija Margaret lo despide camino al cadalso",
+      "en": "His daughter Margaret bids him farewell on the way to the scaffold",
+      "fr": "Sa fille Margaret lui fait ses adieux sur le chemin de l'échafaud",
+      "it": "La figlia Margaret lo saluta mentre va al patibolo",
+      "pt": "A filha Margaret despede-se dele a caminho do cadafalso"
+    },
+    {
+      "src": "img/galeria/13/8.jpg",
+      "texto": "El último abrazo de Margaret a su padre (grabado de Henry Marriott Paget)",
+      "en": "Margaret's last embrace of her father (engraving by Henry Marriott Paget)",
+      "fr": "La dernière étreinte de Margaret à son père (gravure de Henry Marriott Paget)",
+      "it": "L'ultimo abbraccio di Margaret al padre (incisione di Henry Marriott Paget)",
+      "pt": "O último abraço de Margaret ao pai (gravura de Henry Marriott Paget)"
     }
   ]
 }
