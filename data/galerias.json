@@ -1856,14 +1856,6 @@
     },
     {
       "src": "img/galeria/2/2.jpg",
-      "texto": "Áquila y Priscila con San Pablo",
-      "en": "Aquila and Priscilla with Saint Paul",
-      "fr": "Aquila et Priscille avec saint Paul",
-      "it": "Aquila e Priscilla con San Paolo",
-      "pt": "Áquila e Priscila com São Paulo"
-    },
-    {
-      "src": "img/galeria/2/3.jpg",
       "texto": "Áquila, Priscila y Apolos",
       "en": "Aquila, Priscilla and Apollos",
       "fr": "Aquila, Priscille et Apollos",
@@ -1871,7 +1863,7 @@
       "pt": "Áquila, Priscila e Apolo"
     },
     {
-      "src": "img/galeria/2/4.jpg",
+      "src": "img/galeria/2/3.jpg",
       "texto": "Áquila y Priscila reciben a San Pablo en su taller",
       "en": "Aquila and Priscilla welcome Saint Paul to their workshop",
       "fr": "Aquila et Priscille accueillent saint Paul dans leur atelier",
@@ -1879,7 +1871,7 @@
       "pt": "Áquila e Priscila recebem São Paulo em sua oficina"
     },
     {
-      "src": "img/galeria/2/5.jpg",
+      "src": "img/galeria/2/4.jpg",
       "texto": "Áquila y Priscila trabajan con San Pablo fabricando tiendas",
       "en": "Aquila and Priscilla work with Saint Paul making tents",
       "fr": "Aquila et Priscille fabriquent des tentes avec saint Paul",
