@@ -2014,30 +2014,6 @@
   "33": [
     {
       "src": "img/galeria/33/1.jpg",
-      "texto": "El padre Vito y Chiara",
-      "en": "Father Vito and Chiara",
-      "fr": "Le père Vito et Chiara",
-      "it": "Padre Vito e Chiara",
-      "pt": "O padre Vito e Chiara"
-    },
-    {
-      "src": "img/galeria/33/2.jpg",
-      "texto": "Chiara y Enrico en Medjugorje",
-      "en": "Chiara and Enrico in Medjugorje",
-      "fr": "Chiara et Enrico à Medjugorje",
-      "it": "Chiara ed Enrico a Medjugorje",
-      "pt": "Chiara e Enrico em Medjugorje"
-    },
-    {
-      "src": "img/galeria/33/3.jpg",
-      "texto": "Chiara y Enrico en una celebración",
-      "en": "Chiara and Enrico at a celebration",
-      "fr": "Chiara et Enrico lors d’une fête",
-      "it": "Chiara ed Enrico durante una celebrazione",
-      "pt": "Chiara e Enrico em uma celebração"
-    },
-    {
-      "src": "img/galeria/33/4.jpg",
       "texto": "Chiara y Enrico",
       "en": "Chiara and Enrico",
       "fr": "Chiara et Enrico",
@@ -2045,23 +2021,7 @@
       "pt": "Chiara e Enrico"
     },
     {
-      "src": "img/galeria/33/5.jpg",
-      "texto": "Chiara y Enrico el día de su boda",
-      "en": "Chiara and Enrico on their wedding day",
-      "fr": "Chiara et Enrico le jour de leur mariage",
-      "it": "Chiara ed Enrico il giorno del matrimonio",
-      "pt": "Chiara e Enrico no dia do casamento"
-    },
-    {
-      "src": "img/galeria/33/6.jpg",
-      "texto": "Chiara rezando en Medjugorje",
-      "en": "Chiara praying in Medjugorje",
-      "fr": "Chiara en prière à Medjugorje",
-      "it": "Chiara in preghiera a Medjugorje",
-      "pt": "Chiara rezando em Medjugorje"
-    },
-    {
-      "src": "img/galeria/33/7.jpg",
+      "src": "img/galeria/33/2.jpg",
       "texto": "Chiara y Enrico el día de su boda en Asís (2008)",
       "en": "Chiara and Enrico on their wedding day in Assisi (2008)",
       "fr": "Chiara et Enrico le jour de leur mariage à Assise (2008)",
@@ -2069,7 +2029,23 @@
       "pt": "Chiara e Enrico no dia do casamento em Assis (2008)"
     },
     {
-      "src": "img/galeria/33/8.jpg",
+      "src": "img/galeria/33/3.jpg",
+      "texto": "Chiara y Enrico el día de su boda",
+      "en": "Chiara and Enrico on their wedding day",
+      "fr": "Chiara et Enrico le jour de leur mariage",
+      "it": "Chiara ed Enrico il giorno del matrimonio",
+      "pt": "Chiara e Enrico no dia do casamento"
+    },
+    {
+      "src": "img/galeria/33/4.jpg",
+      "texto": "Chiara y Enrico en una celebración",
+      "en": "Chiara and Enrico at a celebration",
+      "fr": "Chiara et Enrico lors d’une fête",
+      "it": "Chiara ed Enrico durante una celebrazione",
+      "pt": "Chiara e Enrico em uma celebração"
+    },
+    {
+      "src": "img/galeria/33/5.jpg",
       "texto": "Chiara con su violín, durante su enfermedad",
       "en": "Chiara with her violin during her illness",
       "fr": "Chiara avec son violon, pendant sa maladie",
@@ -2077,12 +2053,36 @@
       "pt": "Chiara com seu violino, durante a doença"
     },
     {
-      "src": "img/galeria/33/9.jpg",
+      "src": "img/galeria/33/6.jpg",
+      "texto": "El padre Vito y Chiara",
+      "en": "Father Vito and Chiara",
+      "fr": "Le père Vito et Chiara",
+      "it": "Padre Vito e Chiara",
+      "pt": "O padre Vito e Chiara"
+    },
+    {
+      "src": "img/galeria/33/7.jpg",
       "texto": "Chiara y su hijo Francesco",
       "en": "Chiara and her son Francesco",
       "fr": "Chiara et son fils Francesco",
       "it": "Chiara e il figlio Francesco",
       "pt": "Chiara e o filho Francesco"
+    },
+    {
+      "src": "img/galeria/33/8.jpg",
+      "texto": "Chiara y Enrico en Medjugorje",
+      "en": "Chiara and Enrico in Medjugorje",
+      "fr": "Chiara et Enrico à Medjugorje",
+      "it": "Chiara ed Enrico a Medjugorje",
+      "pt": "Chiara e Enrico em Medjugorje"
+    },
+    {
+      "src": "img/galeria/33/9.jpg",
+      "texto": "Chiara rezando en Medjugorje",
+      "en": "Chiara praying in Medjugorje",
+      "fr": "Chiara en prière à Medjugorje",
+      "it": "Chiara in preghiera a Medjugorje",
+      "pt": "Chiara rezando em Medjugorje"
     },
     {
       "src": "img/galeria/33/10.jpg",
