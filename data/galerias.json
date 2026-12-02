@@ -1622,5 +1622,103 @@
       "it": "Omaggio a Pierre Toussaint nella cattedrale di San Patrizio a New York",
       "pt": "Homenagem a Pierre Toussaint na catedral de São Patrício de Nova Iorque"
     }
+  ],
+  "23": [
+    {
+      "src": "img/galeria/23/1.jpg",
+      "texto": "Jérôme en el laboratorio",
+      "en": "Jérôme in the laboratory",
+      "fr": "Jérôme au laboratoire",
+      "it": "Jérôme in laboratorio",
+      "pt": "Jérôme no laboratório"
+    },
+    {
+      "src": "img/galeria/23/2.jpg",
+      "texto": "Jérôme, investigador en genética",
+      "en": "Jérôme, genetics researcher",
+      "fr": "Jérôme, chercheur en génétique",
+      "it": "Jérôme, ricercatore in genetica",
+      "pt": "Jérôme, investigador em genética"
+    },
+    {
+      "src": "img/galeria/23/3.jpg",
+      "texto": "Jérôme con niños con síndrome de Down",
+      "en": "Jérôme with children with Down syndrome",
+      "fr": "Jérôme avec des enfants porteurs de trisomie 21",
+      "it": "Jérôme con bambini con sindrome di Down",
+      "pt": "Jérôme com crianças com síndrome de Down"
+    },
+    {
+      "src": "img/galeria/23/4.jpg",
+      "texto": "Jérôme con su equipo de investigación",
+      "en": "Jérôme with his research team",
+      "fr": "Jérôme avec son équipe de recherche",
+      "it": "Jérôme con la sua équipe di ricerca",
+      "pt": "Jérôme com a sua equipa de investigação"
+    },
+    {
+      "src": "img/galeria/23/5.jpg",
+      "texto": "Jérôme con una de sus pacientes",
+      "en": "Jérôme with one of his patients",
+      "fr": "Jérôme avec l'une de ses patientes",
+      "it": "Jérôme con una delle sue pazienti",
+      "pt": "Jérôme com uma das suas pacientes"
+    },
+    {
+      "src": "img/galeria/23/6.jpg",
+      "texto": "Jérôme en la conferencia William Allan Memorial",
+      "en": "Jérôme giving the William Allan Memorial lecture",
+      "fr": "Jérôme lors de la conférence William Allan Memorial",
+      "it": "Jérôme alla conferenza William Allan Memorial",
+      "pt": "Jérôme na conferência William Allan Memorial"
+    },
+    {
+      "src": "img/galeria/23/7.jpg",
+      "texto": "Jérôme junto al microscopio",
+      "en": "Jérôme beside the microscope",
+      "fr": "Jérôme près du microscope",
+      "it": "Jérôme accanto al microscopio",
+      "pt": "Jérôme junto ao microscópio"
+    },
+    {
+      "src": "img/galeria/23/8.jpg",
+      "texto": "Birthe y Jérôme con San Juan Pablo II, de quien era amigo personal",
+      "en": "Birthe and Jérôme with Saint John Paul II, a personal friend of his",
+      "fr": "Birthe et Jérôme avec saint Jean-Paul II, dont il était un ami personnel",
+      "it": "Birthe e Jérôme con San Giovanni Paolo II, di cui era amico personale",
+      "pt": "Birthe e Jérôme com São João Paulo II, de quem era amigo pessoal"
+    },
+    {
+      "src": "img/galeria/23/9.jpg",
+      "texto": "Birthe con la remera de la Fundación Jérôme Lejeune",
+      "en": "Birthe wearing a Jérôme Lejeune Foundation T-shirt",
+      "fr": "Birthe avec le t-shirt de la Fondation Jérôme Lejeune",
+      "it": "Birthe con la maglietta della Fondazione Jérôme Lejeune",
+      "pt": "Birthe com a camisola da Fundação Jérôme Lejeune"
+    },
+    {
+      "src": "img/galeria/23/10.jpg",
+      "texto": "Birthe con una niña con síndrome de Down",
+      "en": "Birthe with a little girl with Down syndrome",
+      "fr": "Birthe avec une petite fille porteuse de trisomie 21",
+      "it": "Birthe con una bambina con sindrome di Down",
+      "pt": "Birthe com uma menina com síndrome de Down"
+    },
+    {
+      "src": "img/galeria/23/11.jpg",
+      "texto": "Jérôme rodeado de niñas con síndrome de Down",
+      "en": "Jérôme surrounded by girls with Down syndrome",
+      "fr": "Jérôme entouré de fillettes porteuses de trisomie 21",
+      "it": "Jérôme circondato da bambine con sindrome di Down",
+      "pt": "Jérôme rodeado de meninas com síndrome de Down"
+    },
+    {
+      "src": "img/galeria/23/12.jpg",
+      "texto": "San Juan Pablo II en la tumba de Jérôme Lejeune",
+      "en": "Saint John Paul II at the grave of Jérôme Lejeune",
+      "fr": "Saint Jean-Paul II sur la tombe de Jérôme Lejeune",
+      "it": "San Giovanni Paolo II sulla tomba di Jérôme Lejeune",
+      "pt": "São João Paulo II no túmulo de Jérôme Lejeune"
+    }
   ]
 }
