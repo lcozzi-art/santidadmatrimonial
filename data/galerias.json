@@ -864,14 +864,6 @@
   "11": [
     {
       "src": "img/galeria/11/1.jpg",
-      "texto": "Agustín conmovido por la prédica de san Ambrosio",
-      "en": "Augustine moved by the preaching of Saint Ambrose",
-      "fr": "Augustin ému par la prédication de saint Ambroise",
-      "it": "Agostino commosso dalla predicazione di sant'Ambrogio",
-      "pt": "Agostinho comovido pela pregação de Santo Ambrósio"
-    },
-    {
-      "src": "img/galeria/11/2.jpg",
       "texto": "Santa Mónica con Agustín niño",
       "en": "Saint Monica with the young Augustine",
       "fr": "Sainte Monique avec Augustin enfant",
@@ -879,23 +871,7 @@
       "pt": "Santa Mônica com Agostinho menino"
     },
     {
-      "src": "img/galeria/11/3.jpg",
-      "texto": "Bautismo de Agustín por san Ambrosio",
-      "en": "Baptism of Augustine by Saint Ambrose",
-      "fr": "Baptême d'Augustin par saint Ambroise",
-      "it": "Battesimo di Agostino da parte di sant'Ambrogio",
-      "pt": "Batismo de Agostinho por Santo Ambrósio"
-    },
-    {
-      "src": "img/galeria/11/4.jpg",
-      "texto": "Santa Mónica y san Agustín (Ary Scheffer)",
-      "en": "Saint Monica and Saint Augustine (Ary Scheffer)",
-      "fr": "Sainte Monique et saint Augustin (Ary Scheffer)",
-      "it": "Santa Monica e sant'Agostino (Ary Scheffer)",
-      "pt": "Santa Mônica e Santo Agostinho (Ary Scheffer)"
-    },
-    {
-      "src": "img/galeria/11/5.jpg",
+      "src": "img/galeria/11/2.jpg",
       "texto": "Santa Mónica llora ante el obispo",
       "en": "Saint Monica weeps before the bishop",
       "fr": "Sainte Monique pleure devant l'évêque",
@@ -903,20 +879,44 @@
       "pt": "Santa Mônica chora diante do bispo"
     },
     {
-      "src": "img/galeria/11/6.jpg",
-      "texto": "Santa Mónica y san Agustín en el balcón de Ostia",
-      "en": "Saint Monica and Saint Augustine on the balcony at Ostia",
-      "fr": "Sainte Monique et saint Augustin au balcon d'Ostie",
-      "it": "Santa Monica e sant'Agostino sul balcone di Ostia",
-      "pt": "Santa Mônica e Santo Agostinho no balcão de Óstia"
+      "src": "img/galeria/11/3.jpg",
+      "texto": "Agustín conmovido por la prédica de san Ambrosio",
+      "en": "Augustine moved by the preaching of Saint Ambrose",
+      "fr": "Augustin ému par la prédication de saint Ambroise",
+      "it": "Agostino commosso dalla predicazione di sant'Ambrogio",
+      "pt": "Agostinho comovido pela pregação de Santo Ambrósio"
     },
     {
-      "src": "img/galeria/11/7.jpg",
+      "src": "img/galeria/11/4.jpg",
+      "texto": "Bautismo de Agustín por san Ambrosio",
+      "en": "Baptism of Augustine by Saint Ambrose",
+      "fr": "Baptême d'Augustin par saint Ambroise",
+      "it": "Battesimo di Agostino da parte di sant'Ambrogio",
+      "pt": "Batismo de Agostinho por Santo Ambrósio"
+    },
+    {
+      "src": "img/galeria/11/5.jpg",
+      "texto": "Santa Mónica y san Agustín (Ary Scheffer)",
+      "en": "Saint Monica and Saint Augustine (Ary Scheffer)",
+      "fr": "Sainte Monique et saint Augustin (Ary Scheffer)",
+      "it": "Santa Monica e sant'Agostino (Ary Scheffer)",
+      "pt": "Santa Mônica e Santo Agostinho (Ary Scheffer)"
+    },
+    {
+      "src": "img/galeria/11/6.jpg",
       "texto": "Santa Mónica y san Agustín en oración",
       "en": "Saint Monica and Saint Augustine in prayer",
       "fr": "Sainte Monique et saint Augustin en prière",
       "it": "Santa Monica e sant'Agostino in preghiera",
       "pt": "Santa Mônica e Santo Agostinho em oração"
+    },
+    {
+      "src": "img/galeria/11/7.jpg",
+      "texto": "Santa Mónica y san Agustín en el balcón de Ostia",
+      "en": "Saint Monica and Saint Augustine on the balcony at Ostia",
+      "fr": "Sainte Monique et saint Augustin au balcon d'Ostie",
+      "it": "Santa Monica e sant'Agostino sul balcone di Ostia",
+      "pt": "Santa Mônica e Santo Agostinho no balcão de Óstia"
     }
   ],
   "13": [
