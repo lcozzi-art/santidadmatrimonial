@@ -1140,5 +1140,63 @@
       "it": "Tomás e Paquita a Roma",
       "pt": "Tomás e Paquita em Roma"
     }
+  ],
+  "34": [
+    {
+      "src": "img/galeria/34/1.jpg",
+      "texto": "Cyprien de joven",
+      "en": "Cyprien as a young man",
+      "fr": "Cyprien jeune",
+      "it": "Cyprien da giovane",
+      "pt": "Cyprien quando jovem"
+    },
+    {
+      "src": "img/galeria/34/2.jpg",
+      "texto": "Cyprien y Daphrose tomados de la mano",
+      "en": "Cyprien and Daphrose holding hands",
+      "fr": "Cyprien et Daphrose main dans la main",
+      "it": "Cyprien e Daphrose mano nella mano",
+      "pt": "Cyprien e Daphrose de mãos dadas"
+    },
+    {
+      "src": "img/galeria/34/3.jpg",
+      "texto": "Retrato de Cyprien",
+      "en": "Portrait of Cyprien",
+      "fr": "Portrait de Cyprien",
+      "it": "Ritratto di Cyprien",
+      "pt": "Retrato de Cyprien"
+    },
+    {
+      "src": "img/galeria/34/4.jpg",
+      "texto": "Cyprien y Daphrose en su casa",
+      "en": "Cyprien and Daphrose at home",
+      "fr": "Cyprien et Daphrose chez eux",
+      "it": "Cyprien e Daphrose a casa",
+      "pt": "Cyprien e Daphrose em casa"
+    },
+    {
+      "src": "img/galeria/34/5.jpg",
+      "texto": "Cyprien y Daphrose durante una misa",
+      "en": "Cyprien and Daphrose during Mass",
+      "fr": "Cyprien et Daphrose pendant une messe",
+      "it": "Cyprien e Daphrose durante una Messa",
+      "pt": "Cyprien e Daphrose durante uma missa"
+    },
+    {
+      "src": "img/galeria/34/6.jpg",
+      "texto": "La familia Rugamba",
+      "en": "The Rugamba family",
+      "fr": "La famille Rugamba",
+      "it": "La famiglia Rugamba",
+      "pt": "A família Rugamba"
+    },
+    {
+      "src": "img/galeria/34/7.jpg",
+      "texto": "Cyprien y Daphrose Rugamba",
+      "en": "Cyprien and Daphrose Rugamba",
+      "fr": "Cyprien et Daphrose Rugamba",
+      "it": "Cyprien e Daphrose Rugamba",
+      "pt": "Cyprien e Daphrose Rugamba"
+    }
   ]
 }
