@@ -1786,5 +1786,63 @@
       "it": "Carlo e Giulia alla porta di Palazzo Barolo",
       "pt": "Carlo e Giulia à porta do Palazzo Barolo"
     }
+  ],
+  "4": [
+    {
+      "src": "img/galeria/4/1.jpg",
+      "texto": "Santa Brígida escribiendo sus revelaciones (vitral)",
+      "en": "Saint Bridget writing her revelations (stained glass)",
+      "fr": "Sainte Brigitte écrivant ses révélations (vitrail)",
+      "it": "Santa Brigida mentre scrive le sue rivelazioni (vetrata)",
+      "pt": "Santa Brígida escrevendo suas revelações (vitral)"
+    },
+    {
+      "src": "img/galeria/4/2.jpg",
+      "texto": "Santa Brígida con báculo y libro",
+      "en": "Saint Bridget with staff and book",
+      "fr": "Sainte Brigitte avec crosse et livre",
+      "it": "Santa Brigida con bastone e libro",
+      "pt": "Santa Brígida com báculo e livro"
+    },
+    {
+      "src": "img/galeria/4/3.jpg",
+      "texto": "Santa Brígida en un retablo de la iglesia de Salem, Suecia",
+      "en": "Saint Bridget on an altarpiece in Salem Church, Sweden",
+      "fr": "Sainte Brigitte sur un retable de l’église de Salem, Suède",
+      "it": "Santa Brigida in una pala d’altare della chiesa di Salem, Svezia",
+      "pt": "Santa Brígida em um retábulo da igreja de Salem, Suécia"
+    },
+    {
+      "src": "img/galeria/4/4.jpg",
+      "texto": "Santa Brígida, por Maso da San Friano",
+      "en": "Saint Bridget, by Maso da San Friano",
+      "fr": "Sainte Brigitte, par Maso da San Friano",
+      "it": "Santa Brigida, di Maso da San Friano",
+      "pt": "Santa Brígida, por Maso da San Friano"
+    },
+    {
+      "src": "img/galeria/4/5.jpg",
+      "texto": "Santa Brígida recibe la inspiración divina",
+      "en": "Saint Bridget receives divine inspiration",
+      "fr": "Sainte Brigitte reçoit l’inspiration divine",
+      "it": "Santa Brigida riceve l’ispirazione divina",
+      "pt": "Santa Brígida recebe a inspiração divina"
+    },
+    {
+      "src": "img/galeria/4/6.jpg",
+      "texto": "Santa Brígida escribe sus revelaciones junto a un ángel",
+      "en": "Saint Bridget writes her revelations beside an angel",
+      "fr": "Sainte Brigitte écrit ses révélations auprès d’un ange",
+      "it": "Santa Brigida scrive le sue rivelazioni accanto a un angelo",
+      "pt": "Santa Brígida escreve suas revelações junto a um anjo"
+    },
+    {
+      "src": "img/galeria/4/7.jpg",
+      "texto": "Santa Catalina de Suecia, hija de Brígida",
+      "en": "Saint Catherine of Sweden, Bridget’s daughter",
+      "fr": "Sainte Catherine de Suède, fille de Brigitte",
+      "it": "Santa Caterina di Svezia, figlia di Brigida",
+      "pt": "Santa Catarina da Suécia, filha de Brígida"
+    }
   ]
 }
