@@ -1466,5 +1466,111 @@
       "it": "Takashi riceve fiori da alcuni bambini",
       "pt": "Takashi recebe flores de umas crianças"
     }
+  ],
+  "36": [
+    {
+      "src": "img/galeria/36/1.jpg",
+      "texto": "Gwen y Jerry de novios",
+      "en": "Gwen and Jerry while engaged",
+      "fr": "Gwen et Jerry fiancés",
+      "it": "Gwen e Jerry fidanzati",
+      "pt": "Gwen e Jerry quando namorados"
+    },
+    {
+      "src": "img/galeria/36/2.jpg",
+      "texto": "Casamiento de Gwen y Jerry",
+      "en": "Wedding of Gwen and Jerry",
+      "fr": "Mariage de Gwen et Jerry",
+      "it": "Matrimonio di Gwen e Jerry",
+      "pt": "Casamento de Gwen e Jerry"
+    },
+    {
+      "src": "img/galeria/36/3.jpg",
+      "texto": "Jerry con sus hijos",
+      "en": "Jerry with his children",
+      "fr": "Jerry avec ses enfants",
+      "it": "Jerry con i suoi figli",
+      "pt": "Jerry com os filhos"
+    },
+    {
+      "src": "img/galeria/36/4.jpg",
+      "texto": "Jerry",
+      "en": "Jerry",
+      "fr": "Jerry",
+      "it": "Jerry",
+      "pt": "Jerry"
+    },
+    {
+      "src": "img/galeria/36/5.jpg",
+      "texto": "La familia Coniker",
+      "en": "The Coniker family",
+      "fr": "La famille Coniker",
+      "it": "La famiglia Coniker",
+      "pt": "A família Coniker"
+    },
+    {
+      "src": "img/galeria/36/6.jpg",
+      "texto": "Los Coniker con la Madre Teresa",
+      "en": "The Conikers with Mother Teresa",
+      "fr": "Les Coniker avec Mère Teresa",
+      "it": "I Coniker con Madre Teresa",
+      "pt": "Os Coniker com Madre Teresa"
+    },
+    {
+      "src": "img/galeria/36/7.jpg",
+      "texto": "Gwen con la Madre Teresa, en un dibujo",
+      "en": "Gwen with Mother Teresa, in a drawing",
+      "fr": "Gwen avec Mère Teresa, dans un dessin",
+      "it": "Gwen con Madre Teresa, in un disegno",
+      "pt": "Gwen com Madre Teresa, num desenho"
+    },
+    {
+      "src": "img/galeria/36/8.jpg",
+      "texto": "Jerry en uno de sus primeros programas de televisión, con la Madre Angélica",
+      "en": "Jerry in one of his first television programs, with Mother Angelica",
+      "fr": "Jerry dans l'une de ses premières émissions de télévision, avec Mère Angelica",
+      "it": "Jerry in uno dei suoi primi programmi televisivi, con Madre Angelica",
+      "pt": "Jerry num dos seus primeiros programas de televisão, com Madre Angélica"
+    },
+    {
+      "src": "img/galeria/36/9.jpg",
+      "texto": "El Catecismo familiar del Apostolado, en video",
+      "en": "The Apostolate's Family Catechism on video",
+      "fr": "Le Catéchisme familial de l'Apostolat, en vidéo",
+      "it": "Il Catechismo familiare dell'Apostolato, in video",
+      "pt": "O Catecismo familiar do Apostolado, em vídeo"
+    },
+    {
+      "src": "img/galeria/36/10.jpg",
+      "texto": "Gwen y Jerry con una de sus hijas",
+      "en": "Gwen and Jerry with one of their daughters",
+      "fr": "Gwen et Jerry avec l'une de leurs filles",
+      "it": "Gwen e Jerry con una delle figlie",
+      "pt": "Gwen e Jerry com uma das filhas"
+    },
+    {
+      "src": "img/galeria/36/11.jpg",
+      "texto": "El clan Coniker",
+      "en": "The Coniker clan",
+      "fr": "Le clan Coniker",
+      "it": "Il clan Coniker",
+      "pt": "O clã Coniker"
+    },
+    {
+      "src": "img/galeria/36/12.jpg",
+      "texto": "Los Coniker entregan a San Juan Pablo II un cuadro de la Virgen de Guadalupe",
+      "en": "The Conikers present Saint John Paul II with a picture of Our Lady of Guadalupe",
+      "fr": "Les Coniker offrent à saint Jean-Paul II un tableau de Notre-Dame de Guadalupe",
+      "it": "I Coniker consegnano a San Giovanni Paolo II un quadro della Madonna di Guadalupe",
+      "pt": "Os Coniker entregam a São João Paulo II um quadro de Nossa Senhora de Guadalupe"
+    },
+    {
+      "src": "img/galeria/36/13.jpg",
+      "texto": "Gwen y Jerry Coniker",
+      "en": "Gwen and Jerry Coniker",
+      "fr": "Gwen et Jerry Coniker",
+      "it": "Gwen e Jerry Coniker",
+      "pt": "Gwen e Jerry Coniker"
+    }
   ]
 }
