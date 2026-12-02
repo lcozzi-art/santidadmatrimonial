@@ -1732,6 +1732,14 @@
     },
     {
       "src": "img/galeria/20/2.jpg",
+      "texto": "Giulia (Juliette Colbert) de joven",
+      "en": "Giulia (Juliette Colbert) as a young woman",
+      "fr": "Giulia (Juliette Colbert) jeune",
+      "it": "Giulia (Juliette Colbert) da giovane",
+      "pt": "Giulia (Juliette Colbert) quando jovem"
+    },
+    {
+      "src": "img/galeria/20/3.jpg",
       "texto": "Retrato de Carlo Tancredi",
       "en": "Portrait of Carlo Tancredi",
       "fr": "Portrait de Carlo Tancredi",
@@ -1739,20 +1747,12 @@
       "pt": "Retrato de Carlo Tancredi"
     },
     {
-      "src": "img/galeria/20/3.jpg",
+      "src": "img/galeria/20/4.jpg",
       "texto": "Retrato de Giulia",
       "en": "Portrait of Giulia",
       "fr": "Portrait de Giulia",
       "it": "Ritratto di Giulia",
       "pt": "Retrato de Giulia"
-    },
-    {
-      "src": "img/galeria/20/4.jpg",
-      "texto": "Giulia (Juliette Colbert) de joven",
-      "en": "Giulia (Juliette Colbert) as a young woman",
-      "fr": "Giulia (Juliette Colbert) jeune",
-      "it": "Giulia (Juliette Colbert) da giovane",
-      "pt": "Giulia (Juliette Colbert) quando jovem"
     },
     {
       "src": "img/galeria/20/5.jpg",
