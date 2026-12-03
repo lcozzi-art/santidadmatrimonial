@@ -2104,14 +2104,6 @@
     },
     {
       "src": "img/galeria/3/2.jpg",
-      "texto": "Representación de la boda de Aurelio y Natalia",
-      "en": "Depiction of the wedding of Aurelius and Natalia",
-      "fr": "Représentation du mariage d'Aurèle et Natalie",
-      "it": "Raffigurazione delle nozze di Aurelio e Natalia",
-      "pt": "Representação do casamento de Aurélio e Natália"
-    },
-    {
-      "src": "img/galeria/3/3.jpg",
       "texto": "Estampa de Santa Liliosa",
       "en": "Holy card of Saint Liliosa",
       "fr": "Image pieuse de sainte Liliose",
@@ -2119,7 +2111,7 @@
       "pt": "Santinho de Santa Liliosa"
     },
     {
-      "src": "img/galeria/3/4.jpg",
+      "src": "img/galeria/3/3.jpg",
       "texto": "Martirio de cristianos en la Córdoba musulmana",
       "en": "Martyrdom of Christians in Muslim Córdoba",
       "fr": "Martyre de chrétiens dans la Cordoue musulmane",
@@ -2127,7 +2119,7 @@
       "pt": "Martírio de cristãos na Córdoba muçulmana"
     },
     {
-      "src": "img/galeria/3/5.jpg",
+      "src": "img/galeria/3/4.jpg",
       "texto": "San Eulogio de Córdoba, testigo y cronista de su martirio (Murillo)",
       "en": "Saint Eulogius of Córdoba, witness and chronicler of their martyrdom (Murillo)",
       "fr": "Saint Euloge de Cordoue, témoin et chroniqueur de leur martyre (Murillo)",
@@ -2135,7 +2127,7 @@
       "pt": "Santo Eulógio de Córdoba, testemunha e cronista do seu martírio (Murillo)"
     },
     {
-      "src": "img/galeria/3/6.jpg",
+      "src": "img/galeria/3/5.jpg",
       "texto": "Ícono de San Aurelio y Santa Natalia",
       "en": "Icon of Saint Aurelius and Saint Natalia",
       "fr": "Icône de saint Aurèle et sainte Natalie",
