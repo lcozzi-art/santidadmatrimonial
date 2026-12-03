@@ -69,7 +69,6 @@ TEXTOS = [
     ('>Fiesta o Memoria (calendario)</option>', '>Festa o memoria (calendario)</option>'),
     ('id="f-ambos"> Ambos esposos con causa</label>', 'id="f-ambos"> Causa per entrambi gli sposi</label>'),
     ('id="f-religiosos"> Incluir los de vocación principalmente religiosa</label>', 'id="f-religiosos"> Includere quelli di vocazione soprattutto religiosa</label>'),
-    ('id="f-podcast"> Con episodio de podcast</label>', 'id="f-podcast"> Con episodio del podcast</label>'),
     ('class="sr">Buscar</label>', 'class="sr">Cerca</label>'),
     ('placeholder="Buscar por nombre o palabras clave"', 'placeholder="Cerca per nome o parola chiave"'),
     ('hidden>Mostrar más</button>', 'hidden>Mostra altri</button>'),
