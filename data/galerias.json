@@ -2544,5 +2544,87 @@
       "it": "Incisione di Frédéric",
       "pt": "Gravura de Frédéric"
     }
+  ],
+  "18": [
+    {
+      "src": "img/galeria/18/1.jpg",
+      "texto": "Lápida de Luigi y María en el santuario del Divino Amor (Roma)",
+      "en": "Tomb plaque of Luigi and Maria at the Shrine of Divine Love (Rome)",
+      "fr": "Plaque funéraire de Luigi et Maria au sanctuaire du Divin Amour (Rome)",
+      "it": "Lapide di Luigi e Maria al santuario del Divino Amore (Roma)",
+      "pt": "Lápide de Luigi e Maria no santuário do Divino Amor (Roma)"
+    },
+    {
+      "src": "img/galeria/18/2.jpg",
+      "texto": "Luigi y María en su madurez",
+      "en": "Luigi and Maria in later life",
+      "fr": "Luigi et Maria dans leur maturité",
+      "it": "Luigi e Maria in età matura",
+      "pt": "Luigi e Maria na maturidade"
+    },
+    {
+      "src": "img/galeria/18/3.jpg",
+      "texto": "Luigi y María, sonrientes, en un jardín",
+      "en": "Luigi and Maria, smiling, in a garden",
+      "fr": "Luigi et Maria, souriants, dans un jardin",
+      "it": "Luigi e Maria, sorridenti, in un giardino",
+      "pt": "Luigi e Maria, sorridentes, num jardim"
+    },
+    {
+      "src": "img/galeria/18/4.jpg",
+      "texto": "Luigi y María en una excursión a la montaña",
+      "en": "Luigi and Maria on a trip to the mountains",
+      "fr": "Luigi et Maria lors d'une excursion en montagne",
+      "it": "Luigi e Maria in gita in montagna",
+      "pt": "Luigi e Maria numa excursão à montanha"
+    },
+    {
+      "src": "img/galeria/18/5.jpg",
+      "texto": "Luigi y María con sus hijos y familiares",
+      "en": "Luigi and Maria with their children and relatives",
+      "fr": "Luigi et Maria avec leurs enfants et leur famille",
+      "it": "Luigi e Maria con i figli e i familiari",
+      "pt": "Luigi e Maria com os filhos e familiares"
+    },
+    {
+      "src": "img/galeria/18/6.jpg",
+      "texto": "Luigi y María de jóvenes, y María con sus cuatro hijos",
+      "en": "Luigi and Maria when young, and Maria with their four children",
+      "fr": "Luigi et Maria jeunes, et Maria avec leurs quatre enfants",
+      "it": "Luigi e Maria da giovani, e Maria con i quattro figli",
+      "pt": "Luigi e Maria jovens, e Maria com os quatro filhos"
+    },
+    {
+      "src": "img/galeria/18/7.jpg",
+      "texto": "Luigi y María paseando",
+      "en": "Luigi and Maria out for a walk",
+      "fr": "Luigi et Maria en promenade",
+      "it": "Luigi e Maria a passeggio",
+      "pt": "Luigi e Maria passeando"
+    },
+    {
+      "src": "img/galeria/18/8.jpg",
+      "texto": "María en sus últimos años",
+      "en": "Maria in her last years",
+      "fr": "Maria dans ses dernières années",
+      "it": "Maria negli ultimi anni",
+      "pt": "Maria nos seus últimos anos"
+    },
+    {
+      "src": "img/galeria/18/9.jpg",
+      "texto": "Luigi y María en la montaña",
+      "en": "Luigi and Maria in the mountains",
+      "fr": "Luigi et Maria à la montagne",
+      "it": "Luigi e Maria in montagna",
+      "pt": "Luigi e Maria na montanha"
+    },
+    {
+      "src": "img/galeria/18/10.jpg",
+      "texto": "Los cuatro hijos de Luigi y María en 1983: el padre Paolino, la madre Cecilia, Enrichetta y don Tarcisio",
+      "en": "The four children of Luigi and Maria in 1983: Father Paolino, Mother Cecilia, Enrichetta and Don Tarcisio",
+      "fr": "Les quatre enfants de Luigi et Maria en 1983 : le père Paolino, mère Cecilia, Enrichetta et don Tarcisio",
+      "it": "I quattro figli di Luigi e Maria nel 1983: padre Paolino, madre Cecilia, Enrichetta e don Tarcisio",
+      "pt": "Os quatro filhos de Luigi e Maria em 1983: padre Paolino, madre Cecilia, Enrichetta e dom Tarcisio"
+    }
   ]
 }
