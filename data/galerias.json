@@ -2894,22 +2894,6 @@
   "21": [
     {
       "src": "img/galeria/21/1.jpg",
-      "texto": "Dorotea con hijos y nietos",
-      "en": "Dorotea with children and grandchildren",
-      "fr": "Dorotea avec ses enfants et petits-enfants",
-      "it": "Dorotea con figli e nipoti",
-      "pt": "Dorotea com filhos e netos"
-    },
-    {
-      "src": "img/galeria/21/2.jpg",
-      "texto": "José María y Dorotea",
-      "en": "José María and Dorotea",
-      "fr": "José María et Dorotea",
-      "it": "José María e Dorotea",
-      "pt": "José María e Dorotea"
-    },
-    {
-      "src": "img/galeria/21/3.jpg",
       "texto": "Dorotea (en el recuadro) con Don Bosco, sentado a la derecha, durante su visita a Barcelona en 1886",
       "en": "Dorotea (in the box) with Don Bosco, seated on the right, during his visit to Barcelona in 1886",
       "fr": "Dorotea (dans le cadre) avec Don Bosco, assis à droite, lors de sa visite à Barcelone en 1886",
@@ -2917,7 +2901,7 @@
       "pt": "Dorotea (no destaque) com Dom Bosco, sentado à direita, durante sua visita a Barcelona em 1886"
     },
     {
-      "src": "img/galeria/21/4.jpg",
+      "src": "img/galeria/21/2.jpg",
       "texto": "Retrato de Dorotea joven",
       "en": "Portrait of the young Dorotea",
       "fr": "Portrait de Dorotea jeune",
@@ -2925,15 +2909,15 @@
       "pt": "Retrato de Dorotea jovem"
     },
     {
-      "src": "img/galeria/21/5.jpg",
-      "texto": "Retrato pintado de Dorotea",
-      "en": "Painted portrait of Dorotea",
-      "fr": "Portrait peint de Dorotea",
-      "it": "Ritratto dipinto di Dorotea",
-      "pt": "Retrato pintado de Dorotea"
+      "src": "img/galeria/21/3.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
-      "src": "img/galeria/21/6.jpg",
+      "src": "img/galeria/21/4.jpg",
       "texto": "Grabado de José María Serra",
       "en": "Engraving of José María Serra",
       "fr": "Gravure de José María Serra",
@@ -2941,12 +2925,28 @@
       "pt": "Gravura de José María Serra"
     },
     {
-      "src": "img/galeria/21/7.jpg",
+      "src": "img/galeria/21/5.jpg",
       "texto": "Dorotea en su ancianidad",
       "en": "Dorotea in her old age",
       "fr": "Dorotea dans sa vieillesse",
       "it": "Dorotea in età avanzata",
       "pt": "Dorotea na velhice"
+    },
+    {
+      "src": "img/galeria/21/6.jpg",
+      "texto": "Dorotea con hijos y nietos",
+      "en": "Dorotea with children and grandchildren",
+      "fr": "Dorotea avec ses enfants et petits-enfants",
+      "it": "Dorotea con figli e nipoti",
+      "pt": "Dorotea com filhos e netos"
+    },
+    {
+      "src": "img/galeria/21/7.jpg",
+      "texto": "José María y Dorotea",
+      "en": "José María and Dorotea",
+      "fr": "José María et Dorotea",
+      "it": "José María e Dorotea",
+      "pt": "José María e Dorotea"
     }
   ],
   "15": [
