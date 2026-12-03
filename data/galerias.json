@@ -2260,11 +2260,11 @@
   "24": [
     {
       "src": "img/galeria/24/1.jpg",
-      "texto": "João, diácono permanente, durante una celebración",
-      "en": "João, a permanent deacon, during a celebration",
-      "fr": "João, diacre permanent, lors d'une célébration",
-      "it": "João, diacono permanente, durante una celebrazione",
-      "pt": "João, diácono permanente, durante uma celebração"
+      "texto": "João y Vitória con sus hijos",
+      "en": "João and Vitória with their children",
+      "fr": "João et Vitória avec leurs enfants",
+      "it": "João e Vitória con i loro figli",
+      "pt": "João e Vitória com os seus filhos"
     },
     {
       "src": "img/galeria/24/2.jpg",
@@ -2284,14 +2284,6 @@
     },
     {
       "src": "img/galeria/24/4.jpg",
-      "texto": "João con la imagen de la Madre Peregrina en la plaza de San Pedro",
-      "en": "João with the image of the Pilgrim Mother in St. Peter's Square",
-      "fr": "João avec l'image de la Mère pèlerine sur la place Saint-Pierre",
-      "it": "João con l'immagine della Madre Pellegrina in piazza San Pietro",
-      "pt": "João com a imagem da Mãe Peregrina na Praça de São Pedro"
-    },
-    {
-      "src": "img/galeria/24/5.jpg",
       "texto": "João reza el rosario junto a la imagen de la Madre Peregrina",
       "en": "João prays the rosary beside the image of the Pilgrim Mother",
       "fr": "João prie le chapelet près de l'image de la Mère pèlerine",
@@ -2299,7 +2291,7 @@
       "pt": "João reza o terço junto à imagem da Mãe Peregrina"
     },
     {
-      "src": "img/galeria/24/6.jpg",
+      "src": "img/galeria/24/5.jpg",
       "texto": "João sonriente",
       "en": "João smiling",
       "fr": "João souriant",
@@ -2307,7 +2299,7 @@
       "pt": "João sorridente"
     },
     {
-      "src": "img/galeria/24/7.jpg",
+      "src": "img/galeria/24/6.jpg",
       "texto": "Retrato de João",
       "en": "Portrait of João",
       "fr": "Portrait de João",
@@ -2315,7 +2307,7 @@
       "pt": "Retrato de João"
     },
     {
-      "src": "img/galeria/24/8.jpg",
+      "src": "img/galeria/24/7.jpg",
       "texto": "João, amigo de los pobres, reparte alimentos a los niños",
       "en": "João, friend of the poor, hands out food to children",
       "fr": "João, ami des pauvres, distribue de la nourriture aux enfants",
@@ -2323,7 +2315,7 @@
       "pt": "João, amigo dos pobres, distribui alimentos às crianças"
     },
     {
-      "src": "img/galeria/24/9.jpg",
+      "src": "img/galeria/24/8.jpg",
       "texto": "João y Vitória",
       "en": "João and Vitória",
       "fr": "João et Vitória",
@@ -2331,7 +2323,7 @@
       "pt": "João e Vitória"
     },
     {
-      "src": "img/galeria/24/10.jpg",
+      "src": "img/galeria/24/9.jpg",
       "texto": "João con su rosario",
       "en": "João with his rosary",
       "fr": "João avec son chapelet",
@@ -2339,7 +2331,7 @@
       "pt": "João com o seu terço"
     },
     {
-      "src": "img/galeria/24/11.jpg",
+      "src": "img/galeria/24/10.jpg",
       "texto": "João con la Madre Peregrina en el santuario de Schoenstatt de Florencio Varela (Argentina)",
       "en": "João with the Pilgrim Mother at the Schoenstatt shrine in Florencio Varela (Argentina)",
       "fr": "João avec la Mère pèlerine au sanctuaire de Schoenstatt de Florencio Varela (Argentine)",
@@ -2347,7 +2339,7 @@
       "pt": "João com a Mãe Peregrina no santuário de Schoenstatt de Florencio Varela (Argentina)"
     },
     {
-      "src": "img/galeria/24/12.jpg",
+      "src": "img/galeria/24/11.jpg",
       "texto": "João lleva la Madre Peregrina a una familia",
       "en": "João brings the Pilgrim Mother to a family",
       "fr": "João apporte la Mère pèlerine à une famille",
@@ -2355,12 +2347,12 @@
       "pt": "João leva a Mãe Peregrina a uma família"
     },
     {
-      "src": "img/galeria/24/13.jpg",
-      "texto": "João y Vitória con sus hijos",
-      "en": "João and Vitória with their children",
-      "fr": "João et Vitória avec leurs enfants",
-      "it": "João e Vitória con i loro figli",
-      "pt": "João e Vitória com os seus filhos"
+      "src": "img/galeria/24/12.jpg",
+      "texto": "João, diácono permanente, durante una celebración",
+      "en": "João, a permanent deacon, during a celebration",
+      "fr": "João, diacre permanent, lors d'une célébration",
+      "it": "João, diacono permanente, durante una celebrazione",
+      "pt": "João, diácono permanente, durante uma celebração"
     }
   ]
 }
