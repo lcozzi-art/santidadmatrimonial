@@ -3018,14 +3018,6 @@
   "29": [
     {
       "src": "img/galeria/29/1.jpg",
-      "texto": "Alcide conversa con Winston Churchill",
-      "en": "Alcide in conversation with Winston Churchill",
-      "fr": "Alcide en conversation avec Winston Churchill",
-      "it": "Alcide a colloquio con Winston Churchill",
-      "pt": "Alcide conversa com Winston Churchill"
-    },
-    {
-      "src": "img/galeria/29/2.jpg",
       "texto": "Francesca y Alcide",
       "en": "Francesca and Alcide",
       "fr": "Francesca et Alcide",
@@ -3033,7 +3025,7 @@
       "pt": "Francesca e Alcide"
     },
     {
-      "src": "img/galeria/29/3.jpg",
+      "src": "img/galeria/29/2.jpg",
       "texto": "Alcide y Francesca junto a su pesebre de Navidad",
       "en": "Alcide and Francesca by their Christmas Nativity scene",
       "fr": "Alcide et Francesca près de leur crèche de Noël",
@@ -3041,7 +3033,7 @@
       "pt": "Alcide e Francesca junto ao seu presépio de Natal"
     },
     {
-      "src": "img/galeria/29/4.jpg",
+      "src": "img/galeria/29/3.jpg",
       "texto": "Alcide en su despacho",
       "en": "Alcide in his study",
       "fr": "Alcide dans son bureau",
@@ -3049,7 +3041,7 @@
       "pt": "Alcide em seu escritório"
     },
     {
-      "src": "img/galeria/29/5.jpg",
+      "src": "img/galeria/29/4.jpg",
       "texto": "Alcide de joven",
       "en": "The young Alcide",
       "fr": "Alcide jeune",
@@ -3057,7 +3049,7 @@
       "pt": "Alcide jovem"
     },
     {
-      "src": "img/galeria/29/6.jpg",
+      "src": "img/galeria/29/5.jpg",
       "texto": "Alcide con dos de sus hijas",
       "en": "Alcide with two of his daughters",
       "fr": "Alcide avec deux de ses filles",
@@ -3065,7 +3057,7 @@
       "pt": "Alcide com duas de suas filhas"
     },
     {
-      "src": "img/galeria/29/7.jpg",
+      "src": "img/galeria/29/6.jpg",
       "texto": "Alcide habla en Bolonia (1951)",
       "en": "Alcide speaking in Bologna (1951)",
       "fr": "Alcide prononce un discours à Bologne (1951)",
@@ -3073,7 +3065,7 @@
       "pt": "Alcide discursa em Bolonha (1951)"
     },
     {
-      "src": "img/galeria/29/8.jpg",
+      "src": "img/galeria/29/7.jpg",
       "texto": "Alcide y Francesca con familiares en Sella, Valsugana",
       "en": "Alcide and Francesca with relatives in Sella, Valsugana",
       "fr": "Alcide et Francesca avec des proches à Sella, Valsugana",
@@ -3081,7 +3073,7 @@
       "pt": "Alcide e Francesca com familiares em Sella, Valsugana"
     },
     {
-      "src": "img/galeria/29/9.jpg",
+      "src": "img/galeria/29/8.jpg",
       "texto": "Alcide junto a su biblioteca",
       "en": "Alcide by his bookshelves",
       "fr": "Alcide près de sa bibliothèque",
@@ -3089,7 +3081,7 @@
       "pt": "Alcide junto à sua estante"
     },
     {
-      "src": "img/galeria/29/10.jpg",
+      "src": "img/galeria/29/9.jpg",
       "texto": "Alcide y Francesca con sus cuatro hijas",
       "en": "Alcide and Francesca with their four daughters",
       "fr": "Alcide et Francesca avec leurs quatre filles",
@@ -3097,12 +3089,20 @@
       "pt": "Alcide e Francesca com suas quatro filhas"
     },
     {
-      "src": "img/galeria/29/11.jpg",
+      "src": "img/galeria/29/10.jpg",
       "texto": "Alcide con su hija Maria Romana",
       "en": "Alcide with his daughter Maria Romana",
       "fr": "Alcide avec sa fille Maria Romana",
       "it": "Alcide con la figlia Maria Romana",
       "pt": "Alcide com sua filha Maria Romana"
+    },
+    {
+      "src": "img/galeria/29/11.jpg",
+      "texto": "Alcide conversa con Winston Churchill",
+      "en": "Alcide in conversation with Winston Churchill",
+      "fr": "Alcide en conversation avec Winston Churchill",
+      "it": "Alcide a colloquio con Winston Churchill",
+      "pt": "Alcide conversa com Winston Churchill"
     }
   ]
 }
