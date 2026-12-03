@@ -2626,5 +2626,23 @@
       "it": "I quattro figli di Luigi e Maria nel 1983: padre Paolino, madre Cecilia, Enrichetta e don Tarcisio",
       "pt": "Os quatro filhos de Luigi e Maria em 1983: padre Paolino, madre Cecilia, Enrichetta e dom Tarcisio"
     }
+  ],
+  "5": [
+    {
+      "src": "img/galeria/5/1.jpg",
+      "texto": "La «Sagrada Familia húngara»: Esteban y Gisela confían a su hijo Emerico (Imre) a San Gerardo",
+      "en": "The \"Hungarian Holy Family\": Stephen and Gisela entrust their son Emeric (Imre) to Saint Gerard",
+      "fr": "La « Sainte Famille hongroise » : Étienne et Gisèle confient leur fils Émeric (Imre) à saint Gérard",
+      "it": "La «Sacra Famiglia ungherese»: Stefano e Gisella affidano il figlio Emerico (Imre) a san Gerardo",
+      "pt": "A «Sagrada Família húngara»: Estêvão e Gisela confiam o filho Emerico (Imre) a São Gerardo"
+    },
+    {
+      "src": "img/galeria/5/2.jpg",
+      "texto": "San Gerardo y San Emerico (Imre), hijo de Esteban y Gisela (vitral)",
+      "en": "Saint Gerard and Saint Emeric (Imre), son of Stephen and Gisela (stained glass)",
+      "fr": "Saint Gérard et saint Émeric (Imre), fils d'Étienne et Gisèle (vitrail)",
+      "it": "San Gerardo e sant'Emerico (Imre), figlio di Stefano e Gisella (vetrata)",
+      "pt": "São Gerardo e Santo Emerico (Imre), filho de Estêvão e Gisela (vitral)"
+    }
   ]
 }
