@@ -2428,5 +2428,63 @@
       "it": "Marcello, in uniforme militare, ed Elsa",
       "pt": "Marcello, de uniforme militar, e Elsa"
     }
+  ],
+  "35": [
+    {
+      "src": "img/galeria/35/1.jpg",
+      "texto": "Retrato pintado de Elisabeth",
+      "en": "Painted portrait of Elisabeth",
+      "fr": "Portrait peint d'Elisabeth",
+      "it": "Ritratto dipinto di Elisabeth",
+      "pt": "Retrato pintado de Elisabeth"
+    },
+    {
+      "src": "img/galeria/35/2.jpg",
+      "texto": "Elisabeth y Félix",
+      "en": "Elisabeth and Félix",
+      "fr": "Elisabeth et Félix",
+      "it": "Elisabeth e Félix",
+      "pt": "Elisabeth e Félix"
+    },
+    {
+      "src": "img/galeria/35/3.jpg",
+      "texto": "Estampa en recuerdo de Elisabeth, con su lema: «Toda alma que se eleva, eleva al mundo»",
+      "en": "Memorial card of Elisabeth, with her motto: \"Every soul that rises, raises the world\"",
+      "fr": "Image souvenir d'Elisabeth, avec sa devise : « Toute âme qui s'élève élève le monde »",
+      "it": "Santino in ricordo di Elisabeth, con il suo motto: «Ogni anima che si eleva, eleva il mondo»",
+      "pt": "Santinho em memória de Elisabeth, com o seu lema: «Toda alma que se eleva, eleva o mundo»"
+    },
+    {
+      "src": "img/galeria/35/4.jpg",
+      "texto": "Félix y Elisabeth juntos",
+      "en": "Félix and Elisabeth together",
+      "fr": "Félix et Elisabeth ensemble",
+      "it": "Félix ed Elisabeth insieme",
+      "pt": "Félix e Elisabeth juntos"
+    },
+    {
+      "src": "img/galeria/35/5.jpg",
+      "texto": "Félix, ya sacerdote dominico (padre Marie-Albert Leseur)",
+      "en": "Félix as a Dominican priest (Father Marie-Albert Leseur)",
+      "fr": "Félix, devenu prêtre dominicain (père Marie-Albert Leseur)",
+      "it": "Félix, ormai sacerdote domenicano (padre Marie-Albert Leseur)",
+      "pt": "Félix, já sacerdote dominicano (padre Marie-Albert Leseur)"
+    },
+    {
+      "src": "img/galeria/35/6.jpg",
+      "texto": "Elisabeth escribiendo en su escritorio",
+      "en": "Elisabeth writing at her desk",
+      "fr": "Elisabeth écrivant à son bureau",
+      "it": "Elisabeth mentre scrive alla scrivania",
+      "pt": "Elisabeth escrevendo à sua escrivaninha"
+    },
+    {
+      "src": "img/galeria/35/7.jpg",
+      "texto": "Retrato de Elisabeth",
+      "en": "Portrait of Elisabeth",
+      "fr": "Portrait d'Elisabeth",
+      "it": "Ritratto di Elisabeth",
+      "pt": "Retrato de Elisabeth"
+    }
   ]
 }
