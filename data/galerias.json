@@ -682,14 +682,6 @@
   "325": [
     {
       "src": "img/galeria/325/1.jpg",
-      "texto": "Tumba de Leo Papin Dupont en Tours",
-      "en": "Tomb of Léon Papin-Dupont in Tours",
-      "fr": "Tombe de Léon Papin-Dupont à Tours",
-      "it": "Tomba di Léon Papin-Dupont a Tours",
-      "pt": "Túmulo de Léon Papin-Dupont em Tours"
-    },
-    {
-      "src": "img/galeria/325/2.jpg",
       "texto": "Retrato de Leo Papin Dupont",
       "en": "Portrait of Léon Papin-Dupont",
       "fr": "Portrait de Léon Papin-Dupont",
@@ -697,7 +689,7 @@
       "pt": "Retrato de Léon Papin-Dupont"
     },
     {
-      "src": "img/galeria/325/3.jpg",
+      "src": "img/galeria/325/2.jpg",
       "texto": "Grabado de Leo Papin Dupont",
       "en": "Engraving of Léon Papin-Dupont",
       "fr": "Gravure de Léon Papin-Dupont",
@@ -705,7 +697,7 @@
       "pt": "Gravura de Léon Papin-Dupont"
     },
     {
-      "src": "img/galeria/325/4.jpg",
+      "src": "img/galeria/325/3.jpg",
       "texto": "Habitación donde murió, en su casa de Tours",
       "en": "The room where he died, in his house in Tours",
       "fr": "La chambre où il mourut, dans sa maison de Tours",
@@ -713,12 +705,20 @@
       "pt": "O quarto onde morreu, na sua casa de Tours"
     },
     {
-      "src": "img/galeria/325/5.jpg",
+      "src": "img/galeria/325/4.jpg",
       "texto": "La Santa Faz que veneraba",
       "en": "The Holy Face he venerated",
       "fr": "La Sainte Face qu'il vénérait",
       "it": "Il Santo Volto che venerava",
       "pt": "A Santa Face que venerava"
+    },
+    {
+      "src": "img/galeria/325/5.jpg",
+      "texto": "Tumba de Leo Papin Dupont en Tours",
+      "en": "Tomb of Léon Papin-Dupont in Tours",
+      "fr": "Tombe de Léon Papin-Dupont à Tours",
+      "it": "Tomba di Léon Papin-Dupont a Tours",
+      "pt": "Túmulo de Léon Papin-Dupont em Tours"
     }
   ],
   "7": [
