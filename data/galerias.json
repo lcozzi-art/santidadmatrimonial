@@ -2706,11 +2706,11 @@
   "12": [
     {
       "src": "img/galeria/12/1.jpg",
-      "texto": "Juan Pablo II contempla un retrato de Pedro junto a un obispo",
-      "en": "John Paul II looks at a portrait of Peter beside a bishop",
-      "fr": "Jean-Paul II contemple un portrait de Pierre aux côtés d'un évêque",
-      "it": "Giovanni Paolo II osserva un ritratto di Pietro accanto a un vescovo",
-      "pt": "João Paulo II contempla um retrato de Pedro junto a um bispo"
+      "texto": "Retrato de Pedro",
+      "en": "Portrait of Peter",
+      "fr": "Portrait de Pierre",
+      "it": "Ritratto di Pietro",
+      "pt": "Retrato de Pedro"
     },
     {
       "src": "img/galeria/12/2.jpg",
@@ -2730,11 +2730,11 @@
     },
     {
       "src": "img/galeria/12/4.jpg",
-      "texto": "Soldados japoneses vigilan a dos religiosas nativas durante la ocupación",
-      "en": "Japanese soldiers watch over two native religious sisters during the occupation",
-      "fr": "Des soldats japonais surveillent deux religieuses autochtones pendant l'occupation",
-      "it": "Soldati giapponesi sorvegliano due religiose native durante l'occupazione",
-      "pt": "Soldados japoneses vigiam duas religiosas nativas durante a ocupação"
+      "texto": "Soldados japoneses vigilan a religiosas nativas durante la ocupación",
+      "en": "Japanese soldiers guard native nuns during the occupation",
+      "fr": "Des soldats japonais surveillent des religieuses autochtones pendant l'occupation",
+      "it": "Soldati giapponesi sorvegliano religiose indigene durante l'occupazione",
+      "pt": "Soldados japoneses vigiam religiosas nativas durante a ocupação"
     },
     {
       "src": "img/galeria/12/5.jpg",
@@ -2754,27 +2754,27 @@
     },
     {
       "src": "img/galeria/12/7.jpg",
-      "texto": "Paula Ia Varpit, viuda de Pedro, con una foto de él",
-      "en": "Paula Ia Varpit, Peter's widow, with a photo of him",
-      "fr": "Paula Ia Varpit, veuve de Pierre, avec une photo de lui",
-      "it": "Paula Ia Varpit, vedova di Pietro, con una sua foto",
-      "pt": "Paula Ia Varpit, viúva de Pedro, com uma foto dele"
+      "texto": "Paula Ia Varpit, viuda de Pedro",
+      "en": "Paula Ia Varpit, Peter's widow",
+      "fr": "Paula Ia Varpit, veuve de Pierre",
+      "it": "Paula Ia Varpit, vedova di Pietro",
+      "pt": "Paula Ia Varpit, viúva de Pedro"
     },
     {
       "src": "img/galeria/12/8.jpg",
-      "texto": "Retrato de Pedro",
-      "en": "Portrait of Peter",
-      "fr": "Portrait de Pierre",
-      "it": "Ritratto di Pietro",
-      "pt": "Retrato de Pedro"
-    },
-    {
-      "src": "img/galeria/12/9.jpg",
       "texto": "Sello de Papúa Nueva Guinea por el centenario de Pedro (1912-2012): To Rot en la escuela de catequistas de Taliligap",
       "en": "Papua New Guinea stamp for Peter's centenary (1912-2012): To Rot at the Taliligap catechist school",
       "fr": "Timbre de Papouasie-Nouvelle-Guinée pour le centenaire de Pierre (1912-2012) : To Rot à l'école de catéchistes de Taliligap",
       "it": "Francobollo della Papua Nuova Guinea per il centenario di Pietro (1912-2012): To Rot nella scuola per catechisti di Taliligap",
       "pt": "Selo da Papua-Nova Guiné pelo centenário de Pedro (1912-2012): To Rot na escola de catequistas de Taliligap"
+    },
+    {
+      "src": "img/galeria/12/9.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
       "src": "img/galeria/12/10.jpg",
@@ -2786,11 +2786,11 @@
     },
     {
       "src": "img/galeria/12/11.jpg",
-      "texto": "Niños junto a la tumba de Pedro To Rot",
-      "en": "Children beside the grave of Peter To Rot",
-      "fr": "Des enfants près de la tombe de Pierre To Rot",
-      "it": "Bambini accanto alla tomba di Pietro To Rot",
-      "pt": "Crianças junto ao túmulo de Pedro To Rot"
+      "texto": "La sencilla tumba de Pedro To Rot",
+      "en": "The simple grave of Peter To Rot",
+      "fr": "La simple tombe de Pierre To Rot",
+      "it": "La semplice tomba di Pietro To Rot",
+      "pt": "O simples túmulo de Pedro To Rot"
     }
   ],
   "28": [
