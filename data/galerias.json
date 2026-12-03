@@ -2714,14 +2714,6 @@
     },
     {
       "src": "img/galeria/12/2.jpg",
-      "texto": "Capilla en Ramale (Papúa Nueva Guinea)",
-      "en": "Chapel in Ramale (Papua New Guinea)",
-      "fr": "Chapelle à Ramale (Papouasie-Nouvelle-Guinée)",
-      "it": "Cappella a Ramale (Papua Nuova Guinea)",
-      "pt": "Capela em Ramale (Papua-Nova Guiné)"
-    },
-    {
-      "src": "img/galeria/12/3.jpg",
       "texto": "To Valia, gran jefe y padre de Pedro",
       "en": "To Valia, great chief and Peter's father",
       "fr": "To Valia, grand chef et père de Pierre",
@@ -2729,7 +2721,7 @@
       "pt": "To Valia, grande chefe e pai de Pedro"
     },
     {
-      "src": "img/galeria/12/4.jpg",
+      "src": "img/galeria/12/3.jpg",
       "texto": "Soldados japoneses vigilan a religiosas nativas durante la ocupación",
       "en": "Japanese soldiers guard native nuns during the occupation",
       "fr": "Des soldats japonais surveillent des religieuses autochtones pendant l'occupation",
@@ -2737,7 +2729,7 @@
       "pt": "Soldados japoneses vigiam religiosas nativas durante a ocupação"
     },
     {
-      "src": "img/galeria/12/5.jpg",
+      "src": "img/galeria/12/4.jpg",
       "texto": "Suplemento del Post-Courier por la visita papal de 1995 para la beatificación de Pedro",
       "en": "Post-Courier supplement for the 1995 papal visit for Peter's beatification",
       "fr": "Supplément du Post-Courier pour la visite papale de 1995 en vue de la béatification de Pierre",
@@ -2745,7 +2737,7 @@
       "pt": "Suplemento do Post-Courier pela visita papal de 1995 para a beatificação de Pedro"
     },
     {
-      "src": "img/galeria/12/6.jpg",
+      "src": "img/galeria/12/5.jpg",
       "texto": "El cardenal Parolin bendice un cuadro de Pedro",
       "en": "Cardinal Parolin blesses a painting of Peter",
       "fr": "Le cardinal Parolin bénit un tableau de Pierre",
@@ -2753,7 +2745,7 @@
       "pt": "O cardeal Parolin abençoa um quadro de Pedro"
     },
     {
-      "src": "img/galeria/12/7.jpg",
+      "src": "img/galeria/12/6.jpg",
       "texto": "Paula Ia Varpit, viuda de Pedro",
       "en": "Paula Ia Varpit, Peter's widow",
       "fr": "Paula Ia Varpit, veuve de Pierre",
@@ -2761,7 +2753,7 @@
       "pt": "Paula Ia Varpit, viúva de Pedro"
     },
     {
-      "src": "img/galeria/12/8.jpg",
+      "src": "img/galeria/12/7.jpg",
       "texto": "Sello de Papúa Nueva Guinea por el centenario de Pedro (1912-2012): To Rot en la escuela de catequistas de Taliligap",
       "en": "Papua New Guinea stamp for Peter's centenary (1912-2012): To Rot at the Taliligap catechist school",
       "fr": "Timbre de Papouasie-Nouvelle-Guinée pour le centenaire de Pierre (1912-2012) : To Rot à l'école de catéchistes de Taliligap",
@@ -2769,7 +2761,7 @@
       "pt": "Selo da Papua-Nova Guiné pelo centenário de Pedro (1912-2012): To Rot na escola de catequistas de Taliligap"
     },
     {
-      "src": "img/galeria/12/9.jpg",
+      "src": "img/galeria/12/8.jpg",
       "texto": "",
       "en": "",
       "fr": "",
@@ -2777,12 +2769,20 @@
       "pt": ""
     },
     {
-      "src": "img/galeria/12/10.jpg",
+      "src": "img/galeria/12/9.jpg",
       "texto": "Rufina Ia Mama, hija de Pedro, saluda a Juan Pablo II en la beatificación (1995)",
       "en": "Rufina Ia Mama, Peter's daughter, greets John Paul II at the beatification (1995)",
       "fr": "Rufina Ia Mama, fille de Pierre, salue Jean-Paul II lors de la béatification (1995)",
       "it": "Rufina Ia Mama, figlia di Pietro, saluta Giovanni Paolo II alla beatificazione (1995)",
       "pt": "Rufina Ia Mama, filha de Pedro, cumprimenta João Paulo II na beatificação (1995)"
+    },
+    {
+      "src": "img/galeria/12/10.jpg",
+      "texto": "Capilla en Ramale (Papúa Nueva Guinea)",
+      "en": "Chapel in Ramale (Papua New Guinea)",
+      "fr": "Chapelle à Ramale (Papouasie-Nouvelle-Guinée)",
+      "it": "Cappella a Ramale (Papua Nuova Guinea)",
+      "pt": "Capela em Ramale (Papua-Nova Guiné)"
     },
     {
       "src": "img/galeria/12/11.jpg",
