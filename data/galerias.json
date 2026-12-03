@@ -2464,14 +2464,6 @@
     },
     {
       "src": "img/galeria/35/5.jpg",
-      "texto": "Félix, ya sacerdote dominico (padre Marie-Albert Leseur)",
-      "en": "Félix as a Dominican priest (Father Marie-Albert Leseur)",
-      "fr": "Félix, devenu prêtre dominicain (père Marie-Albert Leseur)",
-      "it": "Félix, ormai sacerdote domenicano (padre Marie-Albert Leseur)",
-      "pt": "Félix, já sacerdote dominicano (padre Marie-Albert Leseur)"
-    },
-    {
-      "src": "img/galeria/35/6.jpg",
       "texto": "Elisabeth en su escritorio",
       "en": "Elisabeth at her desk",
       "fr": "Elisabeth à son bureau",
@@ -2479,12 +2471,20 @@
       "pt": "Elisabeth em sua escrivaninha"
     },
     {
-      "src": "img/galeria/35/7.jpg",
+      "src": "img/galeria/35/6.jpg",
       "texto": "Retrato de Elisabeth",
       "en": "Portrait of Elisabeth",
       "fr": "Portrait d'Elisabeth",
       "it": "Ritratto di Elisabeth",
       "pt": "Retrato de Elisabeth"
+    },
+    {
+      "src": "img/galeria/35/7.jpg",
+      "texto": "Félix, ya sacerdote dominico (padre Marie-Albert Leseur)",
+      "en": "Félix as a Dominican priest (Father Marie-Albert Leseur)",
+      "fr": "Félix, devenu prêtre dominicain (père Marie-Albert Leseur)",
+      "it": "Félix, ormai sacerdote domenicano (padre Marie-Albert Leseur)",
+      "pt": "Félix, já sacerdote dominicano (padre Marie-Albert Leseur)"
     }
   ],
   "16": [
