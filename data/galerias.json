@@ -2092,5 +2092,55 @@
       "it": "Chiara ed Enrico salutano Benedetto XVI con Francesco",
       "pt": "Chiara e Enrico cumprimentam Bento XVI com Francesco"
     }
+  ],
+  "3": [
+    {
+      "src": "img/galeria/3/1.jpg",
+      "texto": "Grabado de 1748: San Aurelio y Santa Sabigoto (Natalia), San Félix y Santa Liliosa, con el monje San Jorge, mártires de Córdoba",
+      "en": "1748 engraving: Saint Aurelius and Saint Sabigotho (Natalia), Saint Felix and Saint Liliosa, with the monk Saint George, martyrs of Córdoba",
+      "fr": "Gravure de 1748 : saint Aurèle et sainte Sabigotho (Natalie), saint Félix et sainte Liliose, avec le moine saint Georges, martyrs de Cordoue",
+      "it": "Incisione del 1748: sant'Aurelio e santa Sabigoto (Natalia), san Felice e santa Liliosa, con il monaco san Giorgio, martiri di Cordova",
+      "pt": "Gravura de 1748: São Aurélio e Santa Sabigoto (Natália), São Félix e Santa Liliosa, com o monge São Jorge, mártires de Córdoba"
+    },
+    {
+      "src": "img/galeria/3/2.jpg",
+      "texto": "Representación de la boda de Aurelio y Natalia",
+      "en": "Depiction of the wedding of Aurelius and Natalia",
+      "fr": "Représentation du mariage d'Aurèle et Natalie",
+      "it": "Raffigurazione delle nozze di Aurelio e Natalia",
+      "pt": "Representação do casamento de Aurélio e Natália"
+    },
+    {
+      "src": "img/galeria/3/3.jpg",
+      "texto": "Estampa de Santa Liliosa",
+      "en": "Holy card of Saint Liliosa",
+      "fr": "Image pieuse de sainte Liliose",
+      "it": "Santino di santa Liliosa",
+      "pt": "Santinho de Santa Liliosa"
+    },
+    {
+      "src": "img/galeria/3/4.jpg",
+      "texto": "Martirio de cristianos en la Córdoba musulmana",
+      "en": "Martyrdom of Christians in Muslim Córdoba",
+      "fr": "Martyre de chrétiens dans la Cordoue musulmane",
+      "it": "Martirio di cristiani nella Cordova musulmana",
+      "pt": "Martírio de cristãos na Córdoba muçulmana"
+    },
+    {
+      "src": "img/galeria/3/5.jpg",
+      "texto": "San Eulogio de Córdoba, testigo y cronista de su martirio (Murillo)",
+      "en": "Saint Eulogius of Córdoba, witness and chronicler of their martyrdom (Murillo)",
+      "fr": "Saint Euloge de Cordoue, témoin et chroniqueur de leur martyre (Murillo)",
+      "it": "Sant'Eulogio di Cordova, testimone e cronista del loro martirio (Murillo)",
+      "pt": "Santo Eulógio de Córdoba, testemunha e cronista do seu martírio (Murillo)"
+    },
+    {
+      "src": "img/galeria/3/6.jpg",
+      "texto": "Ícono de San Aurelio y Santa Natalia",
+      "en": "Icon of Saint Aurelius and Saint Natalia",
+      "fr": "Icône de saint Aurèle et sainte Natalie",
+      "it": "Icona di sant'Aurelio e santa Natalia",
+      "pt": "Ícone de São Aurélio e Santa Natália"
+    }
   ]
 }
