@@ -665,7 +665,7 @@
   }
 
   // Novedades: data/noticias.json, newest first. Shows the 3 latest; "Ver todas" shows the rest.
-  // Each item: fecha (AAAA-MM-DD), titulo, texto, link (a ficha "#m9", a page or an outside link), foto (optional),
+  // Each item: fecha (AAAA-MM-DD), fuente (optional: the news outlet), titulo, texto, link (a ficha "#m9", a page or an outside link), foto (optional),
   // and optionally en/fr/it/pt: { titulo, texto }. Without a translation the item shows in Spanish.
   var NOTICIAS_VISIBLES = 3;
   function pintarNoticias(lista) {
@@ -681,12 +681,14 @@
       if (link && !fuera && link.charAt(0) !== "#") link = BASE + link;
       var d = n.fecha ? new Date(n.fecha + "T12:00:00") : null;
       var fecha = d && !isNaN(d) ? (fmt ? fmt.format(d) : n.fecha) : "";
-      var foto = n.foto ? '<img src="' + esc(/^https?:/.test(n.foto) ? n.foto : BASE + n.foto) + '" alt="" loading="lazy">' : "";
-      var cuerpo = foto + '<span class="noticia-txt">' + (fecha ? '<time datetime="' + esc(n.fecha) + '">' + esc(fecha) + '</time>' : "") +
+      var foto = n.foto ? '<img src="' + esc(/^https?:/.test(n.foto) ? n.foto : BASE + n.foto) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.parentNode.classList.add(\'sin-foto\');this.remove()">' : "";
+      var meta = [n.fuente ? esc(n.fuente) : "", fecha ? '<time datetime="' + esc(n.fecha) + '">' + esc(fecha) + '</time>' : ""].filter(Boolean).join(" · ");
+      var cuerpo = foto + '<span class="noticia-txt">' + (meta ? '<small>' + meta + '</small>' : "") +
         '<b>' + esc(titulo) + '</b>' + (texto ? '<span>' + esc(texto) + '</span>' : "") + '</span>';
       return '<li' + (i >= NOTICIAS_VISIBLES ? " hidden" : "") + (foto ? "" : ' class="sin-foto"') + '>' +
         (link ? '<a href="' + esc(link) + '"' + (fuera ? ' target="_blank" rel="noopener"' : "") + '>' + cuerpo + '</a>' : '<div>' + cuerpo + '</div>') + '</li>';
     }).join("");
+    $("noticias").classList.toggle("una", lista.length === 1);
     $("noticias").hidden = false;
     var btn = $("noticias-todas");
     btn.textContent = t("Ver todas") + " (" + lista.length + ")";
@@ -699,7 +701,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-03-galeria126";
+  var DATOS_V = "2026-12-03-noticias";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
