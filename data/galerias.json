@@ -2792,5 +2792,103 @@
       "it": "Bambini accanto alla tomba di Pietro To Rot",
       "pt": "Crianças junto ao túmulo de Pedro To Rot"
     }
+  ],
+  "28": [
+    {
+      "src": "img/galeria/28/1.jpg",
+      "texto": "Vittorio leyendo",
+      "en": "Vittorio reading",
+      "fr": "Vittorio en train de lire",
+      "it": "Vittorio mentre legge",
+      "pt": "Vittorio lendo"
+    },
+    {
+      "src": "img/galeria/28/2.jpg",
+      "texto": "Vittorio con un bebé en brazos",
+      "en": "Vittorio holding a baby",
+      "fr": "Vittorio avec un bébé dans les bras",
+      "it": "Vittorio con un neonato in braccio",
+      "pt": "Vittorio com um bebê no colo"
+    },
+    {
+      "src": "img/galeria/28/3.jpg",
+      "texto": "Vittorio junto a una joven",
+      "en": "Vittorio with a young woman",
+      "fr": "Vittorio avec une jeune femme",
+      "it": "Vittorio con una ragazza",
+      "pt": "Vittorio ao lado de uma jovem"
+    },
+    {
+      "src": "img/galeria/28/4.jpg",
+      "texto": "Vittorio con su guardapolvo de médico",
+      "en": "Vittorio in his doctor's white coat",
+      "fr": "Vittorio dans sa blouse de médecin",
+      "it": "Vittorio con il camice da medico",
+      "pt": "Vittorio com seu jaleco de médico"
+    },
+    {
+      "src": "img/galeria/28/5.jpg",
+      "texto": "Vittorio con sus colegas del hospital",
+      "en": "Vittorio with his hospital colleagues",
+      "fr": "Vittorio avec ses collègues de l'hôpital",
+      "it": "Vittorio con i colleghi dell'ospedale",
+      "pt": "Vittorio com seus colegas do hospital"
+    },
+    {
+      "src": "img/galeria/28/6.jpg",
+      "texto": "Vittorio y Lia con su hijo",
+      "en": "Vittorio and Lia with their son",
+      "fr": "Vittorio et Lia avec leur fils",
+      "it": "Vittorio e Lia con il figlio",
+      "pt": "Vittorio e Lia com o filho"
+    },
+    {
+      "src": "img/galeria/28/7.jpg",
+      "texto": "Vittorio y Lia con niños de la familia",
+      "en": "Vittorio and Lia with children of the family",
+      "fr": "Vittorio et Lia avec des enfants de la famille",
+      "it": "Vittorio e Lia con bambini della famiglia",
+      "pt": "Vittorio e Lia com crianças da família"
+    },
+    {
+      "src": "img/galeria/28/8.jpg",
+      "texto": "Vittorio y Lia de jóvenes",
+      "en": "Vittorio and Lia when they were young",
+      "fr": "Vittorio et Lia dans leur jeunesse",
+      "it": "Vittorio e Lia da giovani",
+      "pt": "Vittorio e Lia quando jovens"
+    },
+    {
+      "src": "img/galeria/28/9.jpg",
+      "texto": "Vittorio y Lia saludan a Juan Pablo II",
+      "en": "Vittorio and Lia greet John Paul II",
+      "fr": "Vittorio et Lia saluent Jean-Paul II",
+      "it": "Vittorio e Lia salutano Giovanni Paolo II",
+      "pt": "Vittorio e Lia cumprimentam João Paulo II"
+    },
+    {
+      "src": "img/galeria/28/10.jpg",
+      "texto": "Vittorio en una excursión a la montaña con un grupo de chicos",
+      "en": "Vittorio on a mountain outing with a group of young people",
+      "fr": "Vittorio lors d'une excursion en montagne avec un groupe de jeunes",
+      "it": "Vittorio in gita in montagna con un gruppo di ragazzi",
+      "pt": "Vittorio num passeio à montanha com um grupo de jovens"
+    },
+    {
+      "src": "img/galeria/28/11.jpg",
+      "texto": "Vittorio y Lia",
+      "en": "Vittorio and Lia",
+      "fr": "Vittorio et Lia",
+      "it": "Vittorio e Lia",
+      "pt": "Vittorio e Lia"
+    },
+    {
+      "src": "img/galeria/28/12.jpg",
+      "texto": "Vittorio y Lia, sonrientes, en una reunión",
+      "en": "Vittorio and Lia, smiling, at a gathering",
+      "fr": "Vittorio et Lia, souriants, lors d'une réunion",
+      "it": "Vittorio e Lia, sorridenti, a un incontro",
+      "pt": "Vittorio e Lia, sorridentes, num encontro"
+    }
   ]
 }
