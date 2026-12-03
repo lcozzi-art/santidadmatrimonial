@@ -1,14 +1,50 @@
 [
   {
     "fecha": "2026-12-03",
+    "fuente": "La Nación",
+    "titulo": "Dos hijas de Enrique Shaw recuerdan el lado más íntimo de su padre",
+    "texto": "Elsa María y Sara María Shaw cuentan cómo era en casa «el empresario de Dios», padre de nueve hijos con Cecilia Bunge, que será beatificado el 17 de abril.",
+    "link": "https://www.lanacion.com.ar/sociedad/dos-hijas-de-enrique-shaw-recuerdan-el-lado-mas-intimo-del-empresario-argentino-que-sera-beato-nid03122026/",
+    "foto": "https://www.lanacion.com.ar/resizer/v2/sara-maria-y-elsa-maria-shaw-son-dos-de-los-nueve-IGYNSQTN4JBRJD5BGEC7G5R2EY.jpg?auth=7e018203c4e7702d19030a6b7be6019f67447f1344e2cb218b77f4ad195cdf44&width=400&height=400&quality=70&smart=true",
+    "en": {
+      "titulo": "Two of Enrique Shaw's daughters recall the most personal side of their father",
+      "texto": "Elsa María and Sara María Shaw describe what \"God's businessman\" was like at home: father of nine with Cecilia Bunge, to be beatified on April 17."
+    },
+    "fr": {
+      "titulo": "Deux filles d'Enrique Shaw évoquent le côté le plus intime de leur père",
+      "texto": "Elsa María et Sara María Shaw racontent comment était à la maison « l'entrepreneur de Dieu », père de neuf enfants avec Cecilia Bunge, qui sera béatifié le 17 avril."
+    },
+    "it": {
+      "titulo": "Due figlie di Enrique Shaw ricordano il lato più intimo del padre",
+      "texto": "Elsa María e Sara María Shaw raccontano com'era in casa «l'imprenditore di Dio», padre di nove figli con Cecilia Bunge, che sarà beatificato il 17 aprile."
+    },
+    "pt": {
+      "titulo": "Duas filhas de Enrique Shaw relembram o lado mais íntimo do pai",
+      "texto": "Elsa María e Sara María Shaw contam como era em casa o \"empresário de Deus\", pai de nove filhos com Cecilia Bunge, que será beatificado em 17 de abril."
+    }
+  },
+  {
+    "fecha": "2026-12-03",
     "fuente": "AICA",
     "titulo": "Enrique Shaw será beatificado el 17 de abril de 2027 en Buenos Aires",
     "texto": "La ceremonia será en la catedral metropolitana, presidida por el cardenal Ángel Fernández Artime como enviado del Papa. Lo anunció el arzobispo Jorge García Cuerva.",
     "link": "https://aica.org/noticia-enrique-shaw-ser-beatificado-en-buenos-aires-el-17-de-abril-de-2027",
     "foto": "https://aica.org/imagenes/noticias/enrique-shaw-ser-beatificado-en-buenos-aires-el-17-de-abril-de-2027-AmVj.jpg",
-    "en": { "titulo": "Enrique Shaw will be beatified on April 17, 2027, in Buenos Aires", "texto": "The ceremony will take place in the metropolitan cathedral, presided over by Cardinal Ángel Fernández Artime as the Pope's envoy. Archbishop Jorge García Cuerva made the announcement." },
-    "fr": { "titulo": "Enrique Shaw sera béatifié le 17 avril 2027 à Buenos Aires", "texto": "La cérémonie aura lieu dans la cathédrale métropolitaine, présidée par le cardinal Ángel Fernández Artime, envoyé du Pape. L'annonce a été faite par l'archevêque Jorge García Cuerva." },
-    "it": { "titulo": "Enrique Shaw sarà beatificato il 17 aprile 2027 a Buenos Aires", "texto": "La cerimonia si terrà nella cattedrale metropolitana e sarà presieduta dal cardinale Ángel Fernández Artime, inviato del Papa. Lo ha annunciato l'arcivescovo Jorge García Cuerva." },
-    "pt": { "titulo": "Enrique Shaw será beatificado em 17 de abril de 2027 em Buenos Aires", "texto": "A cerimônia será na catedral metropolitana, presidida pelo cardeal Ángel Fernández Artime como enviado do Papa. O anúncio foi feito pelo arcebispo Jorge García Cuerva." }
+    "en": {
+      "titulo": "Enrique Shaw will be beatified on April 17, 2027, in Buenos Aires",
+      "texto": "The ceremony will take place in the metropolitan cathedral, presided over by Cardinal Ángel Fernández Artime as the Pope's envoy. Archbishop Jorge García Cuerva made the announcement."
+    },
+    "fr": {
+      "titulo": "Enrique Shaw sera béatifié le 17 avril 2027 à Buenos Aires",
+      "texto": "La cérémonie aura lieu dans la cathédrale métropolitaine, présidée par le cardinal Ángel Fernández Artime, envoyé du Pape. L'annonce a été faite par l'archevêque Jorge García Cuerva."
+    },
+    "it": {
+      "titulo": "Enrique Shaw sarà beatificato il 17 aprile 2027 a Buenos Aires",
+      "texto": "La cerimonia si terrà nella cattedrale metropolitana e sarà presieduta dal cardinale Ángel Fernández Artime, inviato del Papa. Lo ha annunciato l'arcivescovo Jorge García Cuerva."
+    },
+    "pt": {
+      "titulo": "Enrique Shaw será beatificado em 17 de abril de 2027 em Buenos Aires",
+      "texto": "A cerimônia será na catedral metropolitana, presidida pelo cardeal Ángel Fernández Artime como enviado do Papa. O anúncio foi feito pelo arcebispo Jorge García Cuerva."
+    }
   }
 ]
