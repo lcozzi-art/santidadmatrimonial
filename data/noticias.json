@@ -1,0 +1,30 @@
+[
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Nueva galería de fotos de Luis y Celia Martin",
+    "texto": "La ficha de los padres de santa Teresita suma diez fotos de su vida familiar en Alençon y Lisieux.",
+    "link": "#m9",
+    "foto": "img/galeria/9/2.jpg"
+  },
+  {
+    "fecha": "2026-11-20",
+    "titulo": "El sitio ya está en portugués",
+    "texto": "Las fichas, las reseñas y el podcast se pueden recorrer ahora también en português.",
+    "link": "pt/",
+    "foto": "img/27.jpg"
+  },
+  {
+    "fecha": "2026-11-05",
+    "titulo": "Presentación del libro en Radio María",
+    "texto": "El video de la presentación de «Caminos de Santidad Matrimonial» en Radio María Argentina.",
+    "link": "https://www.youtube.com/watch?v=MayGoZyEEkA",
+    "foto": "img/libro-tapa.jpg"
+  },
+  {
+    "fecha": "2026-10-15",
+    "titulo": "Galería de Enrique Shaw y Cecilia Bunge",
+    "texto": "Fotos de la familia Shaw, desde la Escuela Naval hasta sus años de empresario.",
+    "link": "#m22",
+    "foto": "img/galeria/22/1.jpg"
+  }
+]

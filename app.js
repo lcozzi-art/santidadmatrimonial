@@ -664,6 +664,40 @@
     ruta(); idioma();
   }
 
+  // Novedades: data/noticias.json, newest first. Shows the 3 latest; "Ver todas" shows the rest.
+  // Each item: fecha (AAAA-MM-DD), titulo, texto, link (a ficha "#m9", a page or an outside link), foto (optional),
+  // and optionally en/fr/it/pt: { titulo, texto }. Without a translation the item shows in Spanish.
+  var NOTICIAS_VISIBLES = 3;
+  function pintarNoticias(lista) {
+    lista = (lista || []).filter(function (n) { return n && n.titulo; })
+      .sort(function (a, b) { return String(b.fecha || "").localeCompare(String(a.fecha || "")); });
+    if (!lista.length) return;
+    var fmt;
+    try { fmt = new Intl.DateTimeFormat(LOCALE === "pt" ? "pt-BR" : LOCALE, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+    $("noticias-lista").innerHTML = lista.map(function (n, i) {
+      var tr = n[LOCALE] || {};
+      var titulo = tr.titulo || n.titulo, texto = tr.texto || n.texto || "";
+      var link = n.link || "", fuera = /^https?:/.test(link);
+      if (link && !fuera && link.charAt(0) !== "#") link = BASE + link;
+      var d = n.fecha ? new Date(n.fecha + "T12:00:00") : null;
+      var fecha = d && !isNaN(d) ? (fmt ? fmt.format(d) : n.fecha) : "";
+      var foto = n.foto ? '<img src="' + esc(/^https?:/.test(n.foto) ? n.foto : BASE + n.foto) + '" alt="" loading="lazy">' : "";
+      var cuerpo = foto + '<span class="noticia-txt">' + (fecha ? '<time datetime="' + esc(n.fecha) + '">' + esc(fecha) + '</time>' : "") +
+        '<b>' + esc(titulo) + '</b>' + (texto ? '<span>' + esc(texto) + '</span>' : "") + '</span>';
+      return '<li' + (i >= NOTICIAS_VISIBLES ? " hidden" : "") + (foto ? "" : ' class="sin-foto"') + '>' +
+        (link ? '<a href="' + esc(link) + '"' + (fuera ? ' target="_blank" rel="noopener"' : "") + '>' + cuerpo + '</a>' : '<div>' + cuerpo + '</div>') + '</li>';
+    }).join("");
+    $("noticias").hidden = false;
+    var btn = $("noticias-todas");
+    btn.textContent = t("Ver todas") + " (" + lista.length + ")";
+    btn.hidden = lista.length <= NOTICIAS_VISIBLES;
+    btn.onclick = function () {
+      var abiertas = $("noticias").classList.toggle("todas");
+      $("noticias-lista").querySelectorAll("li").forEach(function (li, i) { li.hidden = !abiertas && i >= NOTICIAS_VISIBLES; });
+      btn.textContent = abiertas ? t("Ver menos") : t("Ver todas") + " (" + lista.length + ")";
+    };
+  }
+
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
   var DATOS_V = "2026-12-03-galeria126";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
@@ -672,6 +706,7 @@
   listo.catch(function () {
     $("conteo").textContent = t("No se pudieron cargar los datos. Recargá la página.");
   });
+  leer("data/noticias.json").then(pintarNoticias).catch(function () {});
   // The reseñas arrive after the cards; an open ficha is redrawn once they do.
   Promise.all([leer("data/resenas.json"), TR.resenas ? leer(TR.resenas).catch(function () { return {}; }) : null, listo,
                leer("data/galerias.json").catch(function () { return {}; })])
