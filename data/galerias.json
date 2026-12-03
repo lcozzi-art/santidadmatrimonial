@@ -2432,11 +2432,11 @@
   "35": [
     {
       "src": "img/galeria/35/1.jpg",
-      "texto": "Retrato pintado de Elisabeth",
-      "en": "Painted portrait of Elisabeth",
-      "fr": "Portrait peint d'Elisabeth",
-      "it": "Ritratto dipinto di Elisabeth",
-      "pt": "Retrato pintado de Elisabeth"
+      "texto": "Retrato de Elisabeth joven",
+      "en": "Portrait of the young Elisabeth",
+      "fr": "Portrait d'Elisabeth jeune",
+      "it": "Ritratto di Elisabeth da giovane",
+      "pt": "Retrato de Elisabeth jovem"
     },
     {
       "src": "img/galeria/35/2.jpg",
@@ -2448,19 +2448,19 @@
     },
     {
       "src": "img/galeria/35/3.jpg",
-      "texto": "Estampa en recuerdo de Elisabeth, con su lema: «Toda alma que se eleva, eleva al mundo»",
-      "en": "Memorial card of Elisabeth, with her motto: \"Every soul that rises, raises the world\"",
-      "fr": "Image souvenir d'Elisabeth, avec sa devise : « Toute âme qui s'élève élève le monde »",
-      "it": "Santino in ricordo di Elisabeth, con il suo motto: «Ogni anima che si eleva, eleva il mondo»",
-      "pt": "Santinho em memória de Elisabeth, com o seu lema: «Toda alma que se eleva, eleva o mundo»"
+      "texto": "Estampa en memoria de Elisabeth, con la frase que escribió a su hermana: «Toda alma que se eleva, eleva al mundo»",
+      "en": "Holy card in memory of Elisabeth, with the words she wrote to her sister: “Every soul that rises, raises the world”",
+      "fr": "Image en mémoire d'Elisabeth, avec la phrase qu'elle écrivit à sa sœur : « Toute âme qui s'élève élève le monde »",
+      "it": "Santino in memoria di Elisabeth, con la frase che scrisse alla sorella: «Ogni anima che si eleva, eleva il mondo»",
+      "pt": "Santinho em memória de Elisabeth, com a frase que escreveu à irmã: «Toda alma que se eleva, eleva o mundo»"
     },
     {
       "src": "img/galeria/35/4.jpg",
-      "texto": "Félix y Elisabeth juntos",
-      "en": "Félix and Elisabeth together",
-      "fr": "Félix et Elisabeth ensemble",
-      "it": "Félix ed Elisabeth insieme",
-      "pt": "Félix e Elisabeth juntos"
+      "texto": "Félix y Elisabeth",
+      "en": "Félix and Elisabeth",
+      "fr": "Félix et Elisabeth",
+      "it": "Félix e Elisabeth",
+      "pt": "Félix e Elisabeth"
     },
     {
       "src": "img/galeria/35/5.jpg",
@@ -2472,11 +2472,11 @@
     },
     {
       "src": "img/galeria/35/6.jpg",
-      "texto": "Elisabeth escribiendo en su escritorio",
-      "en": "Elisabeth writing at her desk",
-      "fr": "Elisabeth écrivant à son bureau",
-      "it": "Elisabeth mentre scrive alla scrivania",
-      "pt": "Elisabeth escrevendo à sua escrivaninha"
+      "texto": "Elisabeth en su escritorio",
+      "en": "Elisabeth at her desk",
+      "fr": "Elisabeth à son bureau",
+      "it": "Elisabeth alla sua scrivania",
+      "pt": "Elisabeth em sua escrivaninha"
     },
     {
       "src": "img/galeria/35/7.jpg",
