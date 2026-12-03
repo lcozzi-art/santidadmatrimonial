@@ -664,7 +664,7 @@
     ruta(); idioma();
   }
 
-  // Novedades: data/noticias.json, newest first. Shows the 3 latest; "Ver todas" shows the rest.
+  // Noticias: data/noticias.json, newest first. Shows the 3 latest; "Ver todas" shows the rest.
   // Each item: fecha (AAAA-MM-DD), fuente (optional: the news outlet), titulo, texto, link (a ficha "#m9", a page or an outside link), foto (optional),
   // and optionally en/fr/it/pt: { titulo, texto }. Without a translation the item shows in Spanish.
   var NOTICIAS_VISIBLES = 3;

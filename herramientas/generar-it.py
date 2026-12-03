@@ -11,8 +11,8 @@ import traducir_html
 
 # (español, italiano). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
-    # Novedades
-    ('<h2 id="noticias-tit">Novedades</h2>', '<h2 id="noticias-tit">Notizie</h2>'),
+    # Noticias
+    ('<h2 id="noticias-tit">Noticias</h2>', '<h2 id="noticias-tit">Notizie</h2>'),
     ('id="noticias-todas" hidden>Ver todas</button>', 'id="noticias-todas" hidden>Vedi tutte</button>'),
     # Cabecera y metadatos
     ('<html lang="es">', '<html lang="it">'),
