@@ -2358,6 +2358,14 @@
   "25": [
     {
       "src": "img/galeria/25/1.jpg",
+      "texto": "Marcello, como médico militar, y Elsa",
+      "en": "Marcello, as a military doctor, and Elsa",
+      "fr": "Marcello, médecin militaire, et Elsa",
+      "it": "Marcello, come medico militare, ed Elsa",
+      "pt": "Marcello, como médico militar, e Elsa"
+    },
+    {
+      "src": "img/galeria/25/2.jpg",
       "texto": "Marcello a los 11 o 12 años",
       "en": "Marcello at 11 or 12 years old",
       "fr": "Marcello à 11 ou 12 ans",
@@ -2365,7 +2373,7 @@
       "pt": "Marcello aos 11 ou 12 anos"
     },
     {
-      "src": "img/galeria/25/2.jpg",
+      "src": "img/galeria/25/3.jpg",
       "texto": "Marcello con sus compañeros de armas, como oficial médico",
       "en": "Marcello with his fellow soldiers, as a medical officer",
       "fr": "Marcello avec ses compagnons d'armes, comme officier médecin",
@@ -2373,7 +2381,7 @@
       "pt": "Marcello com os seus companheiros de armas, como oficial médico"
     },
     {
-      "src": "img/galeria/25/3.jpg",
+      "src": "img/galeria/25/4.jpg",
       "texto": "Marcello y Elsa en los años 30",
       "en": "Marcello and Elsa in the 1930s",
       "fr": "Marcello et Elsa dans les années 1930",
@@ -2381,7 +2389,7 @@
       "pt": "Marcello e Elsa nos anos 30"
     },
     {
-      "src": "img/galeria/25/4.jpg",
+      "src": "img/galeria/25/5.jpg",
       "texto": "Marcello con sus hijos en Florencia",
       "en": "Marcello with his children in Florence",
       "fr": "Marcello avec ses enfants à Florence",
@@ -2389,7 +2397,7 @@
       "pt": "Marcello com os filhos em Florença"
     },
     {
-      "src": "img/galeria/25/5.jpg",
+      "src": "img/galeria/25/6.jpg",
       "texto": "Marcello en 1938",
       "en": "Marcello in 1938",
       "fr": "Marcello en 1938",
@@ -2397,15 +2405,15 @@
       "pt": "Marcello em 1938"
     },
     {
-      "src": "img/galeria/25/6.jpg",
-      "texto": "Marcello con otros seminaristas en el seminario de Venecia",
-      "en": "Marcello with other seminarians at the seminary in Venice",
-      "fr": "Marcello avec d'autres séminaristes au séminaire de Venise",
-      "it": "Marcello con altri seminaristi al seminario di Venezia",
-      "pt": "Marcello com outros seminaristas no seminário de Veneza"
+      "src": "img/galeria/25/7.jpg",
+      "texto": "Marcello y seminaristas en el seminario de Venecia",
+      "en": "Marcello and seminarians at the seminary of Venice",
+      "fr": "Marcello et des séminaristes au séminaire de Venise",
+      "it": "Marcello e seminaristi nel seminario di Venezia",
+      "pt": "Marcello e seminaristas no seminário de Veneza"
     },
     {
-      "src": "img/galeria/25/7.jpg",
+      "src": "img/galeria/25/8.jpg",
       "texto": "Marcello, párroco de San Giusto (Trieste)",
       "en": "Marcello, parish priest of San Giusto (Trieste)",
       "fr": "Marcello, curé de San Giusto (Trieste)",
@@ -2413,20 +2421,12 @@
       "pt": "Marcello, pároco de San Giusto (Trieste)"
     },
     {
-      "src": "img/galeria/25/8.jpg",
-      "texto": "Los restos de Marcello, revestido con la sotana",
-      "en": "Marcello's body, dressed in his cassock",
-      "fr": "La dépouille de Marcello, revêtue de la soutane",
-      "it": "La salma di Marcello, con la talare",
-      "pt": "Os restos mortais de Marcello, revestido com a batina"
-    },
-    {
       "src": "img/galeria/25/9.jpg",
-      "texto": "Marcello, con uniforme militar, y Elsa",
-      "en": "Marcello, in military uniform, and Elsa",
-      "fr": "Marcello, en uniforme militaire, et Elsa",
-      "it": "Marcello, in uniforme militare, ed Elsa",
-      "pt": "Marcello, de uniforme militar, e Elsa"
+      "texto": "Los restos de Marcello, revestido en su sotana",
+      "en": "Marcello's remains, clothed in his cassock",
+      "fr": "Les restes de Marcello, revêtu de sa soutane",
+      "it": "Le spoglie di Marcello, rivestito della sua talare",
+      "pt": "Os restos de Marcello, revestido com sua batina"
     }
   ],
   "35": [
