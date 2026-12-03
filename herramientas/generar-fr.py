@@ -15,6 +15,9 @@ import traducir_html
 
 # (español, francés). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
+    # Noticias
+    ('<h2 id="noticias-tit">Noticias</h2>', '<h2 id="noticias-tit">Actualités</h2>'),
+    ('id="noticias-todas" hidden>Ver todas</button>', 'id="noticias-todas" hidden>Tout voir</button>'),
     # Cabecera y metadatos
     ('<html lang="es">', '<html lang="fr">'),
     ('<title>Santidad Matrimonial</title>', '<title>Santidad Matrimonial · Saints époux</title>'),

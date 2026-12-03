@@ -11,6 +11,9 @@ import traducir_html
 
 # (español, portugués). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
+    # Noticias
+    ('<h2 id="noticias-tit">Noticias</h2>', '<h2 id="noticias-tit">Notícias</h2>'),
+    ('id="noticias-todas" hidden>Ver todas</button>', 'id="noticias-todas" hidden>Ver todas</button>'),
     # Cabecera y metadatos
     ('<html lang="es">', '<html lang="pt">'),
     ('<title>Santidad Matrimonial</title>', '<title>Santidad Matrimonial · Esposos santos</title>'),

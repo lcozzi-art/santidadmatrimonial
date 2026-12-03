@@ -21,6 +21,7 @@ window.TRADUCCION = {
       .replace(/\bhijos\b/g, "children").replace(/\bhijo\b/g, "son").replace(/\by\b/g, "and");
   },
   ui: {
+    "Ver todas": "See all", "Ver menos": "See less",
     "Galería": "Gallery", "{n} fotos": "{n} photos", "Ver foto {n}": "View photo {n}", "Ver las fotos": "View the photos", "Cerrar": "Close", "Foto anterior": "Previous photo", "Foto siguiente": "Next photo",
     "Santo": "Saint", "Santos": "Saints",
     "Beato": "Blessed", "Beatos": "Blessed",
