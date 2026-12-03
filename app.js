@@ -83,7 +83,7 @@
   function aplicarFiltros() {
     var q = norm($("q").value).trim();
     var pais = elegidos("f-pais"), siglo = elegidos("f-siglo"), ref = elegidos("f-ref"), mes = elegidos("f-mes");
-    var ambos = $("f-ambos").checked, religiosos = $("f-religiosos").checked || ref.indexOf("religioso/a") >= 0, pod = $("f-podcast").checked;
+    var ambos = $("f-ambos").checked, religiosos = $("f-religiosos").checked || ref.indexOf("religioso/a") >= 0;
     var algunaEtapa = Object.keys(etapasActivas).some(function (k) { return etapasActivas[k]; });
     filtrados = datos.filter(function (m) {
       if (algunaEtapa && !etapasActivas[m.proceso]) return false;
@@ -93,7 +93,6 @@
       if (mes.length && mes.indexOf(m._mes) < 0) return false;
       if (ambos && !m.ambos) return false;
       if (!religiosos && m.referencia === "religioso/a") return false;
-      if (pod && !m.podcast) return false;
       if (q && m._txt.indexOf(q) < 0) return false;
       return true;
     });
@@ -464,7 +463,7 @@
   function filtrarDesde(filtro) {
     var p = filtro.split("|"), tipo = p[0], valor = p[1];
     $("q").value = "";
-    ["f-ambos", "f-podcast"].forEach(function (id) { $(id).checked = false; });
+    ["f-ambos"].forEach(function (id) { $(id).checked = false; });
     $("f-religiosos").checked = true; // the bars count every case
     ["f-pais", "f-siglo", "f-ref", "f-mes"].forEach(function (id) {
       $(id).querySelectorAll("input").forEach(function (i) { i.checked = false; });
@@ -574,7 +573,7 @@
     tooltip();
     if (CANAL_PODCAST) { $("canal").href = CANAL_PODCAST; $("canal-wrap").hidden = false; }
 
-    ["q", "f-orden", "f-ambos", "f-religiosos", "f-podcast"].forEach(function (id) {
+    ["q", "f-orden", "f-ambos", "f-religiosos"].forEach(function (id) {
       $(id).addEventListener(id === "q" ? "input" : "change", aplicarFiltros);
     });
     var multis = ["f-pais", "f-siglo", "f-ref", "f-mes"];
