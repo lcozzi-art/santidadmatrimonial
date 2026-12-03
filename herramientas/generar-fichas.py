@@ -14,7 +14,6 @@ import html
 import json
 import re
 import shutil
-import unicodedata
 from pathlib import Path
 
 from PIL import Image
@@ -28,11 +27,6 @@ VER = {"es": "Ver la ficha", "en": "See the couple", "fr": "Voir la fiche", "it"
 LARGO_DESC = 200
 
 
-def solo_letras(s):
-    s = unicodedata.normalize("NFD", s or "").lower()
-    return re.sub(r"[^a-z0-9]", "", "".join(c for c in s if not unicodedata.combining(c)))
-
-
 def recortar(s, n):
     s = re.sub(r"\s+", " ", s).strip()
     if len(s) <= n:
@@ -44,12 +38,41 @@ def mayuscula(s):
     return s[:1].upper() + s[1:] if s else s
 
 
-def descripcion(m):
-    d, r = (m.get("descripcion") or "").strip(), (m.get("resumen") or "").strip()
-    partes = [mayuscula(d)] if d else []
-    if r and solo_letras(r) != solo_letras(d):
-        partes.append(mayuscula(r))
-    texto = ". ".join(p.rstrip(".") for p in partes)
+MESES = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"]
+
+
+def textos_i18n(idioma):
+    """Rótulo "Fiesta o Memoria" y nombres de los meses, tomados de i18n-<idioma>.js."""
+    if idioma == "es":
+        return "Fiesta o Memoria", {}
+    js = (RAIZ / f"i18n-{idioma}.js").read_text(encoding="utf-8")
+    rotulo = re.search(r'"Fiesta o Memoria": "([^"]+)"', js).group(1)
+    meses = {m: re.search(r'"%s": "([^"]+)"' % m, js[js.index("meses:"):]).group(1) for m in MESES}
+    return rotulo, meses
+
+
+def fecha(s, idioma, meses):
+    """Igual que fecha() de i18n-<idioma>.js: "12 de julio" -> "July 12", "12 juillet", ..."""
+    x = re.match(r"^(\d{1,2}) de (\w+)$", s)
+    mes = x and meses.get(x.group(2).capitalize())
+    if idioma == "es" or not mes:
+        return s
+    d = x.group(1)
+    if idioma == "en":
+        return f"{mes} {d}"
+    if idioma == "fr":
+        return ("1er" if d == "1" else d) + " " + mes.lower()
+    if idioma == "it":
+        return ("1º" if d == "1" else d) + " " + mes.lower()
+    return ("1º" if d == "1" else d) + " de " + mes.lower()
+
+
+def descripcion(m, idioma, rotulo, meses):
+    """Descripción de la ficha y su fecha de culto (no la de los siervos de Dios, que no tienen culto público)."""
+    partes = [mayuscula((m.get("descripcion") or "").strip()).rstrip(".")]
+    if m.get("fiesta") and m.get("proceso") != "SdD":
+        partes.append(fecha(m["fiesta"], idioma, meses))
+    texto = " · ".join(p for p in partes if p)
     return recortar(texto, LARGO_DESC) if texto else ""
 
 
@@ -73,7 +96,7 @@ def medidas(ruta):
     return _medidas[ruta]
 
 
-def pagina(m, idioma, loc, desc_sitio):
+def pagina(m, idioma, loc, desc_sitio, rotulo, meses):
     e = html.escape
     pre = "" if idioma == "es" else idioma + "/"
     url = SITIO + pre + "m/%d/" % m["id"]
@@ -83,7 +106,7 @@ def pagina(m, idioma, loc, desc_sitio):
     else:
         img, (w, h) = SITIO + "og-image.png", medidas("og-image.png")
     titulo = m.get("titulo") or m.get("nombres")
-    desc = descripcion(m) or desc_sitio
+    desc = descripcion(m, idioma, rotulo, meses) or desc_sitio
     return f"""<!doctype html>
 <html lang="{idioma}">
 <head>
@@ -126,18 +149,19 @@ def main():
         if idioma != "es":
             tr = json.loads((RAIZ / f"data/{idioma}.json").read_text(encoding="utf-8")).get("matrimonios", {})
         loc, desc_sitio = locale(idioma), descripcion_sitio(idioma)
+        rotulo, meses = textos_i18n(idioma)
         if carpeta.exists():
             shutil.rmtree(carpeta)  # así no quedan páginas de fichas borradas
         for m0 in base:
             m = dict(m0)
             x = tr.get(str(m["id"]))
             if x:
-                for k in ("titulo", "nombres", "descripcion", "resumen"):
+                for k in ("titulo", "nombres", "descripcion"):
                     if x.get(k) is not None and m.get(k):
                         m[k] = x[k]
             destino = carpeta / str(m["id"]) / "index.html"
             destino.parent.mkdir(parents=True, exist_ok=True)
-            destino.write_text(pagina(m, idioma, loc, desc_sitio), encoding="utf-8")
+            destino.write_text(pagina(m, idioma, loc, desc_sitio, rotulo, meses), encoding="utf-8")
             total += 1
     print(f"{total} páginas generadas ({len(base)} fichas × {len(IDIOMAS)} idiomas)")
 
