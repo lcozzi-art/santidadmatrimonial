@@ -71,8 +71,8 @@ def descripcion(m, idioma, rotulo, meses):
     """Descripción de la ficha y su fecha de culto (no la de los siervos de Dios, que no tienen culto público)."""
     partes = [mayuscula((m.get("descripcion") or "").strip()).rstrip(".")]
     if m.get("fiesta") and m.get("proceso") != "SdD":
-        partes.append(rotulo + (" : " if idioma == "fr" else ": ") + fecha(m["fiesta"], idioma, meses))
-    texto = ". ".join(p for p in partes if p)
+        partes.append(fecha(m["fiesta"], idioma, meses))
+    texto = " · ".join(p for p in partes if p)
     return recortar(texto, LARGO_DESC) if texto else ""
 
 
