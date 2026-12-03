@@ -2644,5 +2644,63 @@
       "it": "San Gerardo e sant'Emerico (Imre), figlio di Stefano e Gisella (vetrata)",
       "pt": "São Gerardo e Santo Emerico (Imre), filho de Estêvão e Gisela (vitral)"
     }
+  ],
+  "14": [
+    {
+      "src": "img/galeria/14/1.jpg",
+      "texto": "Estampa de Ana María rodeada de niños en su hogar",
+      "en": "Holy card of Anna Maria surrounded by children at home",
+      "fr": "Image pieuse d'Anna Maria entourée d'enfants dans son foyer",
+      "it": "Santino di Anna Maria circondata da bambini nella sua casa",
+      "pt": "Santinho de Ana Maria rodeada de crianças no seu lar"
+    },
+    {
+      "src": "img/galeria/14/2.jpg",
+      "texto": "Ana María contempla el sol místico mientras cose",
+      "en": "Anna Maria contemplates the mystical sun while sewing",
+      "fr": "Anna Maria contemple le soleil mystique en cousant",
+      "it": "Anna Maria contempla il sole mistico mentre cuce",
+      "pt": "Ana Maria contempla o sol místico enquanto costura"
+    },
+    {
+      "src": "img/galeria/14/3.jpg",
+      "texto": "Retrato de Ana María cosiendo, con el escapulario trinitario",
+      "en": "Portrait of Anna Maria sewing, wearing the Trinitarian scapular",
+      "fr": "Portrait d'Anna Maria cousant, avec le scapulaire trinitaire",
+      "it": "Ritratto di Anna Maria mentre cuce, con lo scapolare trinitario",
+      "pt": "Retrato de Ana Maria costurando, com o escapulário trinitário"
+    },
+    {
+      "src": "img/galeria/14/4.jpg",
+      "texto": "Ana María con sus hijos y la visión del sol místico",
+      "en": "Anna Maria with her children and the vision of the mystical sun",
+      "fr": "Anna Maria avec ses enfants et la vision du soleil mystique",
+      "it": "Anna Maria con i figli e la visione del sole mistico",
+      "pt": "Ana Maria com os filhos e a visão do sol místico"
+    },
+    {
+      "src": "img/galeria/14/5.jpg",
+      "texto": "Ana María cosiendo junto a una de sus hijas",
+      "en": "Anna Maria sewing beside one of her daughters",
+      "fr": "Anna Maria cousant auprès d'une de ses filles",
+      "it": "Anna Maria mentre cuce accanto a una delle figlie",
+      "pt": "Ana Maria costurando junto a uma das filhas"
+    },
+    {
+      "src": "img/galeria/14/6.jpg",
+      "texto": "Página de los manuscritos sobre las visiones de Ana María",
+      "en": "Page from the manuscripts on Anna Maria's visions",
+      "fr": "Page des manuscrits sur les visions d'Anna Maria",
+      "it": "Pagina dei manoscritti sulle visioni di Anna Maria",
+      "pt": "Página dos manuscritos sobre as visões de Ana Maria"
+    },
+    {
+      "src": "img/galeria/14/7.jpg",
+      "texto": "Los restos de Ana María en la basílica de San Crisógono (Roma)",
+      "en": "Anna Maria's remains in the Basilica of San Crisogono (Rome)",
+      "fr": "La dépouille d'Anna Maria dans la basilique Saint-Chrysogone (Rome)",
+      "it": "Le spoglie di Anna Maria nella basilica di San Crisogono (Roma)",
+      "pt": "Os restos mortais de Ana Maria na basílica de São Crisógono (Roma)"
+    }
   ]
 }
