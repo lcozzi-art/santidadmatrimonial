@@ -2948,5 +2948,71 @@
       "it": "Dorotea in età avanzata",
       "pt": "Dorotea na velhice"
     }
+  ],
+  "15": [
+    {
+      "src": "img/galeria/15/1.jpg",
+      "texto": "Beatificación de Conchita en la Basílica de Guadalupe (2019)",
+      "en": "Beatification of Conchita in the Basilica of Guadalupe (2019)",
+      "fr": "Béatification de Conchita à la basilique de Guadalupe (2019)",
+      "it": "Beatificazione di Conchita nella basilica di Guadalupe (2019)",
+      "pt": "Beatificação de Conchita na Basílica de Guadalupe (2019)"
+    },
+    {
+      "src": "img/galeria/15/2.jpg",
+      "texto": "Francisco y Conchita el día de su boda (1884)",
+      "en": "Francisco and Conchita on their wedding day (1884)",
+      "fr": "Francisco et Conchita le jour de leur mariage (1884)",
+      "it": "Francisco e Conchita il giorno delle nozze (1884)",
+      "pt": "Francisco e Conchita no dia do casamento (1884)"
+    },
+    {
+      "src": "img/galeria/15/3.jpg",
+      "texto": "Conchita sonriente",
+      "en": "Conchita smiling",
+      "fr": "Conchita souriante",
+      "it": "Conchita sorridente",
+      "pt": "Conchita sorridente"
+    },
+    {
+      "src": "img/galeria/15/4.jpg",
+      "texto": "Conchita con sus hijos",
+      "en": "Conchita with her children",
+      "fr": "Conchita avec ses enfants",
+      "it": "Conchita con i suoi figli",
+      "pt": "Conchita com seus filhos"
+    },
+    {
+      "src": "img/galeria/15/5.jpg",
+      "texto": "Francisco con sus hijos: Nacho en brazos de su padre; de pie, Manuel, Conchita y Francisco",
+      "en": "Francisco with his children: Nacho in his father's arms; standing, Manuel, Conchita and Francisco",
+      "fr": "Francisco avec ses enfants : Nacho dans les bras de son père ; debout, Manuel, Conchita et Francisco",
+      "it": "Francisco con i suoi figli: Nacho in braccio al padre; in piedi, Manuel, Conchita e Francisco",
+      "pt": "Francisco com seus filhos: Nacho no colo do pai; de pé, Manuel, Conchita e Francisco"
+    },
+    {
+      "src": "img/galeria/15/6.jpg",
+      "texto": "Cuadro con un texto manuscrito de Conchita (1924)",
+      "en": "Framed handwritten text by Conchita (1924)",
+      "fr": "Tableau avec un texte manuscrit de Conchita (1924)",
+      "it": "Quadro con un testo manoscritto di Conchita (1924)",
+      "pt": "Quadro com um texto manuscrito de Conchita (1924)"
+    },
+    {
+      "src": "img/galeria/15/7.jpg",
+      "texto": "Conchita de joven, con mantilla",
+      "en": "The young Conchita, wearing a mantilla",
+      "fr": "Conchita jeune, avec une mantille",
+      "it": "Conchita da giovane, con la mantiglia",
+      "pt": "Conchita jovem, com mantilha"
+    },
+    {
+      "src": "img/galeria/15/8.jpg",
+      "texto": "Retrato de Conchita joven",
+      "en": "Portrait of the young Conchita",
+      "fr": "Portrait de Conchita jeune",
+      "it": "Ritratto di Conchita da giovane",
+      "pt": "Retrato de Conchita jovem"
+    }
   ]
 }
