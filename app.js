@@ -575,6 +575,12 @@
     tooltip();
     if (CANAL_PODCAST) { $("canal").href = CANAL_PODCAST; $("canal-wrap").hidden = false; }
 
+    // Shorter search placeholder on phones.
+    var q = $("q"), qLargo = q.placeholder, qMovil = window.matchMedia("(max-width: 720px)");
+    var qTexto = function () { q.placeholder = qMovil.matches && q.dataset.movil ? q.dataset.movil : qLargo; };
+    qTexto();
+    if (qMovil.addEventListener) qMovil.addEventListener("change", qTexto);
+
     ["q", "f-orden", "f-ambos", "f-religiosos"].forEach(function (id) {
       $(id).addEventListener(id === "q" ? "input" : "change", aplicarFiltros);
     });
@@ -702,7 +708,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-04-noticias4";
+  var DATOS_V = "2026-12-04-noticias5";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
