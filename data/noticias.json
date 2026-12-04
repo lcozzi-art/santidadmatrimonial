@@ -46,5 +46,77 @@
       "titulo": "Enrique Shaw será beatificado em 17 de abril de 2027 em Buenos Aires",
       "texto": "A cerimônia será na catedral metropolitana, presidida pelo cardeal Ángel Fernández Artime como enviado do Papa. O anúncio foi feito pelo arcebispo Jorge García Cuerva."
     }
+  },
+  {
+    "fecha": "2026-01-23",
+    "fuente": "EWTN Noticias",
+    "titulo": "Nerino Cobianchi, padre de familia, declarado venerable",
+    "texto": "El papa León XIV reconoció las virtudes heroicas de este laico italiano, esposo y padre, que puso a Dios en el centro de su vida diaria.",
+    "link": "https://www.ewtnnews.com/es/mundo/venerable-nerino-cobianchi-laico-que-hizo-de-la-vida-cotidiana-un-camino-de-santidad",
+    "foto": "https://cdn1.ewtn.com/image/upload/c_fill,g_auto,w_400,h_400/ewtn-news/es/imagespp/nerino-cobianchi-1769169704",
+    "en": {
+      "titulo": "Nerino Cobianchi, a family man, declared Venerable",
+      "texto": "Pope Leo XIV recognized the heroic virtues of this Italian layman, husband and father, who put God at the center of his daily life."
+    },
+    "fr": {
+      "titulo": "Nerino Cobianchi, père de famille, déclaré vénérable",
+      "texto": "Le pape Léon XIV a reconnu les vertus héroïques de ce laïc italien, époux et père, qui a mis Dieu au centre de sa vie quotidienne."
+    },
+    "it": {
+      "titulo": "Nerino Cobianchi, padre di famiglia, dichiarato venerabile",
+      "texto": "Papa Leone XIV ha riconosciuto le virtù eroiche di questo laico italiano, marito e padre, che ha messo Dio al centro della sua vita quotidiana."
+    },
+    "pt": {
+      "titulo": "Nerino Cobianchi, pai de família, declarado venerável",
+      "texto": "O papa Leão XIV reconheceu as virtudes heroicas deste leigo italiano, esposo e pai, que colocou Deus no centro de sua vida diária."
+    }
+  },
+  {
+    "fecha": "2025-10-18",
+    "fuente": "InfoVaticana",
+    "titulo": "San Peter To Rot, catequista y mártir",
+    "texto": "Catequista de Papúa Nueva Guinea, esposo de Paula Ia Varpit y padre, murió mártir por defender la fe y el matrimonio cristiano.",
+    "link": "https://infovaticana.com/2025/10/18/san-peter-to-rot-catequista-y-martir/",
+    "foto": "https://infovaticana.com/wp-content/uploads/2025/10/INFOVATICANA_414.png",
+    "en": {
+      "titulo": "Saint Peter To Rot, catechist and martyr",
+      "texto": "A catechist from Papua New Guinea, husband of Paula Ia Varpit and a father, he died a martyr defending the faith and Christian marriage."
+    },
+    "fr": {
+      "titulo": "Saint Peter To Rot, catéchiste et martyr",
+      "texto": "Catéchiste de Papouasie-Nouvelle-Guinée, époux de Paula Ia Varpit et père, il est mort martyr pour avoir défendu la foi et le mariage chrétien."
+    },
+    "it": {
+      "titulo": "San Peter To Rot, catechista e martire",
+      "texto": "Catechista della Papua Nuova Guinea, marito di Paula Ia Varpit e padre, morì martire per aver difeso la fede e il matrimonio cristiano."
+    },
+    "pt": {
+      "titulo": "São Peter To Rot, catequista e mártir",
+      "texto": "Catequista de Papua-Nova Guiné, esposo de Paula Ia Varpit e pai, morreu mártir por defender a fé e o matrimônio cristão."
+    }
+  },
+  {
+    "fecha": "2025-06-20",
+    "fuente": "schoenstatt.org",
+    "titulo": "João Luiz Pozzobon es declarado venerable",
+    "texto": "El Papa aprobó el decreto sobre las virtudes heroicas del diácono brasileño, esposo y padre, que llevó la imagen peregrina de la Virgen de Schoenstatt a miles de hogares.",
+    "link": "https://www.schoenstatt.org/es/vida/testimonio/2025/06/joao-luiz-pozzobon-es-declarado-venerable/",
+    "foto": "https://www.schoenstatt.org/wp-content/uploads/2022/01/Pozzobon-cuadro-mundial2.jpg",
+    "en": {
+      "titulo": "João Luiz Pozzobon declared Venerable",
+      "texto": "The Pope approved the decree on the heroic virtues of the Brazilian deacon, husband and father, who carried the pilgrim image of the Schoenstatt Mother Thrice Admirable to thousands of homes."
+    },
+    "fr": {
+      "titulo": "João Luiz Pozzobon déclaré vénérable",
+      "texto": "Le Pape a approuvé le décret sur les vertus héroïques du diacre brésilien, époux et père, qui a porté l'image pèlerine de la Vierge de Schoenstatt dans des milliers de foyers."
+    },
+    "it": {
+      "titulo": "João Luiz Pozzobon dichiarato venerabile",
+      "texto": "Il Papa ha approvato il decreto sulle virtù eroiche del diacono brasiliano, marito e padre, che portò l'immagine pellegrina della Madonna di Schoenstatt in migliaia di case."
+    },
+    "pt": {
+      "titulo": "João Luiz Pozzobon é declarado venerável",
+      "texto": "O Papa aprovou o decreto sobre as virtudes heroicas do diácono brasileiro, esposo e pai, que levou a imagem peregrina da Mãe de Schoenstatt a milhares de lares."
+    }
   }
 ]

@@ -362,7 +362,7 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 .noticias-lista a:hover { box-shadow: var(--shadow); }
 .noticias-lista img { width: 88px; height: 88px; background: var(--line); object-fit: cover; object-position: center 25%; border-radius: 8px; display: block; }
 .noticia-txt { display: grid; gap: 3px; }
-.noticia-txt small { font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--gold); }
+.noticia-txt small { font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--gold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .noticia-txt b { font-family: var(--f-display); font-weight: 400; font-size: 1.08rem; line-height: 1.2; }
 .noticia-txt span { font-size: .88rem; color: var(--muted); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 720px) {
