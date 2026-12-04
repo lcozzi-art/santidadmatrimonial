@@ -310,8 +310,9 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 .contacto .btn { justify-self: start; }
 .contacto-estado { margin: 0; font-size: .95rem; }
 @media (max-width: 720px) {
-  .filtros .buscar { order: -2; }
-  /* En celular, "Ambos esposos con causa" va antes de los demás filtros. */
+  .filtros .buscar { order: -3; }
+  .filtros .chips { order: -2; }
+  /* En celular, "Ambos esposos con causa" va entre los títulos y País. */
   .filtros .toggles { display: contents; }
   .filtros .toggles label { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; font-size: .95rem; }
   .filtros .toggles label:has(#f-ambos) { order: -1; }
