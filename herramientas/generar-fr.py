@@ -74,6 +74,7 @@ TEXTOS = [
     ('id="f-ambos"> Ambos esposos con causa</label>', 'id="f-ambos"> Cause pour les deux époux</label>'),
     ('id="f-religiosos"> Incluir los de vocación principalmente religiosa</label>', 'id="f-religiosos"> Inclure ceux de vocation surtout religieuse</label>'),
     ('class="sr">Buscar</label>', 'class="sr">Rechercher</label>'),
+    ('data-movil="Nombre o palabra clave"', 'data-movil="Nom ou mot-clé"'),
     ('placeholder="Buscar por nombre o palabras clave"', 'placeholder="Rechercher par nom ou mot-clé"'),
     ('hidden>Mostrar más</button>', 'hidden>Afficher plus</button>'),
 
