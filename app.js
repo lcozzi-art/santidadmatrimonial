@@ -674,7 +674,7 @@
       .sort(function (a, b) { return String(b.fecha || "").localeCompare(String(a.fecha || "")); });
     if (!lista.length) return;
     var fmt;
-    try { fmt = new Intl.DateTimeFormat(LOCALE === "pt" ? "pt-BR" : LOCALE, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+    try { fmt = new Intl.DateTimeFormat(LOCALE === "pt" ? "pt-BR" : LOCALE, { day: "2-digit", month: "2-digit", year: "2-digit" }); } catch (e) {}
     $("noticias-lista").innerHTML = lista.map(function (n, i) {
       var tr = n[LOCALE] || {};
       var titulo = tr.titulo || n.titulo, texto = tr.texto || n.texto || "";
@@ -702,7 +702,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-04-noticias3";
+  var DATOS_V = "2026-12-04-noticias4";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
