@@ -83,9 +83,10 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Show more</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina. Elija uno para escucharlo.</p>',
-     '<p class="lede">Each episode tells the story of a married couple or spouse on the way to the altars, in the authors\' own voices, from their series on Radio María Argentina. The episodes are in Spanish. Choose one to listen.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
+     '<p class="lede">Each episode tells the story of a married couple or spouse on the way to the altars, in the authors\' own voices, from their series on Radio María Argentina. The episodes are in Spanish.</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Listen to the show on Spotify (Spanish)</a>'),
+    ('>Escuchar el programa en YouTube</a>', '>Listen to the show on YouTube (Spanish)</a>'),
 
     # Libro
     ('alt="Tapa del libro Caminos de Santidad Matrimonial, de Leonardo Cozzi y Paola Risuleo: un cortejo de matrimonios caminando hacia una luz entre nubes."',

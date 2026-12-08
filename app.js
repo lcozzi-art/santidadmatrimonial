@@ -593,7 +593,7 @@
       $("est-mapa").textContent = t("No se pudo cargar el mapa.");
     });
     tooltip();
-    if (CANAL_PODCAST) { $("canal").href = CANAL_PODCAST; $("canal-wrap").hidden = false; }
+    if (CANAL_PODCAST) { $("canal").href = CANAL_PODCAST; $("canal").hidden = false; }
 
     // Shorter search placeholder on phones.
     var q = $("q"), qLargo = q.placeholder, qMovil = window.matchMedia("(max-width: 720px)");
