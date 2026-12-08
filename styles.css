@@ -315,7 +315,7 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 .contacto label { display: grid; gap: 4px; font-size: .9rem; font-weight: 700; color: var(--muted); }
 .contacto textarea, .contacto input[type="email"] { font: inherit; font-weight: 400; font-size: 1rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); }
 .contacto .btn { justify-self: start; }
-#vista-estadisticas .intro > .lede, #vista-estadisticas .intro > .camino-resumen { max-width: none; }
+#vista-inicio .intro > .lede, #vista-podcast .intro > .lede, #vista-estadisticas .intro > .lede, #vista-estadisticas .intro > .camino-resumen { max-width: none; }
 .canales { display: flex; flex-wrap: wrap; gap: 10px 12px; }
 .contacto-estado { margin: 0; font-size: .95rem; }
 @media (max-width: 720px) {
@@ -389,3 +389,12 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
   .noticias-lista img { width: 76px; height: 76px; }
   .noticias-lista > li > a, .noticias-lista > li > div { grid-template-columns: 76px minmax(0, 1fr); }
 }
+
+/* Podcast: cards on the green of the episode thumbnails, white name and description on a darker green. */
+#episodios .ep { --verde: #6a9b7d; background: var(--verde); border-color: color-mix(in srgb, var(--verde) 80%, #000); }
+#episodios .ep .foto { background: var(--verde); }
+#episodios .ep .foto img { object-position: center; transform: scale(1.01); }
+#episodios .ep h3, #episodios .ep p { color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
+#episodios .ep .ep-num, #episodios .ep-links a { color: #0e2417; }
+#episodios .ep p { font-weight: 500; }
+#episodios .ep-body { background: #4f7a60; }

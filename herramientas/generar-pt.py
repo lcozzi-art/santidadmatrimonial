@@ -49,8 +49,8 @@ TEXTOS = [
     # Matrimonios
     ('<h1>Los esposos que caminaron hacia los altares.</h1>',
      '<h1>Os esposos que caminharam rumo aos altares.</h1>'),
-    ('<p class="lede">Quiénes fueron y cómo conocer más sobre los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos.</p>',
-     '<p class="lede">Quem foram e como conhecer melhor os esposos cujas virtudes a Igreja Católica reconheceu ao longo dos séculos.</p>'),
+    ('<p class="lede">Quiénes fueron los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos, y cómo conocer más sobre ellos.</p>',
+     '<p class="lede">Quem foram os esposos cujas virtudes a Igreja Católica reconheceu ao longo dos séculos, e como conhecê-los melhor.</p>'),
     ('aria-label="Algunos matrimonios"', 'aria-label="Alguns casais"'),
     ('alt="Luis Martin y Celia Guérin"', 'alt="Luís Martin e Zélia Guérin"'),
     ('alt="Sergio Bernardini y Domenica Bedonni"', 'alt="Sergio Bernardini e Domenica Bedonni"'),
@@ -77,8 +77,8 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Mostrar mais</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
-     '<p class="lede">Cada episódio conta a história de um casal ou esposo a caminho dos altares, na voz dos autores, em seu ciclo na Radio María Argentina. Os episódios são em espanhol.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, en Radio María Argentina.</p>',
+     '<p class="lede">Cada episódio conta a história de um casal ou esposo a caminho dos altares, na Radio María Argentina (em espanhol).</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Ouvir o programa no Spotify (em espanhol)</a>'),
     ('>Escuchar el programa en YouTube</a>', '>Ouvir o programa no YouTube (em espanhol)</a>'),
 
