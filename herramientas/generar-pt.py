@@ -190,8 +190,8 @@ TEXTOS = [
     # Números
     ('<p class="eyebrow">En números</p>', '<p class="eyebrow">Em números</p>'),
     ('<h1>Los esposos santos, en números</h1>', '<h1>Os esposos santos, em números</h1>'),
-    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió. Toque una barra para ver esos casos.</p>',
-     '<p class="lede">Quantos são, em que etapa está sua causa, de onde e de que século são, e que vocação os distinguiu. Toque uma barra para ver esses casos.</p>'),
+    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió.</p>',
+     '<p class="lede">Quantos são, em que etapa está sua causa, de onde e de que século são, e que vocação os distinguiu.</p>'),
     ('aria-label="Fichas por título"', 'aria-label="Fichas por título"'),
     ('<h2>Mapa de casos por país</h2>', '<h2>Mapa de casos por país</h2>'),
     ('<p class="nota">Marque un país para ver sus casos.</p>', '<p class="nota">Toque um país para ver seus casos.</p>'),

@@ -196,8 +196,8 @@ TEXTOS = [
     # Números
     ('<p class="eyebrow">En números</p>', '<p class="eyebrow">By the numbers</p>'),
     ('<h1>Los esposos santos, en números</h1>', '<h1>Holy spouses, by the numbers</h1>'),
-    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió. Toque una barra para ver esos casos.</p>',
-     '<p class="lede">How many are there? Where and when did they live? What set them apart? Click for the details.</p>'),
+    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió.</p>',
+     '<p class="lede">How many are there? Where and when did they live? What set them apart?</p>'),
     ('aria-label="Fichas por título"', 'aria-label="Profiles by title"'),
     ('<h2>Mapa de casos por país</h2>', '<h2>Map of cases by country</h2>'),
     ('<p class="nota">Marque un país para ver sus casos.</p>', '<p class="nota">By present-day country, of one or both spouses. Tap a country to see its cases.</p>'),

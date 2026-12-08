@@ -194,8 +194,8 @@ TEXTOS = [
     # Números
     ('<p class="eyebrow">En números</p>', '<p class="eyebrow">In cifre</p>'),
     ('<h1>Los esposos santos, en números</h1>', '<h1>Gli sposi santi, in cifre</h1>'),
-    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió. Toque una barra para ver esos casos.</p>',
-     '<p class="lede">Quanti sono, a che punto è la loro causa, da dove vengono e di quale secolo sono, e che cosa li ha caratterizzati. Toccate una barra per vedere quei casi.</p>'),
+    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió.</p>',
+     '<p class="lede">Quanti sono, a che punto è la loro causa, da dove vengono e di quale secolo sono, e che cosa li ha caratterizzati.</p>'),
     ('aria-label="Fichas por título"', 'aria-label="Schede per titolo"'),
     ('<h2>Mapa de casos por país</h2>', '<h2>Mappa dei casi per paese</h2>'),
     ('<p class="nota">Marque un país para ver sus casos.</p>', '<p class="nota">Toccate un paese per vederne i casi.</p>'),
