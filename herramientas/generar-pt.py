@@ -11,6 +11,12 @@ import traducir_html
 
 # (español, portugués). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
+    # Buscadores de Podcast y Películas
+    ('placeholder="Nombre o palabra clave"', 'placeholder="Nome ou palavra-chave"'),
+    ('class="sr">Buscar episodios</label>', 'class="sr">Buscar episódios</label>'),
+    ('class="sr">Buscar películas</label>', 'class="sr">Buscar filmes</label>'),
+    ('hidden>No hay episodios con esa búsqueda.</p>', 'hidden>Nenhum episódio corresponde a essa busca.</p>'),
+    ('hidden>No hay películas con esa búsqueda.</p>', 'hidden>Nenhum filme corresponde a essa busca.</p>'),
     # Noticias
     ('<h2 id="noticias-tit">Noticias</h2>', '<h2 id="noticias-tit">Notícias</h2>'),
     ('id="noticias-todas" hidden>Ver todas</button>', 'id="noticias-todas" hidden>Ver todas</button>'),

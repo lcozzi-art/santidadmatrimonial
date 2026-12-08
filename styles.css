@@ -152,6 +152,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .biblio { font-size: .9rem; color: var(--muted); white-space: pre-line; }
 
 /* podcast */
+/* Search box at the top right of the Podcast and Films tabs. */
+.buscar-lista { width: min(100%, 360px); margin: 24px 0 0 auto; }
+.buscar-lista input { font-size: 1rem; padding-block: 10px; background: var(--surface); }
+.buscar-lista + .intro { padding-top: 8px; }
+@media (max-width: 720px) { .buscar-lista { width: 100%; margin-top: 18px; } .buscar-lista + .intro { padding-top: 16px; } }
 .episodios { list-style: none; margin: 0; padding: 0 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
 .ep { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
 .ep .foto { aspect-ratio: 16 / 9; }

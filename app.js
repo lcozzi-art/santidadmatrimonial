@@ -568,6 +568,26 @@
         '<div class="ep-links"><a href="' + esc(p.video) + '"' + ytAttr(p.videoId) + ' target="_blank" rel="noopener">' + t("Ver película") + '</a>' +
         (m ? '<a href="#m' + m.id + '">' + t("Ver ficha") + '</a>' : '') + '</div></div></li>';
     }).join("");
+    // Search boxes on the Podcast and Films tabs filter their lists as you type.
+    var buscarLista = function (inputId, listaId, vacioId, items, texto) {
+      var lis = $(listaId).children;
+      items.forEach(function (it) { it._txt = norm(texto(it)); });
+      $(inputId).addEventListener("input", function () {
+        var palabras = norm(this.value).trim().split(/\s+/).filter(Boolean), n = 0;
+        items.forEach(function (it, i) {
+          var ok = palabras.every(function (w) { return it._txt.indexOf(w) >= 0; });
+          lis[i].hidden = !ok; if (ok) n++;
+        });
+        $(vacioId).hidden = n > 0;
+      });
+    };
+    buscarLista("q-podcast", "episodios", "episodios-vacio", episodios, function (ep) {
+      return [ep.nombre, ep.descripcion, ep.numero, ep._ficha && ep._ficha.nombres].join(" ");
+    });
+    buscarLista("q-peliculas", "lista-peliculas", "peliculas-vacio", peliculas, function (p) {
+      var m = datos.find(function (x) { return x.id === p.ficha; });
+      return [p.titulo, p.descripcion, m && m.nombres].join(" ");
+    });
     pintarEstadisticas();
     fetch(BASE + "data/mundo.json?v=2026-11-07").then(function (r) { return r.json(); }).then(pintarMapa).catch(function () {
       $("est-mapa").textContent = t("No se pudo cargar el mapa.");
