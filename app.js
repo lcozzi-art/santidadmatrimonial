@@ -245,6 +245,7 @@
     if (m.video) links.push('<a class="btn sec" href="' + esc(m.video) + '"' + ytAttr(m.videoId) + ' target="_blank" rel="noopener">' + t("Ver video") + '</a>');
     if (m.masInfo && m.masInfo !== m.articulo) links.push('<a class="btn sec" href="' + esc(m.masInfo) + '" target="_blank" rel="noopener">' + t("Más información") + '</a>');
     links.push('<a class="btn sec" href="https://www.google.com/search?q=' + encodeURIComponent(m._tituloES || m.titulo) + '" target="_blank" rel="noopener">' + t("Buscar en la web") + '</a>');
+    links.push('<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + ICONO_COMPARTIR + '<span>' + t("Compartir") + '</span></button>');
     return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' + fotoFichaHTML(m) +
       '<div class="ficha-in" style="--c:' + e.c + '">' +
       '<div><span class="estado">' + esc(beatitudTxt(m.beatitud) || e.nombre) + '</span><h2 id="ficha-titulo">' + esc(m.titulo) + '</h2>' +
@@ -255,8 +256,6 @@
       cita + resenaHTML(m) +
       '<div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
       (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') +
-      '<div class="ficha-pie"><button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + ICONO_COMPARTIR +
-      '<span>' + t("Compartir") + '</span></button></div>' +
       '</div>';
   }
 
