@@ -378,18 +378,21 @@
   // Upper bound of each color step; counts above the last one take the darkest.
   var ESCALONES = [4, 9, 24, 69];
 
+  // Números counts people: each ficha weighs its "cant" (1 spouse, 2 both, from the sheet's Cant column).
+  function peso(m) { return m.cant || 1; }
+  function sumar(lista) { return lista.reduce(function (a, m) { return a + peso(m); }, 0); }
   function contar(lista, clave) {
     var c = {};
-    datos.forEach(function (m) { [].concat(clave(m)).forEach(function (k) { if (k) c[k] = (c[k] || 0) + 1; }); });
+    datos.forEach(function (m) { [].concat(clave(m)).forEach(function (k) { if (k) c[k] = (c[k] || 0) + peso(m); }); });
     return (lista || Object.keys(c)).map(function (k) { return { k: k, n: c[k] || 0 }; });
   }
   function porMayor(a, b) { return b.n - a.n || a.k.localeCompare(b.k, "es"); }
-  function pct(n) { return Math.round(n * 100 / datos.length) + "%"; }
+  function pct(n) { return Math.round(n * 100 / sumar(datos)) + "%"; }
   function barras(id, filas, opc) {
     opc = opc || {};
     var max = Math.max.apply(null, filas.map(function (f) { return f.n; })) || 1;
     $(id).innerHTML = filas.map(function (f, i) {
-      var tip = t(f.n === 1 ? "{n} caso" : "{n} casos", { n: f.n }) + " · " + t("{p} del total", { p: pct(f.n) });
+      var tip = t(f.n === 1 ? "{n} persona" : "{n} personas", { n: f.n }) + " · " + t("{p} del total", { p: pct(f.n) });
       var dentro = '<span class="b-lbl">' + esc(f.lbl || f.k) + '</span>' +
         '<span class="b-pista"><span class="b-barra" style="width:' + (f.n * 100 / max) + '%;' + (f.c ? '--c:' + f.c : '') + '"></span></span>' +
         '<span class="b-num">' + f.n + '</span>';
@@ -401,9 +404,9 @@
   function pintarEstadisticas() {
     var nPaises = contar(null, function (m) { return m._paises; }).length;
     var cifras = [
-      [datos.length, t("casos del esposo/a o matrimonio")],
-      [datos.filter(function (m) { return m.ambos; }).length, t("con causa de ambos esposos"), "ambos"],
-      [datos.filter(function (m) { return m.martir; }).length, t("mártires")],
+      [sumar(datos), t("esposos y esposas")],
+      [datos.filter(function (m) { return m.ambos; }).length, t("matrimonios con causa de ambos esposos"), "ambos"],
+      [sumar(datos.filter(function (m) { return m.martir; })), t("mártires")],
       [nPaises, t("países")]
     ];
     $("est-cifras").innerHTML = cifras.map(function (c) {
@@ -412,7 +415,7 @@
     }).join("");
 
     barras("est-etapa", ETAPAS.map(function (e) {
-      return { k: e.plural, n: datos.filter(function (m) { return m.proceso === e.cod; }).length, c: e.c, filtro: "etapa|" + e.cod };
+      return { k: e.plural, n: sumar(datos.filter(function (m) { return m.proceso === e.cod; })), c: e.c, filtro: "etapa|" + e.cod };
     }));
 
     barras("est-continente", contar(Object.keys(CONTINENTES), function (m) {
@@ -437,15 +440,15 @@
 
     // Centuries: one stacked column per century, split by stage.
     var usados = ROMANOS.filter(function (r) { return datos.some(function (m) { return m.siglo === r; }); });
-    var tot = usados.map(function (r) { return datos.filter(function (m) { return m.siglo === r; }).length; });
+    var tot = usados.map(function (r) { return sumar(datos.filter(function (m) { return m.siglo === r; })); });
     var max = Math.max.apply(null, tot);
     $("est-leyenda").innerHTML = ETAPAS.map(function (e) { return '<li style="--c:' + e.c + '"><i></i>' + e.plural + '</li>'; }).join("");
     $("est-siglo").innerHTML = usados.map(function (r, i) {
       var segs = ETAPAS.map(function (e) {
-        var n = datos.filter(function (m) { return m.siglo === r && m.proceso === e.cod; }).length;
+        var n = sumar(datos.filter(function (m) { return m.siglo === r && m.proceso === e.cod; }));
         return n ? '<span class="c-seg" style="height:' + (n * 88 / max) + '%;--c:' + e.c + '" data-tip="' + esc(t("Siglo {s}", { s: r })) + ': ' + n + ' ' + (n === 1 ? e.nombre : e.plural).toLowerCase() + '"></span>' : "";
       }).reverse().join("");
-      return '<a class="c-col" href="#inicio" data-filtro="siglo|' + r + '" aria-label="' + esc(t("Siglo {s}", { s: r }) + ': ' + t("{n} casos", { n: tot[i] })) + '">' +
+      return '<a class="c-col" href="#inicio" data-filtro="siglo|' + r + '" aria-label="' + esc(t("Siglo {s}", { s: r }) + ': ' + t("{n} personas", { n: tot[i] })) + '">' +
         '<span class="c-pila"><span class="c-num">' + tot[i] + '</span>' + segs + '</span><span class="c-lbl">' + r + '</span></a>';
     }).join("");
 
@@ -467,7 +470,7 @@
         var en = MAPA[p]; if (!en || vistos[en]) return;
         vistos[en] = 1;
         var g = grupos[en] || (grupos[en] = { n: 0, es: [] });
-        g.n++; if (g.es.indexOf(p) < 0) g.es.push(p);
+        g.n += peso(m); if (g.es.indexOf(p) < 0) g.es.push(p);
       });
     });
     function paso(n) { var i = 0; while (i < ESCALONES.length && n > ESCALONES[i]) i++; return i + 1; }
@@ -475,7 +478,7 @@
     var formas = mundo.paises.map(function (p) {
       var g = grupos[p.n];
       if (!g) return '<path class="m-pais" d="' + p.d + '"/>';
-      var tip = etiqueta(g) + ": " + t(g.n === 1 ? "{n} caso" : "{n} casos", { n: g.n });
+      var tip = etiqueta(g) + ": " + t(g.n === 1 ? "{n} persona" : "{n} personas", { n: g.n });
       var marca = p.c ? '<circle class="m-punto" cx="' + p.c[0] + '" cy="' + p.c[1] + '" r="4"/>' : "";
       return '<a href="#inicio" data-filtro="pais|' + esc(g.es.join(",")) + '" data-tip="' + esc(tip) + '" aria-label="' + esc(tip) + '">' +
         '<path class="m-pais m' + paso(g.n) + '" d="' + p.d + '"/>' + marca + '</a>';
@@ -559,7 +562,7 @@
         m._es, paisTxt(m.pais), refTxt(m.referencia), m.referencia2 ? refTxt(m.referencia2) : "", beatitudTxt(m.beatitud)].join(" "));
     });
     $("resumen").innerHTML = ETAPAS.map(function (e) {
-      var n = datos.filter(function (m) { return m.proceso === e.cod; }).length;
+      var n = sumar(datos.filter(function (m) { return m.proceso === e.cod; }));
       return '<li style="--c:' + e.c + '"><b>' + n + '</b><span>' + e.plural + '</span></li>';
     }).join("");
     $("chips-etapa").innerHTML = ETAPAS.map(function (e) {
@@ -758,7 +761,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-04-masinfo";
+  var DATOS_V = "2026-12-08-cant";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
