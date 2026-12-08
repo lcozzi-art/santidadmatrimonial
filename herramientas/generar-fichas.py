@@ -86,6 +86,43 @@ def descripcion_sitio(idioma):
     return html.unescape(re.search(r'name="description" content="([^"]+)"', index.read_text(encoding="utf-8")).group(1))
 
 
+# Imagen para compartir: WhatsApp muestra la foto grande arriba solo si la imagen es
+# apaisada y bastante ancha; si es chica o vertical, la pone como miniatura al costado.
+# Por eso cada ficha tiene og/<id>.jpg de 1200x630: la foto entera, centrada, con los
+# costados del color del borde de la foto. Las fichas sin foto usan og/sitio.jpg.
+OG_W, OG_H = 1200, 630
+OG_CALIDAD = 82
+
+
+def imagen_compartir(origen, destino):
+    """Arma destino (JPEG 1200x630) a partir de origen; no la rehace si ya está al día."""
+    o, d = RAIZ / origen, RAIZ / destino
+    if d.exists() and d.stat().st_mtime >= max(o.stat().st_mtime, Path(__file__).stat().st_mtime):
+        return
+    with Image.open(o) as im:
+        im = im.convert("RGB")
+    w, h = im.size
+    # La foto entera, lo más grande que entre.
+    k = min(OG_W / w, OG_H / h)
+    frente = im.resize((round(w * k), round(h * k)), Image.LANCZOS)
+    x, y = (OG_W - frente.width) // 2, (OG_H - frente.height) // 2
+    # Los costados que sobran se pintan con el color promedio del borde de la foto de ese
+    # lado, así la foto parece seguir (blanco si tiene margen blanco, sepia si es sepia...).
+    fondo = Image.new("RGB", (OG_W, OG_H))
+    def promedio(caja):
+        return frente.crop(caja).resize((1, 1), Image.BOX).getpixel((0, 0))
+    fw, fh = frente.size
+    if x > 0:
+        fondo.paste(promedio((0, 0, 3, fh)), (0, 0, x + 1, OG_H))
+        fondo.paste(promedio((fw - 3, 0, fw, fh)), (x + fw - 1, 0, OG_W, OG_H))
+    if y > 0:
+        fondo.paste(promedio((0, 0, fw, 3)), (0, 0, OG_W, y + 1))
+        fondo.paste(promedio((0, fh - 3, fw, fh)), (0, y + fh - 1, OG_W, OG_H))
+    fondo.paste(frente, (x, y))
+    d.parent.mkdir(parents=True, exist_ok=True)
+    fondo.save(d, "JPEG", quality=OG_CALIDAD, optimize=True, progressive=True)
+
+
 _medidas = {}
 
 
@@ -102,9 +139,11 @@ def pagina(m, idioma, loc, desc_sitio, rotulo, meses):
     url = SITIO + pre + "m/%d/" % m["id"]
     destino = "../../#m%d" % m["id"]
     if m.get("foto") and (RAIZ / m["foto"]).exists():
-        img, (w, h) = SITIO + m["foto"], medidas(m["foto"])
+        og = "og/%d.jpg" % m["id"]
+        imagen_compartir(m["foto"], og)
     else:
-        img, (w, h) = SITIO + "og-image.png", medidas("og-image.png")
+        og = "og/sitio.jpg"
+    img, (w, h) = SITIO + og, (OG_W, OG_H)
     titulo = m.get("titulo") or m.get("nombres")
     desc = descripcion(m, idioma, rotulo, meses) or desc_sitio
     return f"""<!doctype html>
@@ -142,6 +181,12 @@ def pagina(m, idioma, loc, desc_sitio, rotulo, meses):
 
 def main():
     base = json.loads((RAIZ / "data/matrimonios.json").read_text(encoding="utf-8"))["matrimonios"]
+    imagen_compartir("og-image.png", "og/sitio.jpg")
+    # Borra las imágenes de fichas que ya no tienen foto o no existen.
+    vigentes = {"sitio.jpg"} | {"%d.jpg" % m["id"] for m in base if m.get("foto") and (RAIZ / m["foto"]).exists()}
+    for f in (RAIZ / "og").glob("*.jpg"):
+        if f.name not in vigentes:
+            f.unlink()
     total = 0
     for idioma in IDIOMAS:
         carpeta = RAIZ / ("m" if idioma == "es" else idioma + "/m")
