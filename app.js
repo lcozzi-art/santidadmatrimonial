@@ -57,9 +57,33 @@
     if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button) return;
     var caja = a.closest(".ficha, .ep"); if (!caja) return;
     ev.preventDefault();
+    if (caja.closest("#lista-peliculas")) { abrirCine(a.dataset.yt, caja.querySelector("h3").textContent, a); return; }
     var lugar = caja.querySelector(".foto, .video");
     lugar.outerHTML = reproductor(a.dataset.yt);
     if (caja.id === "ficha") caja.scrollTop = 0;
+  }
+  // Films open in a large player over the page (about 3/4 of the screen); closing it stops the video.
+  var cineOrigen = null;
+  function abrirCine(id, titulo, origen) {
+    if (!$("cine")) {
+      document.body.insertAdjacentHTML("beforeend", '<div class="visor cine" id="cine" role="dialog" aria-modal="true" hidden>' +
+        '<button type="button" class="visor-x" aria-label="' + esc(t("Cerrar")) + '">×</button><figure><div class="cine-video"></div><figcaption></figcaption></figure></div>');
+      $("cine").addEventListener("click", function (ev) {
+        if (ev.target.closest(".visor-x") || !ev.target.closest("figure")) cerrarCine();
+      });
+    }
+    var c = $("cine");
+    c.setAttribute("aria-label", titulo);
+    c.querySelector(".cine-video").innerHTML = reproductor(id);
+    c.querySelector("figcaption").textContent = titulo;
+    cineOrigen = origen; c.hidden = false; document.body.style.overflow = "hidden";
+    c.querySelector(".visor-x").focus();
+  }
+  function cerrarCine() {
+    var c = $("cine"); if (!c || c.hidden) return false;
+    c.hidden = true; c.querySelector(".cine-video").innerHTML = ""; document.body.style.overflow = "";
+    if (cineOrigen) cineOrigen.focus();
+    return true;
   }
   var ANILLOS = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="15" cy="20" r="10"/><circle cx="25" cy="20" r="10"/></svg>';
 
@@ -568,12 +592,32 @@
         '<div class="ep-links"><a href="' + esc(p.video) + '"' + ytAttr(p.videoId) + ' target="_blank" rel="noopener">' + t("Ver película") + '</a>' +
         (m ? '<a href="#m' + m.id + '">' + t("Ver ficha") + '</a>' : '') + '</div></div></li>';
     }).join("");
+    // Search boxes on the Podcast and Films tabs filter their lists as you type.
+    var buscarLista = function (inputId, listaId, vacioId, items, texto) {
+      var lis = $(listaId).children;
+      items.forEach(function (it) { it._txt = norm(texto(it)); });
+      $(inputId).addEventListener("input", function () {
+        var palabras = norm(this.value).trim().split(/\s+/).filter(Boolean), n = 0;
+        items.forEach(function (it, i) {
+          var ok = palabras.every(function (w) { return it._txt.indexOf(w) >= 0; });
+          lis[i].hidden = !ok; if (ok) n++;
+        });
+        $(vacioId).hidden = n > 0;
+      });
+    };
+    buscarLista("q-podcast", "episodios", "episodios-vacio", episodios, function (ep) {
+      return [ep.nombre, ep.descripcion, ep.numero, ep._ficha && ep._ficha.nombres].join(" ");
+    });
+    buscarLista("q-peliculas", "lista-peliculas", "peliculas-vacio", peliculas, function (p) {
+      var m = datos.find(function (x) { return x.id === p.ficha; });
+      return [p.titulo, p.descripcion, m && m.nombres].join(" ");
+    });
     pintarEstadisticas();
     fetch(BASE + "data/mundo.json?v=2026-11-07").then(function (r) { return r.json(); }).then(pintarMapa).catch(function () {
       $("est-mapa").textContent = t("No se pudo cargar el mapa.");
     });
     tooltip();
-    if (CANAL_PODCAST) { $("canal").href = CANAL_PODCAST; $("canal-wrap").hidden = false; }
+    if (CANAL_PODCAST) { $("canal").href = CANAL_PODCAST; $("canal").hidden = false; }
 
     // Shorter search placeholder on phones.
     var q = $("q"), qLargo = q.placeholder, qMovil = window.matchMedia("(max-width: 720px)");
@@ -648,6 +692,7 @@
       if (m) { ev.preventDefault(); abrirVisor(m, 0); }
     });
     document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && cerrarCine()) return;
       if (visorAbierto()) {
         if (ev.key === "Escape") cerrarVisor();
         else if (ev.key === "ArrowRight") moverVisor(1);

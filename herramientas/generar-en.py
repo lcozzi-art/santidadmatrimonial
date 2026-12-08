@@ -12,6 +12,12 @@ import traducir_html
 
 # (español, inglés). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
+    # Buscadores de Podcast y Películas
+    ('placeholder="Nombre o palabra clave"', 'placeholder="Name or keyword"'),
+    ('class="sr">Buscar episodios</label>', 'class="sr">Search episodes</label>'),
+    ('class="sr">Buscar películas</label>', 'class="sr">Search films</label>'),
+    ('hidden>No hay episodios con esa búsqueda.</p>', 'hidden>No episodes match that search.</p>'),
+    ('hidden>No hay películas con esa búsqueda.</p>', 'hidden>No films match that search.</p>'),
     # Noticias
     ('<h2 id="noticias-tit">Noticias</h2>', '<h2 id="noticias-tit">News</h2>'),
     ('id="noticias-todas" hidden>Ver todas</button>', 'id="noticias-todas" hidden>See all</button>'),
@@ -28,8 +34,8 @@ TEXTOS = [
     ('data-nav="peliculas">Películas</a>', 'data-nav="peliculas">Films</a>'),
     ('<p class="eyebrow">Películas</p>', '<p class="eyebrow">Films</p>'),
     ('<h1>Películas y documentales actuados</h1>', '<h1>Films and dramatized documentaries</h1>'),
-    ('<p class="lede">Películas, documentales y cortos sobre la vida de algunos de estos esposos. Elija uno para verlo aquí mismo, o abra la ficha del matrimonio.</p>',
-     '<p class="lede">Films, documentaries and short films about the lives of some of these couples, mostly in Spanish or Italian. Choose one to watch it right here, or open the couple\'s profile.</p>'),
+    ('<p class="lede">Películas, documentales y cortos sobre la vida de algunos de estos esposos.</p>',
+     '<p class="lede">Films, documentaries and short films about the lives of some of these couples, mostly in Spanish or Italian.</p>'),
     ('<span class="nav-largo">En números</span><span class="nav-corto">Números</span>', '<span class="nav-largo">By the numbers</span><span class="nav-corto">Numbers</span>'),
     ('data-nav="libro">Libro</a>', 'data-nav="libro">Book</a>'),
     ('data-nav="acerca">Acerca</a>', 'data-nav="acerca">About</a>'),
@@ -77,9 +83,10 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Show more</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina. Elija uno para escucharlo.</p>',
-     '<p class="lede">Each episode tells the story of a married couple or spouse on the way to the altars, in the authors\' own voices, from their series on Radio María Argentina. The episodes are in Spanish. Choose one to listen.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
+     '<p class="lede">Each episode tells the story of a married couple or spouse on the way to the altars, in the authors\' own voices, from their series on Radio María Argentina. The episodes are in Spanish.</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Listen to the show on Spotify (Spanish)</a>'),
+    ('>Escuchar el programa en YouTube</a>', '>Listen to the show on YouTube (Spanish)</a>'),
 
     # Libro
     ('alt="Tapa del libro Caminos de Santidad Matrimonial, de Leonardo Cozzi y Paola Risuleo: un cortejo de matrimonios caminando hacia una luz entre nubes."',
@@ -189,8 +196,8 @@ TEXTOS = [
     # Números
     ('<p class="eyebrow">En números</p>', '<p class="eyebrow">By the numbers</p>'),
     ('<h1>Los esposos santos, en números</h1>', '<h1>Holy spouses, by the numbers</h1>'),
-    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió. Toque una barra para ver esos casos.</p>',
-     '<p class="lede">How many are there? Where and when did they live? What set them apart? Click for the details.</p>'),
+    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió.</p>',
+     '<p class="lede">How many are there? Where and when did they live? What set them apart?</p>'),
     ('aria-label="Fichas por título"', 'aria-label="Profiles by title"'),
     ('<h2>Mapa de casos por país</h2>', '<h2>Map of cases by country</h2>'),
     ('<p class="nota">Marque un país para ver sus casos.</p>', '<p class="nota">By present-day country, of one or both spouses. Tap a country to see its cases.</p>'),

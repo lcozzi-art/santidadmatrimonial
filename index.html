@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap">
-<link rel="stylesheet" href="styles.css?v=2026-12-04-noticias5">
+<link rel="stylesheet" href="styles.css?v=2026-12-08-cine">
 </head>
 <body>
 <header class="top">
@@ -106,22 +106,34 @@
 </main>
 
 <main id="vista-podcast" class="wrap" hidden>
+  <div class="buscar buscar-lista">
+    <label for="q-podcast" class="sr">Buscar episodios</label>
+    <svg class="lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="q-podcast" type="search" placeholder="Nombre o palabra clave" autocomplete="off">
+  </div>
   <section class="intro">
     <p class="eyebrow">Podcast</p>
     <h1>Caminos de Santidad Matrimonial</h1>
-    <p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina. Elija uno para escucharlo.</p>
-    <p id="canal-wrap" hidden><a class="btn" id="canal" href="#" target="_blank" rel="noopener">Escuchar el programa en Spotify</a></p>
+    <p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>
+    <p class="canales"><a class="btn" id="canal" href="#" target="_blank" rel="noopener" hidden>Escuchar el programa en Spotify</a><a class="btn" href="https://www.youtube.com/@caminossm" target="_blank" rel="noopener">Escuchar el programa en YouTube</a></p>
   </section>
   <ul class="episodios" id="episodios"></ul>
+  <p class="conteo" id="episodios-vacio" aria-live="polite" hidden>No hay episodios con esa búsqueda.</p>
 </main>
 
 <main id="vista-peliculas" class="wrap" hidden>
+  <div class="buscar buscar-lista">
+    <label for="q-peliculas" class="sr">Buscar películas</label>
+    <svg class="lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="q-peliculas" type="search" placeholder="Nombre o palabra clave" autocomplete="off">
+  </div>
   <section class="intro">
     <p class="eyebrow">Películas</p>
     <h1>Películas y documentales actuados</h1>
-    <p class="lede">Películas, documentales y cortos sobre la vida de algunos de estos esposos. Elija uno para verlo aquí mismo, o abra la ficha del matrimonio.</p>
+    <p class="lede">Películas, documentales y cortos sobre la vida de algunos de estos esposos.</p>
   </section>
   <ul class="episodios" id="lista-peliculas"></ul>
+  <p class="conteo" id="peliculas-vacio" aria-live="polite" hidden>No hay películas con esa búsqueda.</p>
 </main>
 
 <main id="vista-libro" class="wrap" hidden>
@@ -239,7 +251,7 @@
   <section class="intro">
     <p class="eyebrow">En números</p>
     <h1>Los esposos santos, en números</h1>
-    <p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió. Toque una barra para ver esos casos.</p>
+    <p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió.</p>
     <ul class="camino-resumen" id="resumen" aria-label="Fichas por título"></ul>
   </section>
   <ul class="cifras" id="est-cifras"></ul>
@@ -320,7 +332,7 @@
 <footer class="pie">
   <div class="wrap">Caminos de Santidad Matrimonial</div>
 </footer>
-<script src="app.js?v=2026-12-04-masinfo"></script>
+<script src="app.js?v=2026-12-08-cine"></script>
 <script data-goatcounter="https://lcozzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

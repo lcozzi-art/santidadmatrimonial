@@ -11,6 +11,12 @@ import traducir_html
 
 # (español, italiano). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
+    # Buscadores de Podcast y Películas
+    ('placeholder="Nombre o palabra clave"', 'placeholder="Nome o parola chiave"'),
+    ('class="sr">Buscar episodios</label>', 'class="sr">Cerca episodi</label>'),
+    ('class="sr">Buscar películas</label>', 'class="sr">Cerca film</label>'),
+    ('hidden>No hay episodios con esa búsqueda.</p>', 'hidden>Nessun episodio corrisponde a questa ricerca.</p>'),
+    ('hidden>No hay películas con esa búsqueda.</p>', 'hidden>Nessun film corrisponde a questa ricerca.</p>'),
     # Noticias
     ('<h2 id="noticias-tit">Noticias</h2>', '<h2 id="noticias-tit">Notizie</h2>'),
     ('id="noticias-todas" hidden>Ver todas</button>', 'id="noticias-todas" hidden>Vedi tutte</button>'),
@@ -27,8 +33,8 @@ TEXTOS = [
     ('data-nav="peliculas">Películas</a>', 'data-nav="peliculas">Film</a>'),
     ('<p class="eyebrow">Películas</p>', '<p class="eyebrow">Film</p>'),
     ('<h1>Películas y documentales actuados</h1>', '<h1>Film e docufiction</h1>'),
-    ('<p class="lede">Películas, documentales y cortos sobre la vida de algunos de estos esposos. Elija uno para verlo aquí mismo, o abra la ficha del matrimonio.</p>',
-     '<p class="lede">Film, documentari e cortometraggi sulla vita di alcuni di questi sposi, soprattutto in spagnolo o in italiano. Sceglietene uno per vederlo qui, oppure aprite la scheda della coppia.</p>'),
+    ('<p class="lede">Películas, documentales y cortos sobre la vida de algunos de estos esposos.</p>',
+     '<p class="lede">Film, documentari e cortometraggi sulla vita di alcuni di questi sposi, soprattutto in spagnolo o in italiano.</p>'),
     ('<span class="nav-largo">En números</span><span class="nav-corto">Números</span>', '<span class="nav-largo">In cifre</span><span class="nav-corto">Cifre</span>'),
     ('data-nav="libro">Libro</a>', 'data-nav="libro">Libro</a>'),
     ('data-nav="acerca">Acerca</a>', 'data-nav="acerca">Chi siamo</a>'),
@@ -75,9 +81,10 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Mostra altri</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina. Elija uno para escucharlo.</p>',
-     '<p class="lede">Ogni episodio racconta la storia di una coppia o di uno sposo in cammino verso gli altari, dalla voce degli autori, nel loro ciclo su Radio María Argentina. Gli episodi sono in spagnolo. Sceglietene uno per ascoltarlo.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
+     '<p class="lede">Ogni episodio racconta la storia di una coppia o di uno sposo in cammino verso gli altari, dalla voce degli autori, nel loro ciclo su Radio María Argentina. Gli episodi sono in spagnolo.</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Ascoltare il programma su Spotify (in spagnolo)</a>'),
+    ('>Escuchar el programa en YouTube</a>', '>Ascoltare il programma su YouTube (in spagnolo)</a>'),
 
     # Libro
     ('alt="Tapa del libro Caminos de Santidad Matrimonial, de Leonardo Cozzi y Paola Risuleo: un cortejo de matrimonios caminando hacia una luz entre nubes."',
@@ -187,8 +194,8 @@ TEXTOS = [
     # Números
     ('<p class="eyebrow">En números</p>', '<p class="eyebrow">In cifre</p>'),
     ('<h1>Los esposos santos, en números</h1>', '<h1>Gli sposi santi, in cifre</h1>'),
-    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió. Toque una barra para ver esos casos.</p>',
-     '<p class="lede">Quanti sono, a che punto è la loro causa, da dove vengono e di quale secolo sono, e che cosa li ha caratterizzati. Toccate una barra per vedere quei casi.</p>'),
+    ('<p class="lede">Cuántos son, en qué etapa está su causa, de dónde y de qué siglo son, y qué vocación los distinguió.</p>',
+     '<p class="lede">Quanti sono, a che punto è la loro causa, da dove vengono e di quale secolo sono, e che cosa li ha caratterizzati.</p>'),
     ('aria-label="Fichas por título"', 'aria-label="Schede per titolo"'),
     ('<h2>Mapa de casos por país</h2>', '<h2>Mappa dei casi per paese</h2>'),
     ('<p class="nota">Marque un país para ver sus casos.</p>', '<p class="nota">Toccate un paese per vederne i casi.</p>'),
