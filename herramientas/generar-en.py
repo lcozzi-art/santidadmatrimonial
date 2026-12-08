@@ -51,7 +51,7 @@ TEXTOS = [
     # Matrimonios
     ('<h1>Los esposos que caminaron hacia los altares.</h1>',
      '<h1>Catholic spouses who strode to the altars.</h1>'),
-    ('<p class="lede">Quiénes fueron y cómo conocer más sobre los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos.</p>',
+    ('<p class="lede">Quiénes fueron los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos, y cómo conocer más sobre ellos.</p>',
      '<p class="lede">Learn about the married men and women the Catholic Church has recognized for their virtue through the centuries.</p>'),
     ('aria-label="Algunos matrimonios"', 'aria-label="Some couples"'),
     ('alt="Luis Martin y Celia Guérin"', 'alt="Louis Martin and Zélie Guérin"'),
@@ -83,8 +83,8 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Show more</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
-     '<p class="lede">Each episode tells the story of a married couple or spouse on the way to the altars, in the authors\' own voices, from their series on Radio María Argentina. The episodes are in Spanish.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, en Radio María Argentina.</p>',
+     '<p class="lede">Each episode tells the story of a couple or spouse on the way to the altars, on Radio María Argentina (in Spanish).</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Listen to the show on Spotify (Spanish)</a>'),
     ('>Escuchar el programa en YouTube</a>', '>Listen to the show on YouTube (Spanish)</a>'),
 

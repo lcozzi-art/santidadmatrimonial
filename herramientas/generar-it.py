@@ -49,8 +49,8 @@ TEXTOS = [
     # Matrimonios
     ('<h1>Los esposos que caminaron hacia los altares.</h1>',
      '<h1>Gli sposi che hanno camminato verso gli altari.</h1>'),
-    ('<p class="lede">Quiénes fueron y cómo conocer más sobre los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos.</p>',
-     '<p class="lede">Chi erano e come saperne di più sugli sposi di cui la Chiesa cattolica ha riconosciuto le virtù nel corso dei secoli.</p>'),
+    ('<p class="lede">Quiénes fueron los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos, y cómo conocer más sobre ellos.</p>',
+     '<p class="lede">Chi erano gli sposi di cui la Chiesa cattolica ha riconosciuto le virtù nel corso dei secoli, e come saperne di più.</p>'),
     ('aria-label="Algunos matrimonios"', 'aria-label="Alcune coppie"'),
     ('alt="Luis Martin y Celia Guérin"', 'alt="Luigi Martin e Zelia Guérin"'),
     ('alt="Sergio Bernardini y Domenica Bedonni"', 'alt="Sergio Bernardini e Domenica Bedonni"'),
@@ -81,8 +81,8 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Mostra altri</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
-     '<p class="lede">Ogni episodio racconta la storia di una coppia o di uno sposo in cammino verso gli altari, dalla voce degli autori, nel loro ciclo su Radio María Argentina. Gli episodi sono in spagnolo.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, en Radio María Argentina.</p>',
+     '<p class="lede">Ogni episodio racconta la storia di una coppia o di uno sposo in cammino verso gli altari, su Radio María Argentina (in spagnolo).</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Ascoltare il programma su Spotify (in spagnolo)</a>'),
     ('>Escuchar el programa en YouTube</a>', '>Ascoltare il programma su YouTube (in spagnolo)</a>'),
 

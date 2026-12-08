@@ -53,8 +53,8 @@ TEXTOS = [
     # Matrimonios
     ('<h1>Los esposos que caminaron hacia los altares.</h1>',
      '<h1>Époux qui se sont dirigés vers les autels.</h1>'),
-    ('<p class="lede">Quiénes fueron y cómo conocer más sobre los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos.</p>',
-     '<p class="lede">Qui ils étaient et comment en savoir plus sur les époux dont l’Église catholique a reconnu les vertus au fil des siècles.</p>'),
+    ('<p class="lede">Quiénes fueron los esposos reconocidos como virtuosos por la Iglesia Católica a lo largo de los siglos, y cómo conocer más sobre ellos.</p>',
+     '<p class="lede">Qui étaient les époux dont l’Église catholique a reconnu les vertus au fil des siècles, et comment en savoir plus.</p>'),
     ('aria-label="Algunos matrimonios"', 'aria-label="Quelques couples"'),
     ('alt="Luis Martin y Celia Guérin"', 'alt="Louis Martin et Zélie Guérin"'),
     ('alt="Sergio Bernardini y Domenica Bedonni"', 'alt="Sergio Bernardini et Domenica Bedonni"'),
@@ -85,8 +85,8 @@ TEXTOS = [
     ('hidden>Mostrar más</button>', 'hidden>Afficher plus</button>'),
 
     # Podcast
-    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, desde la voz de los autores en su ciclo de Radio María Argentina.</p>',
-     '<p class="lede">Chaque épisode raconte l’histoire d’un couple ou d’un époux en route vers les autels, par la voix des auteurs, dans leur émission sur Radio María Argentina. Les épisodes sont en espagnol.</p>'),
+    ('<p class="lede">Cada episodio cuenta la historia de un matrimonio o esposo camino a los altares, en Radio María Argentina.</p>',
+     '<p class="lede">Chaque épisode raconte l’histoire d’un couple ou d’un époux en route vers les autels, sur Radio María Argentina (en espagnol).</p>'),
     ('>Escuchar el programa en Spotify</a>', '>Écouter l’émission sur Spotify (en espagnol)</a>'),
     ('>Escuchar el programa en YouTube</a>', '>Écouter l’émission sur YouTube (en espagnol)</a>'),
 
