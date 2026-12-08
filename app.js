@@ -228,6 +228,8 @@
     return mm && datos.find(function (x) { return x.id === +mm[1]; });
   }
 
+  // The usual share icon: three linked dots.
+  var ICONO_COMPARTIR = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
   function fichaHTML(m) {
     var e = etapa(m);
     var filas = [
@@ -247,12 +249,14 @@
       '<div class="ficha-in" style="--c:' + e.c + '">' +
       '<div><span class="estado">' + esc(beatitudTxt(m.beatitud) || e.nombre) + '</span><h2 id="ficha-titulo">' + esc(m.titulo) + '</h2>' +
       (m.descripcion ? '<p class="sub">' + esc(m.descripcion) + '</p>' : '') +
-      '<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + t("Compartir") + '</button></div>' + galeriaHTML(m) +
+      '</div>' + galeriaHTML(m) +
       (m.resumen && soloLetras(m.resumen) !== soloLetras(m.descripcion) ? '<div><h4>' + t("En pocas palabras") + '</h4><p class="texto">' + esc(m.resumen) + '</p></div>' : '') +
       (filas ? '<dl class="datos">' + filas + '</dl>' : '') +
       cita + resenaHTML(m) +
       '<div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
       (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') +
+      '<div class="ficha-pie"><button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + ICONO_COMPARTIR +
+      '<span>' + t("Compartir") + '</span></button></div>' +
       '</div>';
   }
 
@@ -304,8 +308,9 @@
       return;
     }
     var listo = function () {
-      b.textContent = t("¡Link copiado!");
-      setTimeout(function () { b.textContent = t("Compartir"); }, 2500);
+      var txt = b.querySelector("span") || b;
+      txt.textContent = t("¡Link copiado!");
+      setTimeout(function () { txt.textContent = t("Compartir"); }, 2500);
     };
     var aMano = function () {
       var i = document.createElement("textarea");
