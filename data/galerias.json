@@ -34,6 +34,14 @@
     },
     {
       "src": "img/galeria/22/5.jpg",
+      "texto": "Lo llaman \"el santo de la libretita\"",
+      "en": "They call him \"the saint of the little notebook\"",
+      "fr": "On l'appelle « le saint du petit carnet »",
+      "it": "Lo chiamano \"il santo del taccuino\"",
+      "pt": "Chamam-no \"o santo da caderneta\""
+    },
+    {
+      "src": "img/galeria/22/6.jpg",
       "texto": "Boda",
       "en": "Wedding",
       "fr": "Mariage",
@@ -41,7 +49,15 @@
       "pt": "Casamento"
     },
     {
-      "src": "img/galeria/22/6.jpg",
+      "src": "img/galeria/22/7.jpg",
+      "texto": "Enrique y Cecilia en un barco",
+      "en": "Enrique and Cecilia on a boat",
+      "fr": "Enrique et Cecilia sur un bateau",
+      "it": "Enrique e Cecilia su una barca",
+      "pt": "Enrique e Cecilia num barco"
+    },
+    {
+      "src": "img/galeria/22/8.jpg",
       "texto": "La familia Shaw en televisión",
       "en": "The Shaw family on television",
       "fr": "La famille Shaw à la télévision",
@@ -49,7 +65,7 @@
       "pt": "A família Shaw na televisão"
     },
     {
-      "src": "img/galeria/22/7.jpg",
+      "src": "img/galeria/22/9.jpg",
       "texto": "Enrique con Juan Miguel y Sara",
       "en": "Enrique with Juan Miguel and Sara",
       "fr": "Enrique avec Juan Miguel et Sara",
@@ -57,7 +73,7 @@
       "pt": "Enrique com Juan Miguel e Sara"
     },
     {
-      "src": "img/galeria/22/8.jpg",
+      "src": "img/galeria/22/10.jpg",
       "texto": "Enrique e hijos en Pinamar",
       "en": "Enrique and his children in Pinamar",
       "fr": "Enrique et ses enfants à Pinamar",
@@ -65,7 +81,7 @@
       "pt": "Enrique e os filhos em Pinamar"
     },
     {
-      "src": "img/galeria/22/9.jpg",
+      "src": "img/galeria/22/11.jpg",
       "texto": "Enrique",
       "en": "Enrique",
       "fr": "Enrique",
@@ -73,7 +89,7 @@
       "pt": "Enrique"
     },
     {
-      "src": "img/galeria/22/10.jpg",
+      "src": "img/galeria/22/12.jpg",
       "texto": "Enrique Shaw",
       "en": "Enrique Shaw",
       "fr": "Enrique Shaw",
@@ -81,7 +97,7 @@
       "pt": "Enrique Shaw"
     },
     {
-      "src": "img/galeria/22/11.jpg",
+      "src": "img/galeria/22/13.jpg",
       "texto": "La familia Shaw 'en escalerita'",
       "en": "The Shaw family lined up 'like a staircase'",
       "fr": "La famille Shaw rangée 'en escalier'",
