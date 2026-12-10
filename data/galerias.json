@@ -3252,5 +3252,63 @@
       "it": "La camera di Rafaela",
       "pt": "O quarto de Rafaela"
     }
+  ],
+  "91": [
+    {
+      "src": "img/galeria/91/1.jpg",
+      "texto": "Retrato de Benedict",
+      "en": "Portrait of Benedict",
+      "fr": "Portrait de Benedict",
+      "it": "Ritratto di Benedict",
+      "pt": "Retrato de Benedict"
+    },
+    {
+      "src": "img/galeria/91/2.jpg",
+      "texto": "Benedict Daswa",
+      "en": "Benedict Daswa",
+      "fr": "Benedict Daswa",
+      "it": "Benedict Daswa",
+      "pt": "Benedict Daswa"
+    },
+    {
+      "src": "img/galeria/91/3.jpg",
+      "texto": "Benedict con su esposa Eveline",
+      "en": "Benedict with his wife Eveline",
+      "fr": "Benedict avec son épouse Eveline",
+      "it": "Benedict con la moglie Eveline",
+      "pt": "Benedict com a esposa Eveline"
+    },
+    {
+      "src": "img/galeria/91/4.jpg",
+      "texto": "Benedict con alumnos de su escuela",
+      "en": "Benedict with pupils from his school",
+      "fr": "Benedict avec des élèves de son école",
+      "it": "Benedict con alunni della sua scuola",
+      "pt": "Benedict com alunos da sua escola"
+    },
+    {
+      "src": "img/galeria/91/5.jpg",
+      "texto": "Benedict en una reunión",
+      "en": "Benedict at a meeting",
+      "fr": "Benedict lors d'une réunion",
+      "it": "Benedict durante un incontro",
+      "pt": "Benedict numa reunião"
+    },
+    {
+      "src": "img/galeria/91/6.jpg",
+      "texto": "La cancha de fútbol donde fue asesinado",
+      "en": "The football field where he was killed",
+      "fr": "Le terrain de football où il a été tué",
+      "it": "Il campo di calcio dove fu ucciso",
+      "pt": "O campo de futebol onde foi morto"
+    },
+    {
+      "src": "img/galeria/91/7.jpg",
+      "texto": "Sus ocho hijos con su madre, Ida Daswa (sentada), en 2010",
+      "en": "His eight children with his mother, Ida Daswa (seated), in 2010",
+      "fr": "Ses huit enfants avec sa mère, Ida Daswa (assise), en 2010",
+      "it": "I suoi otto figli con la madre, Ida Daswa (seduta), nel 2010",
+      "pt": "Os seus oito filhos com a mãe, Ida Daswa (sentada), em 2010"
+    }
   ]
 }
