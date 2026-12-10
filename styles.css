@@ -132,7 +132,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .ficha .ficha-izq .ficha-in { padding-bottom: 0; }
 .ficha .ficha-lado > .ficha-in { padding-top: 18px; }
 .ficha .ficha-der { padding-bottom: 0; }
-/* La galería va bajo el título; en la ficha ancha de computadora, al final de la columna derecha. */
+/* La galería va bajo el título; en la ficha ancha de computadora, en la columna derecha, antes de los enlaces. */
 .ficha .gal-abajo { display: none; }
 @media (min-width: 1100px) {
   .ficha { width: min(1280px, 100%); }
