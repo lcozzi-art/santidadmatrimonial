@@ -353,7 +353,6 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 /* Galería de fotos de la ficha y visor a pantalla completa */
 .foto-gal { position: relative; cursor: zoom-in; }
 .foto-gal:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
-.foto-n { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: rgba(10,14,22,.62); color: #fff; font-size: .85rem; backdrop-filter: blur(4px); }
 .galeria { min-width: 0; }
 .galeria .tira { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
 .galeria .mini { flex: 0 0 auto; width: 96px; aspect-ratio: 1; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--bg); cursor: zoom-in; scroll-snap-align: start; }

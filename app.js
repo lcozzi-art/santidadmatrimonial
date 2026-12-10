@@ -170,7 +170,6 @@
   // Galería de fotos (data/galerias.json, por id): fotos extra de Drive, Biografias > [Apellido] > Destacadas.
   // Se muestran como miniaturas bajo el título y en un visor a pantalla completa; la foto principal no se repite.
   var galerias = {};
-  var ICONO_FOTOS = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>';
   function galeriaFotos(m) {
     var l = [];
     (galerias[m.id] || []).forEach(function (f) { l.push({ src: BASE + f.src + "?v=" + DATOS_V, texto: f[LOCALE] || f.texto || "" }); });
@@ -185,8 +184,7 @@
   }
   function fotoFichaHTML(m) {
     if (!galerias[m.id] || !galerias[m.id].length) return fotoHTML(m);
-    return '<div class="foto-gal" data-foto="0" role="button" tabindex="0" aria-label="' + esc(t("Ver las fotos")) + '">' + fotoHTML(m) +
-      '<span class="foto-n">' + ICONO_FOTOS + ' ' + esc(t("{n} fotos", { n: galeriaFotos(m).length })) + '</span></div>';
+    return '<div class="foto-gal" data-foto="0" role="button" tabindex="0" aria-label="' + esc(t("Ver las fotos")) + '">' + fotoHTML(m) + '</div>';
   }
   var visor = { lista: [], i: 0 };
   function pintarVisor() {
