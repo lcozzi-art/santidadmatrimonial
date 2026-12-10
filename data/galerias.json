@@ -3676,14 +3676,6 @@
     },
     {
       "src": "img/galeria/138/3.jpg",
-      "texto": "Eduardo y Laura de jóvenes",
-      "en": "Eduardo and Laura in their youth",
-      "fr": "Eduardo et Laura jeunes",
-      "it": "Eduardo e Laura da giovani",
-      "pt": "Eduardo e Laura jovens"
-    },
-    {
-      "src": "img/galeria/138/4.jpg",
       "texto": "Eduardo y Laura en un balcón",
       "en": "Eduardo and Laura on a balcony",
       "fr": "Eduardo et Laura sur un balcon",
@@ -3691,7 +3683,7 @@
       "pt": "Eduardo e Laura em uma sacada"
     },
     {
-      "src": "img/galeria/138/5.jpg",
+      "src": "img/galeria/138/4.jpg",
       "texto": "Eduardo y Laura con sus siete hijos",
       "en": "Eduardo and Laura with their seven children",
       "fr": "Eduardo et Laura avec leurs sept enfants",
@@ -3699,7 +3691,7 @@
       "pt": "Eduardo e Laura com seus sete filhos"
     },
     {
-      "src": "img/galeria/138/6.jpg",
+      "src": "img/galeria/138/5.jpg",
       "texto": "Eduardo con bata de médico",
       "en": "Eduardo in his doctor's coat",
       "fr": "Eduardo en blouse de médecin",
@@ -3707,12 +3699,20 @@
       "pt": "Eduardo com jaleco de médico"
     },
     {
-      "src": "img/galeria/138/7.jpg",
+      "src": "img/galeria/138/6.jpg",
       "texto": "Eduardo en un acto de la Universidad de Navarra",
       "en": "Eduardo at a University of Navarra event",
       "fr": "Eduardo lors d'une cérémonie de l'Université de Navarre",
       "it": "Eduardo durante un atto dell'Università di Navarra",
       "pt": "Eduardo em um ato da Universidade de Navarra"
+    },
+    {
+      "src": "img/galeria/138/7.jpg",
+      "texto": "Eduardo y Laura en la calle",
+      "en": "Eduardo and Laura on the street",
+      "fr": "Eduardo et Laura dans la rue",
+      "it": "Eduardo e Laura per strada",
+      "pt": "Eduardo e Laura na rua"
     },
     {
       "src": "img/galeria/138/8.jpg",
