@@ -3496,5 +3496,63 @@
       "src": "img/galeria/504/3.jpg",
       "texto": ""
     }
+  ],
+  "299": [
+    {
+      "src": "img/galeria/299/1.jpg",
+      "texto": "Josef de joven",
+      "en": "Josef as a young man",
+      "fr": "Josef jeune",
+      "it": "Josef da giovane",
+      "pt": "Josef jovem"
+    },
+    {
+      "src": "img/galeria/299/2.jpg",
+      "texto": "Josef de excursión en la montaña",
+      "en": "Josef on a mountain outing",
+      "fr": "Josef en excursion à la montagne",
+      "it": "Josef durante un'escursione in montagna",
+      "pt": "Josef num passeio pela montanha"
+    },
+    {
+      "src": "img/galeria/299/3.jpg",
+      "texto": "Josef e Hildegard el día de su boda (26 de mayo de 1942)",
+      "en": "Josef and Hildegard on their wedding day (26 May 1942)",
+      "fr": "Josef et Hildegard le jour de leur mariage (26 mai 1942)",
+      "it": "Josef e Hildegard il giorno delle nozze (26 maggio 1942)",
+      "pt": "Josef e Hildegard no dia do casamento (26 de maio de 1942)"
+    },
+    {
+      "src": "img/galeria/299/4.jpg",
+      "texto": "La comida de bodas",
+      "en": "The wedding meal",
+      "fr": "Le repas de noces",
+      "it": "Il pranzo di nozze",
+      "pt": "O almoço de casamento"
+    },
+    {
+      "src": "img/galeria/299/5.jpg",
+      "texto": "Hildegard y Josef con su hijo Albert recién nacido (1943)",
+      "en": "Hildegard and Josef with their newborn son Albert (1943)",
+      "fr": "Hildegard et Josef avec leur fils Albert nouveau-né (1943)",
+      "it": "Hildegard e Josef con il figlio Albert appena nato (1943)",
+      "pt": "Hildegard e Josef com o filho Albert recém-nascido (1943)"
+    },
+    {
+      "src": "img/galeria/299/6.jpg",
+      "texto": "Josef con su hijo Albert sobre los hombros",
+      "en": "Josef with his son Albert on his shoulders",
+      "fr": "Josef avec son fils Albert sur les épaules",
+      "it": "Josef con il figlio Albert sulle spalle",
+      "pt": "Josef com o filho Albert nos ombros"
+    },
+    {
+      "src": "img/galeria/299/7.jpg",
+      "texto": "Misa de beatificación en la catedral de Bolzano (18 de marzo de 2017)",
+      "en": "Beatification Mass in Bolzano Cathedral (18 March 2017)",
+      "fr": "Messe de béatification dans la cathédrale de Bolzano (18 mars 2017)",
+      "it": "Messa di beatificazione nel Duomo di Bolzano (18 marzo 2017)",
+      "pt": "Missa de beatificação na catedral de Bolzano (18 de março de 2017)"
+    }
   ]
 }
