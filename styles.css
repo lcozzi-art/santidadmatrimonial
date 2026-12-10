@@ -127,6 +127,22 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .ficha .cerrar { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 10px); right: calc(env(safe-area-inset-right, 0px) + 10px); z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.4rem; cursor: pointer; line-height: 1; }
 .ficha .foto { aspect-ratio: 16 / 10; }
 .ficha-in { padding: 22px 26px 34px; display: grid; gap: 18px; }
+/* La ficha va en dos lados: izquierda (foto, título, datos) y derecha (frase, reseña, enlaces, bibliografía y galería).
+   En pantallas angostas se apilan; en computadora la ficha se duplica y van lado a lado. */
+.ficha .ficha-izq .ficha-in { padding-bottom: 0; }
+.ficha .ficha-lado > .ficha-in { padding-top: 18px; }
+.ficha .ficha-der { padding-bottom: 0; }
+/* La galería va bajo el título; en la ficha ancha de computadora, en la columna derecha, antes de los enlaces. */
+.ficha .gal-abajo { display: none; }
+@media (min-width: 1100px) {
+  .ficha { width: min(1280px, 100%); }
+  .ficha-cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; min-height: 100%; }
+  .ficha .ficha-izq .ficha-in { padding-bottom: 34px; }
+  .ficha-lado { align-self: stretch; padding-top: 48px; border-left: 1px solid var(--line); }
+  .ficha .ficha-lado > .ficha-in { padding-inline: 34px; }
+  .ficha .gal-arriba { display: none; }
+  .ficha .gal-abajo { display: block; }
+}
 .ficha h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
 .ficha .sub { margin: 4px 0 0; color: var(--muted); font-size: 1.05rem; }
 .ficha .compartir svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }

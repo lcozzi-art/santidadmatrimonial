@@ -176,10 +176,10 @@
     (galerias[m.id] || []).forEach(function (f) { l.push({ src: BASE + f.src + "?v=" + DATOS_V, texto: f[LOCALE] || f.texto || "" }); });
     return l;
   }
-  function galeriaHTML(m) {
+  function galeriaHTML(m, clase) {
     if (!galerias[m.id] || !galerias[m.id].length) return "";
     var l = galeriaFotos(m);
-    return '<div class="galeria"><h4>' + t("Galería") + ' · ' + t("{n} fotos", { n: l.length }) + '</h4><div class="tira">' +
+    return '<div class="galeria ' + clase + '"><h4>' + t("Galería") + ' · ' + t("{n} fotos", { n: l.length }) + '</h4><div class="tira">' +
       l.map(function (f, i) { return '<button type="button" class="mini" data-foto="' + i + '" aria-label="' + esc(t("Ver foto {n}", { n: i + 1 })) + '"><img src="' + esc(f.src) + '" alt="" loading="lazy"></button>'; }).join("") +
       '</div></div>';
   }
@@ -197,7 +197,7 @@
   }
   function moverVisor(d) { visor.i = (visor.i + d + visor.lista.length) % visor.lista.length; pintarVisor(); }
   function visorAbierto() { return !!$("visor") && !$("visor").hidden; }
-  function cerrarVisor() { if (visorAbierto()) { $("visor").hidden = true; var b = $("ficha").querySelector(".galeria .mini"); if (b) b.focus(); } }
+  function cerrarVisor() { if (visorAbierto()) { $("visor").hidden = true; var b = [].find.call($("ficha").querySelectorAll(".galeria .mini"), function (x) { return x.offsetParent; }); if (b) b.focus(); } }
   function abrirVisor(m, i) {
     if (!$("visor")) {
       document.body.insertAdjacentHTML("beforeend", '<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="' + esc(t("Galería")) + '" hidden>' +
@@ -239,6 +239,7 @@
       [t("Familia"), resenas[m.id] && resenas[m.id].datos ? datosTxt(resenas[m.id].datos) : null]
     ].filter(function (f) { return f[1]; }).map(function (f) { return '<div class="dato"><dt>' + f[0] + "</dt><dd>" + esc(f[1]) + "</dd></div>"; }).join("");
     var cita = m.cita ? '<blockquote class="cita">' + esc(LOCALE === "es" ? angulares(m.cita) : m.cita) + '</blockquote>' : '';
+    var resena = resenaHTML(m);
     var links = [];
     if (m.podcast) links.push('<a class="btn" href="' + esc(m.podcast) + '"' + ytAttr(m.podcastId) + ' target="_blank" rel="noopener">' + t("Escuchar el podcast") + '</a>');
     if (m.articulo) links.push('<a class="btn' + (m.podcast ? ' sec' : '') + '" href="' + esc(m.articulo) + '" target="_blank" rel="noopener">' + t("Leer artículo") + '</a>');
@@ -246,17 +247,17 @@
     if (m.masInfo && m.masInfo !== m.articulo) links.push('<a class="btn sec" href="' + esc(m.masInfo) + '" target="_blank" rel="noopener">' + t("Más información") + '</a>');
     links.push('<a class="btn sec" href="https://www.google.com/search?q=' + encodeURIComponent(m._tituloES || m.titulo) + '" target="_blank" rel="noopener">' + t("Buscar en la web") + '</a>');
     links.push('<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + ICONO_COMPARTIR + '<span>' + t("Compartir") + '</span></button>');
-    return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' + fotoFichaHTML(m) +
-      '<div class="ficha-in" style="--c:' + e.c + '">' +
+    return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' +
+      '<div class="ficha-cuerpo" style="--c:' + e.c + '"><div class="ficha-izq">' + fotoFichaHTML(m) + '<div class="ficha-in">' +
       '<div><span class="estado">' + esc(beatitudTxt(m.beatitud) || e.nombre) + '</span><h2 id="ficha-titulo">' + esc(m.titulo) + '</h2>' +
       (m.descripcion ? '<p class="sub">' + esc(m.descripcion) + '</p>' : '') +
-      '</div>' + galeriaHTML(m) +
+      '</div>' + galeriaHTML(m, "gal-arriba") +
       (m.resumen && soloLetras(m.resumen) !== soloLetras(m.descripcion) ? '<div><h4>' + t("En pocas palabras") + '</h4><p class="texto">' + esc(m.resumen) + '</p></div>' : '') +
       (filas ? '<dl class="datos">' + filas + '</dl>' : '') +
-      cita + resenaHTML(m) +
-      '<div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
+      '</div></div><div class="ficha-lado">' + (cita || resena ? '<div class="ficha-in ficha-der">' + cita + resena + '</div>' : '') +
+      '<div class="ficha-in ficha-fin">' + galeriaHTML(m, "gal-abajo") + '<div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
       (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') +
-      '</div>';
+      '</div></div></div>';
   }
 
   var ultimaVista = "inicio";
@@ -768,7 +769,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-09-shaw2";
+  var DATOS_V = "2026-12-10-martin4";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
