@@ -176,10 +176,10 @@
     (galerias[m.id] || []).forEach(function (f) { l.push({ src: BASE + f.src + "?v=" + DATOS_V, texto: f[LOCALE] || f.texto || "" }); });
     return l;
   }
-  function galeriaHTML(m) {
+  function galeriaHTML(m, clase) {
     if (!galerias[m.id] || !galerias[m.id].length) return "";
     var l = galeriaFotos(m);
-    return '<div class="galeria"><h4>' + t("Galería") + ' · ' + t("{n} fotos", { n: l.length }) + '</h4><div class="tira">' +
+    return '<div class="galeria ' + clase + '"><h4>' + t("Galería") + ' · ' + t("{n} fotos", { n: l.length }) + '</h4><div class="tira">' +
       l.map(function (f, i) { return '<button type="button" class="mini" data-foto="' + i + '" aria-label="' + esc(t("Ver foto {n}", { n: i + 1 })) + '"><img src="' + esc(f.src) + '" alt="" loading="lazy"></button>'; }).join("") +
       '</div></div>';
   }
@@ -197,7 +197,7 @@
   }
   function moverVisor(d) { visor.i = (visor.i + d + visor.lista.length) % visor.lista.length; pintarVisor(); }
   function visorAbierto() { return !!$("visor") && !$("visor").hidden; }
-  function cerrarVisor() { if (visorAbierto()) { $("visor").hidden = true; var b = $("ficha").querySelector(".galeria .mini"); if (b) b.focus(); } }
+  function cerrarVisor() { if (visorAbierto()) { $("visor").hidden = true; var b = [].find.call($("ficha").querySelectorAll(".galeria .mini"), function (x) { return x.offsetParent; }); if (b) b.focus(); } }
   function abrirVisor(m, i) {
     if (!$("visor")) {
       document.body.insertAdjacentHTML("beforeend", '<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="' + esc(t("Galería")) + '" hidden>' +
@@ -251,12 +251,12 @@
       '<div class="ficha-cuerpo" style="--c:' + e.c + '"><div class="ficha-izq">' + fotoFichaHTML(m) + '<div class="ficha-in">' +
       '<div><span class="estado">' + esc(beatitudTxt(m.beatitud) || e.nombre) + '</span><h2 id="ficha-titulo">' + esc(m.titulo) + '</h2>' +
       (m.descripcion ? '<p class="sub">' + esc(m.descripcion) + '</p>' : '') +
-      '</div>' + galeriaHTML(m) +
+      '</div>' + galeriaHTML(m, "gal-arriba") +
       (m.resumen && soloLetras(m.resumen) !== soloLetras(m.descripcion) ? '<div><h4>' + t("En pocas palabras") + '</h4><p class="texto">' + esc(m.resumen) + '</p></div>' : '') +
       (filas ? '<dl class="datos">' + filas + '</dl>' : '') +
       '</div></div>' + (cita || resena ? '<div class="ficha-in ficha-der">' + cita + resena + '</div>' : '') +
       '<div class="ficha-in ficha-fin"><div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
-      (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') +
+      (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') + galeriaHTML(m, "gal-abajo") +
       '</div></div>';
   }
 
