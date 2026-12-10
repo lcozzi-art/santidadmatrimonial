@@ -141,6 +141,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .datos { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0; font-size: .95rem; }
 .datos dt { color: var(--muted); font-weight: 600; }
 .datos dd { margin: 0; min-width: 0; }
+.dato { display: contents; }
 .cita { margin: 0; padding-left: 16px; border-left: 3px solid var(--gold); font-style: italic; color: var(--ink); }
 .enlaces { display: flex; flex-wrap: wrap; gap: 10px; }
 .ficha h4 { margin: 0 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
@@ -287,6 +288,11 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
   .ficha-in { padding: 18px 18px 30px; }
   .datos { grid-template-columns: 1fr; gap: 2px; }
   .datos dd { margin-bottom: 8px; }
+  .ficha .datos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+  .ficha .datos dd { margin-bottom: 0; }
+  .ficha .datos dt { font-size: .85rem; }
+  .dato { display: block; min-width: 0; }
+  .ficha .datos dt:empty::before { content: "\00a0"; }
   .nav a { padding: 6px 9px; font-size: .9rem; }
   .paneles { grid-template-columns: 1fr; }
   .panel { padding: 16px 14px 18px; }

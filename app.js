@@ -233,11 +233,11 @@
   function fichaHTML(m) {
     var e = etapa(m);
     var filas = [
-      [t("País"), paisTxt(m.pais)], [t("Siglo"), m.siglo], [t("Fiesta o Memoria"), m.fiesta], [t("Referencia"), refTxt(m.referencia) + (m.referencia2 ? ", " + refTxt(m.referencia2) : "")], ["", m.josefino ? t("Matrimonio josefino") : null],
-      [t("Causa"), m.ambos ? t("De ambos esposos") : t("De uno de los esposos")],
+      [t("País"), paisTxt(m.pais)], [t("Siglo"), m.siglo], [t("Fiesta o Memoria"), m.fiesta], [t("Causa"), m.ambos ? t("De ambos esposos") : t("De uno de los esposos")], ["", m.josefino ? t("Matrimonio josefino") : null],
+      [t("Referencia"), refTxt(m.referencia) + (m.referencia2 ? ", " + refTxt(m.referencia2) : "")],
       [t("Mártir"), m.martir ? t("Sí") : null],
       [t("Familia"), resenas[m.id] && resenas[m.id].datos ? datosTxt(resenas[m.id].datos) : null]
-    ].filter(function (f) { return f[1]; }).map(function (f) { return "<dt>" + f[0] + "</dt><dd>" + esc(f[1]) + "</dd>"; }).join("");
+    ].filter(function (f) { return f[1]; }).map(function (f) { return '<div class="dato"><dt>' + f[0] + "</dt><dd>" + esc(f[1]) + "</dd></div>"; }).join("");
     var cita = m.cita ? '<blockquote class="cita">' + esc(LOCALE === "es" ? angulares(m.cita) : m.cita) + '</blockquote>' : '';
     var links = [];
     if (m.podcast) links.push('<a class="btn" href="' + esc(m.podcast) + '"' + ytAttr(m.podcastId) + ' target="_blank" rel="noopener">' + t("Escuchar el podcast") + '</a>');
