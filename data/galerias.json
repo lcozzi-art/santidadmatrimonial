@@ -3676,11 +3676,11 @@
     },
     {
       "src": "img/galeria/138/3.jpg",
-      "texto": "Eduardo y Laura en un balcón",
-      "en": "Eduardo and Laura on a balcony",
-      "fr": "Eduardo et Laura sur un balcon",
-      "it": "Eduardo e Laura su un balcone",
-      "pt": "Eduardo e Laura em uma sacada"
+      "texto": "Eduardo y Laura",
+      "en": "Eduardo and Laura",
+      "fr": "Eduardo et Laura",
+      "it": "Eduardo e Laura",
+      "pt": "Eduardo e Laura"
     },
     {
       "src": "img/galeria/138/4.jpg",
@@ -3692,11 +3692,11 @@
     },
     {
       "src": "img/galeria/138/5.jpg",
-      "texto": "Eduardo con bata de médico",
-      "en": "Eduardo in his doctor's coat",
-      "fr": "Eduardo en blouse de médecin",
-      "it": "Eduardo con il camice da medico",
-      "pt": "Eduardo com jaleco de médico"
+      "texto": "Dr. Landázuri, médico orante",
+      "en": "Dr. Landázuri, a praying doctor",
+      "fr": "Dr Landázuri, médecin en prière",
+      "it": "Dott. Landázuri, medico orante",
+      "pt": "Dr. Landázuri, médico orante"
     },
     {
       "src": "img/galeria/138/6.jpg",
@@ -3708,11 +3708,11 @@
     },
     {
       "src": "img/galeria/138/7.jpg",
-      "texto": "Eduardo y Laura en la calle",
-      "en": "Eduardo and Laura on the street",
-      "fr": "Eduardo et Laura dans la rue",
-      "it": "Eduardo e Laura per strada",
-      "pt": "Eduardo e Laura na rua"
+      "texto": "Eduardo y Laura",
+      "en": "Eduardo and Laura",
+      "fr": "Eduardo et Laura",
+      "it": "Eduardo e Laura",
+      "pt": "Eduardo e Laura"
     },
     {
       "src": "img/galeria/138/8.jpg",
@@ -3732,14 +3732,6 @@
     },
     {
       "src": "img/galeria/138/10.jpg",
-      "texto": "Eduardo en sus últimos años",
-      "en": "Eduardo in his later years",
-      "fr": "Eduardo dans ses dernières années",
-      "it": "Eduardo negli ultimi anni",
-      "pt": "Eduardo em seus últimos anos"
-    },
-    {
-      "src": "img/galeria/138/11.jpg",
       "texto": "Retrato de Eduardo",
       "en": "Portrait of Eduardo",
       "fr": "Portrait d'Eduardo",
