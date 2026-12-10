@@ -190,7 +190,10 @@
   function pintarVisor() {
     var f = visor.lista[visor.i], el = $("visor"), img = el.querySelector("img");
     img.src = f.src; img.alt = f.texto;
-    el.querySelector(".visor-txt").textContent = f.texto;
+    // "Epígrafe · Fuente: sitio": la parte de la fuente va en bastardilla.
+    var tx = el.querySelector(".visor-txt"), mf = /^(.*) · ((?:Fuente|Source|Fonte) ?:.*)$/.exec(f.texto);
+    tx.textContent = mf ? mf[1] + " · " : f.texto;
+    if (mf) { var em = document.createElement("em"); em.textContent = mf[2]; tx.appendChild(em); }
     el.querySelector(".visor-n").textContent = (visor.i + 1) + " / " + visor.lista.length;
   }
   function moverVisor(d) { visor.i = (visor.i + d + visor.lista.length) % visor.lista.length; pintarVisor(); }
@@ -767,7 +770,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-10-medi3";
+  var DATOS_V = "2026-12-10-medi4";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
