@@ -3170,5 +3170,87 @@
       "it": "Uberto Mori",
       "pt": "Uberto Mori"
     }
+  ],
+  "451": [
+    {
+      "src": "img/galeria/451/1.jpg",
+      "texto": "Rafaela de joven",
+      "en": "Young Rafaela",
+      "fr": "Rafaela jeune",
+      "it": "Rafaela da giovane",
+      "pt": "Rafaela jovem"
+    },
+    {
+      "src": "img/galeria/451/2.jpg",
+      "texto": "Retrato al óleo de Rafaela",
+      "en": "Oil portrait of Rafaela",
+      "fr": "Portrait à l'huile de Rafaela",
+      "it": "Ritratto a olio di Rafaela",
+      "pt": "Retrato a óleo de Rafaela"
+    },
+    {
+      "src": "img/galeria/451/3.jpg",
+      "texto": "Rafaela Ybarra",
+      "en": "Rafaela Ybarra",
+      "fr": "Rafaela Ybarra",
+      "it": "Rafaela Ybarra",
+      "pt": "Rafaela Ybarra"
+    },
+    {
+      "src": "img/galeria/451/4.jpg",
+      "texto": "Retrato con su firma (Biblioteca Nacional de España)",
+      "en": "Portrait with her signature (National Library of Spain)",
+      "fr": "Portrait avec sa signature (Bibliothèque nationale d'Espagne)",
+      "it": "Ritratto con la sua firma (Biblioteca Nazionale di Spagna)",
+      "pt": "Retrato com a sua assinatura (Biblioteca Nacional de Espanha)"
+    },
+    {
+      "src": "img/galeria/451/5.jpg",
+      "texto": "José Vilallonga",
+      "en": "José Vilallonga",
+      "fr": "José Vilallonga",
+      "it": "José Vilallonga",
+      "pt": "José Vilallonga"
+    },
+    {
+      "src": "img/galeria/451/6.jpg",
+      "texto": "Rafaela con sus hijos",
+      "en": "Rafaela with her children",
+      "fr": "Rafaela avec ses enfants",
+      "it": "Rafaela con i figli",
+      "pt": "Rafaela com os filhos"
+    },
+    {
+      "src": "img/galeria/451/7.jpg",
+      "texto": "Rafaela y José con hijos y nietos",
+      "en": "Rafaela and José with children and grandchildren",
+      "fr": "Rafaela et José avec enfants et petits-enfants",
+      "it": "Rafaela e José con figli e nipoti",
+      "pt": "Rafaela e José com filhos e netos"
+    },
+    {
+      "src": "img/galeria/451/8.jpg",
+      "texto": "Rafaela con las Hermanas de los Ángeles Custodios",
+      "en": "Rafaela with the Sisters of the Guardian Angels",
+      "fr": "Rafaela avec les Sœurs des Anges Gardiens",
+      "it": "Rafaela con le Suore degli Angeli Custodi",
+      "pt": "Rafaela com as Irmãs dos Anjos da Guarda"
+    },
+    {
+      "src": "img/galeria/451/9.jpg",
+      "texto": "Entrada a la casa de la familia",
+      "en": "Entrance to the family home",
+      "fr": "Entrée de la maison familiale",
+      "it": "Ingresso della casa di famiglia",
+      "pt": "Entrada da casa da família"
+    },
+    {
+      "src": "img/galeria/451/10.jpg",
+      "texto": "Habitación de Rafaela",
+      "en": "Rafaela's bedroom",
+      "fr": "La chambre de Rafaela",
+      "it": "La camera di Rafaela",
+      "pt": "O quarto de Rafaela"
+    }
   ]
 }
