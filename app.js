@@ -254,10 +254,10 @@
       '</div>' + galeriaHTML(m, "gal-arriba") +
       (m.resumen && soloLetras(m.resumen) !== soloLetras(m.descripcion) ? '<div><h4>' + t("En pocas palabras") + '</h4><p class="texto">' + esc(m.resumen) + '</p></div>' : '') +
       (filas ? '<dl class="datos">' + filas + '</dl>' : '') +
-      '</div></div>' + (cita || resena ? '<div class="ficha-in ficha-der">' + cita + resena + '</div>' : '') +
+      '</div></div><div class="ficha-lado">' + (cita || resena ? '<div class="ficha-in ficha-der">' + cita + resena + '</div>' : '') +
       '<div class="ficha-in ficha-fin"><div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
       (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') + galeriaHTML(m, "gal-abajo") +
-      '</div></div>';
+      '</div></div></div>';
   }
 
   var ultimaVista = "inicio";
