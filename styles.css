@@ -313,6 +313,7 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 .contacto label { display: grid; gap: 4px; font-size: .9rem; font-weight: 700; color: var(--muted); }
 .contacto textarea, .contacto input[type="email"] { font: inherit; font-weight: 400; font-size: 1rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); }
 .contacto .btn { justify-self: start; }
+.contacto .btn:disabled { background: var(--line); border-color: var(--line); color: var(--muted); cursor: not-allowed; }
 #vista-inicio .intro > .lede, #vista-podcast .intro > .lede, #vista-estadisticas .intro > .lede, #vista-estadisticas .intro > .camino-resumen { max-width: none; }
 .canales { display: flex; flex-wrap: wrap; gap: 10px 12px; }
 .contacto-estado { margin: 0; font-size: .95rem; }

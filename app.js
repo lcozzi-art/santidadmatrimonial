@@ -665,6 +665,14 @@
       b.setAttribute("aria-pressed", on); etapasActivas[b.dataset.etapa] = on; aplicarFiltros();
     });
     $("btn-mas").addEventListener("click", pintarLote);
+    // Contact form: "Enviar" stays greyed out until the email address looks valid.
+    var correo = $("contacto").querySelector('input[type="email"]');
+    function revisarCorreo() {
+      var v = correo.value.trim();
+      $("contacto").querySelector("button").disabled = !(correo.validity.valid && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v));
+    }
+    correo.addEventListener("input", revisarCorreo);
+    revisarCorreo();
     // Contact form: send through FormSubmit without leaving the page.
     $("contacto").addEventListener("submit", function (ev) {
       ev.preventDefault();
@@ -675,7 +683,7 @@
         .then(function (r) {
           if (String(r.success) !== "true") throw new Error(r.message);
           f.reset(); estado.textContent = t("¡Gracias! Recibimos su mensaje y le responderemos a la brevedad.");
-          boton.disabled = false;
+          revisarCorreo();
         })
         .catch(function () {
           // AJAX refused (form not yet activated, blocker, network): send it the classic way so the message is not lost.
