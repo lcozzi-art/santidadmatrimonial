@@ -239,6 +239,7 @@
       [t("Familia"), resenas[m.id] && resenas[m.id].datos ? datosTxt(resenas[m.id].datos) : null]
     ].filter(function (f) { return f[1]; }).map(function (f) { return '<div class="dato"><dt>' + f[0] + "</dt><dd>" + esc(f[1]) + "</dd></div>"; }).join("");
     var cita = m.cita ? '<blockquote class="cita">' + esc(LOCALE === "es" ? angulares(m.cita) : m.cita) + '</blockquote>' : '';
+    var resena = resenaHTML(m);
     var links = [];
     if (m.podcast) links.push('<a class="btn" href="' + esc(m.podcast) + '"' + ytAttr(m.podcastId) + ' target="_blank" rel="noopener">' + t("Escuchar el podcast") + '</a>');
     if (m.articulo) links.push('<a class="btn' + (m.podcast ? ' sec' : '') + '" href="' + esc(m.articulo) + '" target="_blank" rel="noopener">' + t("Leer artículo") + '</a>');
@@ -246,17 +247,17 @@
     if (m.masInfo && m.masInfo !== m.articulo) links.push('<a class="btn sec" href="' + esc(m.masInfo) + '" target="_blank" rel="noopener">' + t("Más información") + '</a>');
     links.push('<a class="btn sec" href="https://www.google.com/search?q=' + encodeURIComponent(m._tituloES || m.titulo) + '" target="_blank" rel="noopener">' + t("Buscar en la web") + '</a>');
     links.push('<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + ICONO_COMPARTIR + '<span>' + t("Compartir") + '</span></button>');
-    return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' + fotoFichaHTML(m) +
-      '<div class="ficha-in" style="--c:' + e.c + '">' +
+    return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' +
+      '<div class="ficha-cuerpo" style="--c:' + e.c + '"><div class="ficha-izq">' + fotoFichaHTML(m) + '<div class="ficha-in">' +
       '<div><span class="estado">' + esc(beatitudTxt(m.beatitud) || e.nombre) + '</span><h2 id="ficha-titulo">' + esc(m.titulo) + '</h2>' +
       (m.descripcion ? '<p class="sub">' + esc(m.descripcion) + '</p>' : '') +
       '</div>' + galeriaHTML(m) +
       (m.resumen && soloLetras(m.resumen) !== soloLetras(m.descripcion) ? '<div><h4>' + t("En pocas palabras") + '</h4><p class="texto">' + esc(m.resumen) + '</p></div>' : '') +
       (filas ? '<dl class="datos">' + filas + '</dl>' : '') +
-      cita + resenaHTML(m) +
-      '<div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
+      '</div></div>' + (cita || resena ? '<div class="ficha-in ficha-der">' + cita + resena + '</div>' : '') +
+      '<div class="ficha-in ficha-fin"><div><h4>' + t("Para conocer más") + '</h4><div class="enlaces">' + links.join("") + '</div></div>' +
       (m.bibliografia ? '<div><h4>' + t("Bibliografía") + '</h4><p class="biblio">' + esc(m.bibliografia) + '</p></div>' : '') +
-      '</div>';
+      '</div></div>';
   }
 
   var ultimaVista = "inicio";

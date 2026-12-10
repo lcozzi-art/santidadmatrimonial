@@ -127,6 +127,18 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .ficha .cerrar { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 10px); right: calc(env(safe-area-inset-right, 0px) + 10px); z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.4rem; cursor: pointer; line-height: 1; }
 .ficha .foto { aspect-ratio: 16 / 10; }
 .ficha-in { padding: 22px 26px 34px; display: grid; gap: 18px; }
+/* La ficha va en tres bloques: izquierda (foto, título, datos), derecha (frase y reseña) y final (enlaces).
+   En pantallas angostas se apilan en ese orden; en computadora la ficha se duplica y la reseña pasa a la derecha. */
+.ficha .ficha-izq .ficha-in { padding-bottom: 0; }
+.ficha .ficha-der { padding-top: 18px; padding-bottom: 0; }
+.ficha .ficha-fin { padding-top: 18px; }
+@media (min-width: 1100px) {
+  .ficha:has(.ficha-der) { width: min(1280px, 100%); }
+  .ficha-cuerpo:has(.ficha-der) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .ficha-cuerpo:has(.ficha-der) .ficha-izq { grid-column: 1; grid-row: 1; }
+  .ficha-cuerpo:has(.ficha-der) .ficha-fin { grid-column: 1; grid-row: 2; align-self: start; }
+  .ficha .ficha-der { grid-column: 2; grid-row: 1 / 3; align-content: start; padding: 66px 34px 34px; border-left: 1px solid var(--line); }
+}
 .ficha h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
 .ficha .sub { margin: 4px 0 0; color: var(--muted); font-size: 1.05rem; }
 .ficha .compartir svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
