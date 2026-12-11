@@ -22,7 +22,7 @@ window.TRADUCCION = {
   },
   ui: {
     "Ver todas": "Vedi tutte", "Ver menos": "Vedi meno",
-    "Galería": "Galleria", "{n} fotos": "{n} foto", "Ver foto {n}": "Vedi la foto {n}", "Ver las fotos": "Vedi le foto", "Cerrar": "Chiudi", "Foto anterior": "Foto precedente", "Foto siguiente": "Foto successiva",
+    "Galería": "Galleria", "{n} fotos": "{n} foto", "1 foto": "1 foto", "Ver foto {n}": "Vedi la foto {n}", "Ver las fotos": "Vedi le foto", "Cerrar": "Chiudi", "Foto anterior": "Foto precedente", "Foto siguiente": "Foto successiva",
     "Santo": "Santo", "Santos": "Santi",
     "Beato": "Beato", "Beatos": "Beati",
     "Venerable": "Venerabile", "Venerables": "Venerabili",
