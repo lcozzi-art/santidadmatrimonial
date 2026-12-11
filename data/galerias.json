@@ -4002,14 +4002,6 @@
     },
     {
       "src": "img/galeria/267/5.jpg",
-      "texto": "San Isidro en oración; al fondo, el ángel guía los bueyes",
-      "en": "St. Isidore in prayer; behind him, the angel guides the oxen",
-      "fr": "Saint Isidore en prière ; au fond, l'ange guide les bœufs",
-      "it": "Sant'Isidoro in preghiera; sullo sfondo, l'angelo guida i buoi",
-      "pt": "Santo Isidro em oração; ao fundo, o anjo guia os bois"
-    },
-    {
-      "src": "img/galeria/267/6.jpg",
       "texto": "San Isidro y el ángel que ara por él (azulejo callejero)",
       "en": "St. Isidore and the angel who plows for him (street tile)",
       "fr": "Saint Isidore et l'ange qui laboure à sa place (azulejo de rue)",
@@ -4017,7 +4009,7 @@
       "pt": "Santo Isidro e o anjo que ara por ele (azulejo de rua)"
     },
     {
-      "src": "img/galeria/267/7.jpg",
+      "src": "img/galeria/267/6.jpg",
       "texto": "El ángel y los bueyes a los pies de la talla de San Isidro (iglesia de San Juan Bautista, Amaya)",
       "en": "The angel and the oxen at the feet of the statue of St. Isidore (Church of St. John the Baptist, Amaya)",
       "fr": "L'ange et les bœufs aux pieds de la statue de Saint Isidore (église Saint-Jean-Baptiste, Amaya)",
@@ -4025,7 +4017,7 @@
       "pt": "O anjo e os bois aos pés da imagem de Santo Isidro (igreja de São João Batista, Amaya)"
     },
     {
-      "src": "img/galeria/267/8.jpg",
+      "src": "img/galeria/267/7.jpg",
       "texto": "El milagro del pozo: San Isidro salva a su hijo (Alonso Cano, 1638-1640)",
       "en": "The miracle of the well: St. Isidore saves his son (Alonso Cano, 1638-1640)",
       "fr": "Le miracle du puits : Saint Isidore sauve son fils (Alonso Cano, 1638-1640)",
@@ -4033,7 +4025,7 @@
       "pt": "O milagre do poço: Santo Isidro salva seu filho (Alonso Cano, 1638-1640)"
     },
     {
-      "src": "img/galeria/267/9.jpg",
+      "src": "img/galeria/267/8.jpg",
       "texto": "Santa María de la Cabeza (Real Iglesia Parroquial de San Ginés, Madrid)",
       "en": "St. Maria de la Cabeza (Royal Parish Church of San Ginés, Madrid)",
       "fr": "Sainte Marie de la Cabeza (église royale paroissiale de San Ginés, Madrid)",
@@ -4041,7 +4033,7 @@
       "pt": "Santa Maria da Cabeça (Real Igreja Paroquial de San Ginés, Madri)"
     },
     {
-      "src": "img/galeria/267/10.jpg",
+      "src": "img/galeria/267/9.jpg",
       "texto": "Santa María, esposa de San Isidro; al fondo, cruza el río sobre su manto (Preitenegg, Austria, 1745)",
       "en": "St. Maria, wife of St. Isidore; behind her, she crosses the river on her cloak (Preitenegg, Austria, 1745)",
       "fr": "Sainte Marie, épouse de Saint Isidore ; au fond, elle traverse la rivière sur son manteau (Preitenegg, Autriche, 1745)",
@@ -4049,7 +4041,7 @@
       "pt": "Santa Maria, esposa de Santo Isidro; ao fundo, atravessa o rio sobre seu manto (Preitenegg, Áustria, 1745)"
     },
     {
-      "src": "img/galeria/267/11.jpg",
+      "src": "img/galeria/267/10.jpg",
       "texto": "Casa de San Isidro, hoy Museo de los Orígenes (Madrid)",
       "en": "House of St. Isidore, now the Museum of Origins (Madrid)",
       "fr": "Maison de Saint Isidore, aujourd'hui Musée des Origines (Madrid)",
@@ -4057,7 +4049,7 @@
       "pt": "Casa de Santo Isidro, hoje Museu das Origens (Madri)"
     },
     {
-      "src": "img/galeria/267/12.jpg",
+      "src": "img/galeria/267/11.jpg",
       "texto": "Hornacina de San Isidro en el Puente de Toledo (Madrid)",
       "en": "Niche of St. Isidore on the Toledo Bridge (Madrid)",
       "fr": "Niche de Saint Isidore sur le pont de Tolède (Madrid)",
@@ -4065,7 +4057,7 @@
       "pt": "Nicho de Santo Isidro na Ponte de Toledo (Madri)"
     },
     {
-      "src": "img/galeria/267/13.jpg",
+      "src": "img/galeria/267/12.jpg",
       "texto": "Arca sepulcral medieval de San Isidro (Madrid)",
       "en": "Medieval burial chest of St. Isidore (Madrid)",
       "fr": "Châsse funéraire médiévale de Saint Isidore (Madrid)",
