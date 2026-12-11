@@ -4214,5 +4214,79 @@
       "it": "Medaglia commemorativa del beato Vicente Vilar David",
       "pt": "Medalha comemorativa do beato Vicente Vilar David"
     }
+  ],
+  "501": [
+    {
+      "src": "img/galeria/501/1.jpg",
+      "texto": "Ulisse y Lelia",
+      "en": "Ulisse and Lelia",
+      "fr": "Ulisse et Lelia",
+      "it": "Ulisse e Lelia",
+      "pt": "Ulisse e Lelia"
+    },
+    {
+      "src": "img/galeria/501/2.jpg",
+      "texto": "Lelia con uno de sus hijos",
+      "en": "Lelia with one of their children",
+      "fr": "Lelia avec l'un de leurs enfants",
+      "it": "Lelia con uno dei loro figli",
+      "pt": "Lelia com um de seus filhos"
+    },
+    {
+      "src": "img/galeria/501/3.jpg",
+      "texto": "Ulisse con sus hijos",
+      "en": "Ulisse with his children",
+      "fr": "Ulisse avec ses enfants",
+      "it": "Ulisse con i suoi figli",
+      "pt": "Ulisse com seus filhos"
+    },
+    {
+      "src": "img/galeria/501/4.jpg",
+      "texto": "Ulisse con sus hijos en la playa",
+      "en": "Ulisse with his children at the beach",
+      "fr": "Ulisse avec ses enfants à la plage",
+      "it": "Ulisse con i suoi figli al mare",
+      "pt": "Ulisse com seus filhos na praia"
+    },
+    {
+      "src": "img/galeria/501/5.jpg",
+      "texto": "Los cinco hijos junto a Lelia enferma",
+      "en": "The five children with Lelia during her illness",
+      "fr": "Les cinq enfants auprès de Lelia malade",
+      "it": "I cinque figli accanto a Lelia malata",
+      "pt": "Os cinco filhos junto a Lelia doente"
+    },
+    {
+      "src": "img/galeria/501/6.jpg",
+      "texto": "Ulisse con dos de sus hijos religiosos",
+      "en": "Ulisse with two of his sons in religious life",
+      "fr": "Ulisse avec deux de ses fils religieux",
+      "it": "Ulisse con due dei suoi figli religiosi",
+      "pt": "Ulisse com dois de seus filhos religiosos"
+    },
+    {
+      "src": "img/galeria/501/7.jpg",
+      "texto": "Ulisse con cuatro de sus hijos; al centro, Giuseppe con el hábito carmelita",
+      "en": "Ulisse with four of his children; in the center, Giuseppe in the Carmelite habit",
+      "fr": "Ulisse avec quatre de ses enfants ; au centre, Giuseppe en habit de carme",
+      "it": "Ulisse con quattro dei suoi figli; al centro, Giuseppe con l'abito carmelitano",
+      "pt": "Ulisse com quatro de seus filhos; ao centro, Giuseppe com o hábito carmelita"
+    },
+    {
+      "src": "img/galeria/501/8.jpg",
+      "texto": "Ulisse recibe la comunión",
+      "en": "Ulisse receives Communion",
+      "fr": "Ulisse reçoit la communion",
+      "it": "Ulisse riceve la comunione",
+      "pt": "Ulisse recebe a comunhão"
+    },
+    {
+      "src": "img/galeria/501/9.jpg",
+      "texto": "Su hijo Giuseppe, el padre Raffaele, carmelita descalzo, con San Juan Pablo II",
+      "en": "Their son Giuseppe, Father Raffaele, a Discalced Carmelite, with Saint John Paul II",
+      "fr": "Leur fils Giuseppe, le père Raffaele, carme déchaux, avec Saint Jean-Paul II",
+      "it": "Il figlio Giuseppe, padre Raffaele, carmelitano scalzo, con San Giovanni Paolo II",
+      "pt": "Seu filho Giuseppe, o padre Raffaele, carmelita descalço, com São João Paulo II"
+    }
   ]
 }
