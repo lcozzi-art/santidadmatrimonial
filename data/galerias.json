@@ -4084,11 +4084,11 @@
     },
     {
       "src": "img/galeria/225/2.jpg",
-      "texto": "Rosetta Franzi · Fuente: santiebeati.it",
-      "en": "Rosetta Franzi · Source: santiebeati.it",
-      "fr": "Rosetta Franzi · Source : santiebeati.it",
-      "it": "Rosetta Franzi · Fonte: santiebeati.it",
-      "pt": "Rosetta Franzi · Fonte: santiebeati.it"
+      "texto": "Rosetta Franzi",
+      "en": "Rosetta Franzi",
+      "fr": "Rosetta Franzi",
+      "it": "Rosetta Franzi",
+      "pt": "Rosetta Franzi"
     },
     {
       "src": "img/galeria/225/3.jpg",
@@ -4108,11 +4108,11 @@
     },
     {
       "src": "img/galeria/225/5.jpg",
-      "texto": "Giovanni con uniforme militar · Fuente: santiebeati.it",
-      "en": "Giovanni in military uniform · Source: santiebeati.it",
-      "fr": "Giovanni en uniforme militaire · Source : santiebeati.it",
-      "it": "Giovanni in uniforme militare · Fonte: santiebeati.it",
-      "pt": "Giovanni de uniforme militar · Fonte: santiebeati.it"
+      "texto": "Giovanni con uniforme militar",
+      "en": "Giovanni in military uniform",
+      "fr": "Giovanni en uniforme militaire",
+      "it": "Giovanni in uniforme militare",
+      "pt": "Giovanni de uniforme militar"
     }
   ]
 }
