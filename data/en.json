@@ -1939,6 +1939,7 @@
    "nombres": "Isidore the Farmer & Maria Torribia (de la Cabeza)",
    "descripcion": "patron of farmers",
    "resumen": "farm workers venerated throughout Spain and the world, who later, by mutual agreement, became religious",
+   "cita": "“Each day he sought God first, because he knew that after that, everything else was more than enough” (Lope de Vega, on St. Isidore the Farmer)",
    "_es": "c8518ebb05"
   },
   "268": {
@@ -2373,7 +2374,8 @@
    "nombres": "Léon Papin-Dupont & Caroline d'Audiffredi",
    "descripcion": "the “holy man of Tours,” founder of the Confraternity of the Holy Face",
    "resumen": "aristocrat and benefactor of the St. Vincent de Paul Society, the “holy man of Tours”",
-   "_es": "8d4950fd16"
+   "cita": "“The Holy Scriptures are the Face of God. I see Christ Jesus whole in every word of the Scriptures.” (Venerable Leo Papin Dupont)",
+   "_es": "3dc08e0ab3"
   },
   "326": {
    "titulo": "St. Leocadius of Dol",
@@ -3268,7 +3270,8 @@
    "nombres": "Rafaela Ybarra & José Vilallonga",
    "descripcion": "mother of a family devoted to the abandoned",
    "resumen": "aristocrat and benefactor, founder of the Institute of the Sisters of the Guardian Angels",
-   "_es": "04a4ee6fea"
+   "cita": "“Never tire of doing good” (Blessed Rafaela Ybarra)",
+   "_es": "cce2cfa0e5"
   },
   "452": {
    "titulo": "Servant of God Dr. Raffaele Gentile & Susy Liotta",
@@ -3655,6 +3658,7 @@
    "nombres": "Victoire Rasoamanarivo & Ratsimatahodriaka",
    "descripcion": "the African princess who converted her husband",
    "resumen": "benefactor princess whose alcoholic and violent husband later converted; defender of the indissolubility of marriage",
+   "cita": "“Christian marriage is indissoluble. It was instituted by God and blessed by the Church.” (Blessed Victoire Rasoamanarivo)",
    "_es": "8fac32054e"
   },
   "505": {

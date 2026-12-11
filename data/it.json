@@ -1937,6 +1937,7 @@
    "nombres": "Isidoro l’Agricoltore e Maria Toribia (de la Cabeza)",
    "descripcion": "patrono degli agricoltori",
    "resumen": "contadini venerati in tutta la Spagna e nel mondo, che poi divennero religiosi di comune accordo",
+   "cita": "«Ogni giorno cercava prima Dio, perché sapeva che poi tutto il resto sarebbe venuto in abbondanza» (Lope de Vega, su sant’Isidoro l’Agricoltore)",
    "_es": "c8518ebb05"
   },
   "268": {
@@ -2371,7 +2372,8 @@
    "nombres": "Léon Papin-Dupont e Caroline d’Andiffredi",
    "descripcion": "il «sant’uomo di Tours», fondatore della Confraternita del Santo Volto",
    "resumen": "aristocratico benefattore della Società di San Vincenzo de’ Paoli, il «sant’uomo di Tours»",
-   "_es": "8d4950fd16"
+   "cita": "«Le Sacre Scritture sono il Volto di Dio. Vedo Cristo Gesù intero in ogni parola delle Scritture.» (venerabile Léon Papin-Dupont)",
+   "_es": "3dc08e0ab3"
   },
   "326": {
    "titulo": "San Leocadio di Déols",
@@ -3266,7 +3268,8 @@
    "nombres": "Rafaela Ybarra e José Vilallonga",
    "descripcion": "madre di famiglia dedita ai bisognosi",
    "resumen": "aristocratica benefattrice, fondatrice dell’Istituto delle Suore degli Angeli Custodi",
-   "_es": "04a4ee6fea"
+   "cita": "«Non stancatevi mai di fare il bene» (beata Rafaela Ybarra)",
+   "_es": "cce2cfa0e5"
   },
   "452": {
    "titulo": "Servo di Dio dott. Raffaele Gentile e Susy Liotta",
@@ -3653,6 +3656,7 @@
    "nombres": "Victoire Rasoamanarivo e Ratsimatahodriaka",
    "descripcion": "la principessa africana che convertì il marito",
    "resumen": "principessa benefattrice con un marito alcolista e violento poi convertito, difensora dell’indissolubilità",
+   "cita": "«Il matrimonio cristiano è indissolubile. È stato istituito da Dio e benedetto dalla Chiesa.» (beata Victoire Rasoamanarivo)",
    "_es": "8fac32054e"
   },
   "505": {
