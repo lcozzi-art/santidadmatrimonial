@@ -4072,5 +4072,47 @@
       "it": "Arca sepolcrale medievale di Sant'Isidoro (Madrid)",
       "pt": "Arca sepulcral medieval de Santo Isidro (Madri)"
     }
+  ],
+  "225": [
+    {
+      "src": "img/galeria/225/1.jpg",
+      "texto": "Giovanni Gheddo de joven",
+      "en": "Giovanni Gheddo as a young man",
+      "fr": "Giovanni Gheddo jeune",
+      "it": "Giovanni Gheddo da giovane",
+      "pt": "Giovanni Gheddo quando jovem"
+    },
+    {
+      "src": "img/galeria/225/2.jpg",
+      "texto": "Rosetta Franzi · Fuente: santiebeati.it",
+      "en": "Rosetta Franzi · Source: santiebeati.it",
+      "fr": "Rosetta Franzi · Source : santiebeati.it",
+      "it": "Rosetta Franzi · Fonte: santiebeati.it",
+      "pt": "Rosetta Franzi · Fonte: santiebeati.it"
+    },
+    {
+      "src": "img/galeria/225/3.jpg",
+      "texto": "Giovanni y Rosetta en su luna de miel (1928)",
+      "en": "Giovanni and Rosetta on their honeymoon (1928)",
+      "fr": "Giovanni et Rosetta en voyage de noces (1928)",
+      "it": "Giovanni e Rosetta in luna di miele (1928)",
+      "pt": "Giovanni e Rosetta em lua de mel (1928)"
+    },
+    {
+      "src": "img/galeria/225/4.jpg",
+      "texto": "Los tres hijos de Giovanni y Rosetta",
+      "en": "The three sons of Giovanni and Rosetta",
+      "fr": "Les trois fils de Giovanni et Rosetta",
+      "it": "I tre figli di Giovanni e Rosetta",
+      "pt": "Os três filhos de Giovanni e Rosetta"
+    },
+    {
+      "src": "img/galeria/225/5.jpg",
+      "texto": "Giovanni con uniforme militar · Fuente: santiebeati.it",
+      "en": "Giovanni in military uniform · Source: santiebeati.it",
+      "fr": "Giovanni en uniforme militaire · Source : santiebeati.it",
+      "it": "Giovanni in uniforme militare · Fonte: santiebeati.it",
+      "pt": "Giovanni de uniforme militar · Fonte: santiebeati.it"
+    }
   ]
 }
