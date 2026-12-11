@@ -22,7 +22,8 @@
    "nombres": "Aurelius & Natalia, Felix & Liliosa",
    "descripcion": "the heroic testimony of two Christian couples",
    "resumen": "martyrs",
-   "_es": "e619625d25"
+   "cita": "“They loved each other tenderly in life, and did not wish to be parted in death” (St. Eulogius)",
+   "_es": "4e4e4e5187"
   },
   "4": {
    "titulo": "St. Bridget & Ulf Gudmarsson",
@@ -151,7 +152,8 @@
    "nombres": "Carlo Tancredi Falletti di Barolo & Giulia Colbert",
    "descripcion": "a venerable and benefactor couple",
    "resumen": "nobles, founders of the Sisters of St. Anne",
-   "_es": "1aa4f9347d"
+   "cita": "“When justice has finished its task, let charity begin its own.” (Giulia Falletti di Barolo)",
+   "_es": "2152116519"
   },
   "21": {
    "titulo": "Ven. Dorotea Chopitea & José María Serra Muñoz",
@@ -198,14 +200,16 @@
    "nombres": "Pierre Toussaint & Juliette Noel",
    "descripcion": "former slave, hairdresser and philanthropist in New York",
    "resumen": "former slave, hairdresser and philanthropist, first layman buried at St. Patrick's Cathedral",
-   "_es": "026263c36e"
+   "cita": "“I have enough for myself, but if I stop working, I will not have enough for others” (Ven. Pierre Toussaint)",
+   "_es": "b232fbc2bb"
   },
   "27": {
    "titulo": "Vens. Sergio Bernardini & Domenica Bedonni",
    "nombres": "Sergio Bernardini & Domenica Bedonni",
    "descripcion": "a simple and venerable couple",
    "resumen": "simple parents of 10 children: 8 became priests or nuns",
-   "_es": "dd0c5a43c4"
+   "cita": "“The cross is necessary to bring down our pride; woe to us if we do not have it!” (Sergio Bernardini)",
+   "_es": "7373ce379e"
   },
   "28": {
    "titulo": "Ven. Dr. Vittorio Trancanelli & Lia Sabatini",
@@ -244,7 +248,8 @@
    "nombres": "Catherine de Hueck & Eddie Doherty",
    "descripcion": "emigrant mother who gave herself to the needy of the USA and Canada",
    "resumen": "writer; founded Friendship House and Madonna House",
-   "_es": "12df38578d"
+   "cita": "“I was nothingness itself. God used that nothingness and, as only He could, made it bear fruit” (Catherine Doherty)",
+   "_es": "797540b332"
   },
   "33": {
    "titulo": "Servant of God Chiara Corbella & Enrico Petrillo",
@@ -275,7 +280,8 @@
    "nombres": "Gwen & Jerry Coniker",
    "descripcion": "the couple who pioneered US family television",
    "resumen": "parents of 13, founders of the Apostolate for Family Consecration",
-   "_es": "4f45520d3e"
+   "cita": "“Never be discouraged thinking that God does not answer your prayers. He is very considerate of our needs… in His time and in His way.” (Gwen Coniker)",
+   "_es": "31f2469b61"
   },
   "37": {
    "titulo": "Servants of God Pauline Archer & Georges Vanier",
