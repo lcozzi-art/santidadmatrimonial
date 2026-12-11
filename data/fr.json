@@ -210,8 +210,8 @@
    "nombres": "Vittorio Trancanelli et Lia Sabatini",
    "descripcion": "le « saint du bloc opératoire »",
    "resumen": "chirurgien surnommé le « saint du bloc opératoire », qui adopta 7 enfants handicapés",
-   "cita": "« Voilà ce qui donne sens à la vie, non pas devenir quelqu’un, faire carrière ou gagner de l’argent »",
-   "_es": "26c56933a3"
+   "cita": "« Voilà ce qui donne sens à la vie, non pas devenir quelqu’un, faire carrière ou gagner de l’argent » (Dr Vittorio Trancanelli, à ses enfants sur son lit de mort)",
+   "_es": "7ff3314cea"
   },
   "29": {
    "titulo": "Serviteur de Dieu Alcide De Gasperi et Francesca Romani",
@@ -1937,6 +1937,7 @@
    "nombres": "Isidore le Laboureur et Marie Toribia (de la Cabeza)",
    "descripcion": "patron des paysans",
    "resumen": "paysans vénérés dans toute l'Espagne et dans le monde, devenus ensuite religieux d'un commun accord",
+   "cita": "« Chaque jour il cherchait Dieu d’abord, car il savait qu’ensuite tout le reste viendrait en abondance » (Lope de Vega, à propos de saint Isidore le Laboureur)",
    "_es": "c8518ebb05"
   },
   "268": {
@@ -2371,7 +2372,8 @@
    "nombres": "Léon Papin-Dupont et Caroline d’Audiffredi",
    "descripcion": "le « saint homme de Tours », fondateur de la Confrérie de la Sainte-Face",
    "resumen": "aristocrate et bienfaiteur de la Société de Saint-Vincent-de-Paul, le « saint homme de Tours »",
-   "_es": "8d4950fd16"
+   "cita": "« Les Saintes Écritures sont la Face de Dieu. Je vois le Christ Jésus tout entier dans chaque parole des Écritures. » (Vénérable Léon Papin-Dupont)",
+   "_es": "3dc08e0ab3"
   },
   "326": {
    "titulo": "Saint Léocade de Dol",
@@ -3266,7 +3268,8 @@
    "nombres": "Rafaela Ybarra et José Vilallonga",
    "descripcion": "mère de famille dévouée aux abandonnés",
    "resumen": "aristocrate et bienfaitrice, fondatrice de l’Institut des Sœurs des Saints-Anges-Gardiens",
-   "_es": "04a4ee6fea"
+   "cita": "« Ne vous lassez jamais de faire le bien » (Bienheureuse Rafaela Ybarra)",
+   "_es": "cce2cfa0e5"
   },
   "452": {
    "titulo": "Serviteur de Dieu Dr Raffaele Gentile et Susy Liotta",
@@ -3653,6 +3656,7 @@
    "nombres": "Victoire Rasoamanarivo et Ratsimatahodriaka",
    "descripcion": "la princesse africaine qui convertit son mari",
    "resumen": "princesse bienfaitrice dont le mari alcoolique et violent finit par se convertir ; défenseure de l’indissolubilité du mariage",
+   "cita": "« Le mariage chrétien est indissoluble. Il a été institué par Dieu et béni par l’Église. » (Bienheureuse Victoire Rasoamanarivo)",
    "_es": "8fac32054e"
   },
   "505": {

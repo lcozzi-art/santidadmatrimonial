@@ -210,8 +210,8 @@
    "nombres": "Vittorio Trancanelli e Lia Sabatini",
    "descripcion": "o “santo da sala de cirurgia”",
    "resumen": "médico cirurgião chamado o “santo da sala de cirurgia”, que adotou 7 pessoas com deficiência",
-   "cita": "“É por isto que vale a pena viver, não para se tornar alguém, fazer carreira ou ganhar dinheiro”",
-   "_es": "26c56933a3"
+   "cita": "“É por isto que vale a pena viver, não para se tornar alguém, fazer carreira ou ganhar dinheiro” (Dr. Vittorio Trancanelli, aos seus filhos em seu leito de morte)",
+   "_es": "7ff3314cea"
   },
   "29": {
    "titulo": "Servo de Deus Alcide De Gasperi e Francesca Romani",
@@ -1937,6 +1937,7 @@
    "nombres": "Isidro Lavrador e Maria Toríbia (da Cabeça)",
    "descripcion": "padroeiro dos agricultores",
    "resumen": "camponeses venerados em toda a Espanha e no mundo, que depois se tornaram religiosos de comum acordo",
+   "cita": "“Cada dia buscava a Deus primeiro, porque sabia que depois tudo sobraria” (Lope de Vega, sobre Santo Isidro Lavrador)",
    "_es": "c8518ebb05"
   },
   "268": {
@@ -2371,7 +2372,8 @@
    "nombres": "Léon Papin-Dupont e Caroline d’Andiffredi",
    "descripcion": "o “santo homem de Tours”, fundador da Confraria da Santa Face",
    "resumen": "aristocrata benfeitor da Sociedade de São Vicente de Paulo, o “santo homem de Tours”",
-   "_es": "8d4950fd16"
+   "cita": "“As Sagradas Escrituras são o Rosto de Deus. Vejo Cristo Jesus inteiro em cada palavra das Escrituras.” (Venerável Leo Papin Dupont)",
+   "_es": "3dc08e0ab3"
   },
   "326": {
    "titulo": "São Leocádio de Déols",
@@ -3266,7 +3268,8 @@
    "nombres": "Rafaela Ybarra e José Vilallonga",
    "descripcion": "mãe de família dedicada aos desamparados",
    "resumen": "aristocrata benfeitora, fundadora do Instituto das Irmãs dos Anjos da Guarda",
-   "_es": "04a4ee6fea"
+   "cita": "“Nunca vos canseis de fazer o bem” (Beata Rafaela Ybarra)",
+   "_es": "cce2cfa0e5"
   },
   "452": {
    "titulo": "Servo de Deus Dr. Raffaele Gentile e Susy Liotta",
@@ -3653,6 +3656,7 @@
    "nombres": "Victoire Rasoamanarivo e Radriaka",
    "descripcion": "a princesa africana que converteu o marido",
    "resumen": "princesa benfeitora com marido alcoólatra e violento que depois se converteu; defensora da indissolubilidade",
+   "cita": "“O matrimônio cristão é indissolúvel. Foi instituído por Deus e abençoado pela Igreja.” (Beata Victoire Rasoamanarivo)",
    "_es": "8fac32054e"
   },
   "505": {
