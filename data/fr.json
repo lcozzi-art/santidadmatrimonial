@@ -22,7 +22,8 @@
    "nombres": "Aurèle et Natalie, Félix et Liliose",
    "descripcion": "témoignage héroïque de deux couples amis",
    "resumen": "martyrs",
-   "_es": "e619625d25"
+   "cita": "« Ils s’aimèrent tendrement dans la vie, et ne voulurent pas être séparés dans la mort » (saint Euloge)",
+   "_es": "4e4e4e5187"
   },
   "4": {
    "titulo": "Sainte Brigitte et Ulf Gudmarsson",
@@ -149,7 +150,8 @@
    "nombres": "Carlo Tancredi Falletti di Barolo et Giulia Colbert",
    "descripcion": "un couple vénérable et bienfaiteur",
    "resumen": "nobles, fondateurs des Sœurs de Sainte-Anne",
-   "_es": "1aa4f9347d"
+   "cita": "« Quand la justice aura terminé sa tâche, que la charité commence la sienne. » (Giulia Falletti di Barolo)",
+   "_es": "2152116519"
   },
   "21": {
    "titulo": "Vénérable Dorotea Chopitea et José María Serra Muñoz",
@@ -196,14 +198,16 @@
    "nombres": "Pierre Toussaint et Juliette Noël",
    "descripcion": "ancien esclave, coiffeur et philanthrope à New York",
    "resumen": "ancien esclave, coiffeur et philanthrope, premier laïc inhumé dans la cathédrale Saint-Patrick",
-   "_es": "026263c36e"
+   "cita": "« J’ai assez pour moi, mais si je cesse de travailler, je n’aurai pas assez pour les autres » (Vén. Pierre Toussaint)",
+   "_es": "b232fbc2bb"
   },
   "27": {
    "titulo": "Vénérables Sergio Bernardini et Domenica Bedonni",
    "nombres": "Sergio Bernardini et Domenica Bedonni",
    "descripcion": "un couple simple et vénérable",
    "resumen": "parents simples de 10 enfants : 8 devinrent prêtres ou religieuses",
-   "_es": "dd0c5a43c4"
+   "cita": "« La croix est nécessaire pour abattre notre orgueil, malheur à nous si nous ne l’avons pas{N}! » (Sergio Bernardini)",
+   "_es": "7373ce379e"
   },
   "28": {
    "titulo": "Vénérable Dr Vittorio Trancanelli et Lia Sabatini",
@@ -242,7 +246,8 @@
    "nombres": "Catherine de Hueck et Eddie Doherty",
    "descripcion": "mère émigrée qui se donna aux nécessiteux des États-Unis et du Canada",
    "resumen": "écrivain ; fonda Friendship House et Madonna House",
-   "_es": "12df38578d"
+   "cita": "« J’étais le néant lui-même. Dieu s’est servi de ce néant et, comme Lui seul le pouvait, l’a rendu fécond » (Catherine Doherty)",
+   "_es": "797540b332"
   },
   "33": {
    "titulo": "Servante de Dieu Chiara Corbella et Enrico Petrillo",
@@ -273,7 +278,8 @@
    "nombres": "Gwen et Jerry Coniker",
    "descripcion": "couple pionnier de la télévision familiale",
    "resumen": "parents de 13 enfants, fondateurs de l’Apostolat pour la consécration de la famille",
-   "_es": "4f45520d3e"
+   "cita": "« Ne te décourage jamais en pensant que Dieu ne répond pas à tes prières. Il est très attentif à nos besoins… en Son temps et à Sa manière. » (Gwen Coniker)",
+   "_es": "31f2469b61"
   },
   "37": {
    "titulo": "Serviteurs de Dieu Pauline Archer et Georges Vanier",

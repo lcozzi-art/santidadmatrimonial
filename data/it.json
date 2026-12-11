@@ -22,7 +22,8 @@
    "nombres": "Aurelio e Natalia, Felice e Liliosa",
    "descripcion": "eroica testimonianza di due coppie amiche",
    "resumen": "martiri",
-   "_es": "e619625d25"
+   "cita": "«Si amarono teneramente nella vita, e non vollero separarsi nella morte» (sant’Eulogio)",
+   "_es": "4e4e4e5187"
   },
   "4": {
    "titulo": "Santa Brigida e Ulf Gudmarsson",
@@ -149,7 +150,8 @@
    "nombres": "Carlo Tancredi Falletti di Barolo e Giulia Colbert",
    "descripcion": "coppia venerabile di benefattori",
    "resumen": "nobili, fondatori delle Suore di Sant’Anna",
-   "_es": "1aa4f9347d"
+   "cita": "«Quando la giustizia ha finito il suo compito, cominci la carità il suo.» (Giulia Falletti di Barolo)",
+   "_es": "2152116519"
   },
   "21": {
    "titulo": "Venerabile Dorotea Chopitea e José María Serra Muñoz",
@@ -196,14 +198,16 @@
    "nombres": "Pierre Toussaint e Juliette Noël",
    "descripcion": "l’ex schiavo parrucchiere e filantropo a New York",
    "resumen": "parrucchiere ex schiavo e filantropo, primo laico sepolto nella cattedrale di San Patrizio",
-   "_es": "026263c36e"
+   "cita": "«Ho abbastanza per me, ma se smetto di lavorare non avrò abbastanza per gli altri» (ven. Pierre Toussaint)",
+   "_es": "b232fbc2bb"
   },
   "27": {
    "titulo": "Venerabili Sergio Bernardini e Domenica Bedonni",
    "nombres": "Sergio Bernardini e Domenica Bedonni",
    "descripcion": "coppia semplice e venerabile",
    "resumen": "genitori semplici di 10 figli: 8 sacerdoti o religiose",
-   "_es": "dd0c5a43c4"
+   "cita": "«La croce è necessaria per abbattere il nostro orgoglio, guai a noi se non l’abbiamo!» (Sergio Bernardini)",
+   "_es": "7373ce379e"
   },
   "28": {
    "titulo": "Venerabile dott. Vittorio Trancanelli e Lia Sabatini",
@@ -242,7 +246,8 @@
    "nombres": "Catherine de Hueck ed Eddie Doherty",
    "descripcion": "madre emigrata che si donò ai bisognosi degli Stati Uniti e del Canada",
    "resumen": "scrittrice; fondò le Case dell’Amicizia e di Madonna House",
-   "_es": "12df38578d"
+   "cita": "«Ero il nulla in sé stesso. Dio ha usato quel nulla e, come solo Lui poteva, lo ha reso fecondo» (Catherine Doherty)",
+   "_es": "797540b332"
   },
   "33": {
    "titulo": "Serva di Dio Chiara Corbella ed Enrico Petrillo",
@@ -273,7 +278,8 @@
    "nombres": "Gwen e Jerry Coniker",
    "descripcion": "coppia pioniera dei contenuti televisivi per la famiglia",
    "resumen": "con 13 figli, fondatori dell’AFC, Apostolato per la Consacrazione della Famiglia",
-   "_es": "4f45520d3e"
+   "cita": "«Non scoraggiarti mai pensando che Dio non risponda alle tue preghiere. Egli è molto attento ai nostri bisogni… nei Suoi tempi e a modo Suo.» (Gwen Coniker)",
+   "_es": "31f2469b61"
   },
   "37": {
    "titulo": "Servi di Dio Pauline Archer e Georges Vanier",
