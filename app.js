@@ -178,7 +178,7 @@
   function galeriaHTML(m, clase) {
     if (!galerias[m.id] || !galerias[m.id].length) return "";
     var l = galeriaFotos(m);
-    return '<div class="galeria ' + clase + '"><h4>' + t("Galería") + ' · ' + t("{n} fotos", { n: l.length }) + '</h4><div class="tira">' +
+    return '<div class="galeria ' + clase + '"><h4>' + t("Galería") + ' · ' + (l.length === 1 ? t("1 foto") : t("{n} fotos", { n: l.length })) + '</h4><div class="tira">' +
       l.map(function (f, i) { return '<button type="button" class="mini" data-foto="' + i + '" aria-label="' + esc(t("Ver foto {n}", { n: i + 1 })) + '"><img src="' + esc(f.src) + '" alt="" loading="lazy"></button>'; }).join("") +
       '</div></div>';
   }
@@ -195,6 +195,7 @@
     tx.textContent = mf ? mf[1] : f.texto;
     if (mf) { var em = document.createElement("em"); em.textContent = mf[2]; tx.appendChild(em); }
     el.querySelector(".visor-n").textContent = (visor.i + 1) + " / " + visor.lista.length;
+    el.classList.toggle("una", visor.lista.length < 2); // una sola foto: sin flechas ni contador
   }
   function moverVisor(d) { visor.i = (visor.i + d + visor.lista.length) % visor.lista.length; pintarVisor(); }
   function visorAbierto() { return !!$("visor") && !$("visor").hidden; }
@@ -770,7 +771,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-11-batthyany4";
+  var DATOS_V = "2026-12-11-vilar1";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });

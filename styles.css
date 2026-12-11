@@ -418,3 +418,6 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 #episodios .ep .ep-num, #episodios .ep-links a { color: #0e2417; }
 #episodios .ep p { font-weight: 500; }
 #episodios .ep-body { background: #4f7a60; }
+
+/* Galería de una sola foto: el visor no muestra flechas ni contador */
+.visor.una .visor-flecha, .visor.una .visor-n { display: none; }
