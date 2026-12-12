@@ -60,7 +60,6 @@ TEXTOS = [
     ('id="f-pais-lbl">País</span>', 'id="f-pais-lbl">País</span>'),
     ('id="f-siglo-lbl">Siglo</span>', 'id="f-siglo-lbl">Século</span>'),
     ('id="f-ref-lbl">Referencia</span>', 'id="f-ref-lbl">Referência</span>'),
-    ('id="f-mes-lbl">Santoral o memoria</span>', 'id="f-mes-lbl">Festa ou memória</span>'),
     ('data-todos="Todos"', 'data-todos="Todos"'),
     ('data-todos="Todas"', 'data-todos="Todas"'),
     ('<label>Orden <select id="f-orden">', '<label>Ordem <select id="f-orden">'),

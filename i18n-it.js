@@ -22,7 +22,8 @@ window.TRADUCCION = {
   },
   ui: {
     // Filtro por día
-    "Filtros": "Filtri", "Día de fiesta o memoria": "Giorno di festa o memoria", "Hoy": "Oggi", "Todos los días": "Tutti i giorni", "Mes": "Mese", "1 matrimonio": "1 coppia", "Día anterior": "Giorno precedente", "Día siguiente": "Giorno successivo", "Ver todos los días": "Vedi tutti i giorni", "Ningún matrimonio con estos filtros este día.": "Nessuna coppia con questi filtri in questo giorno.",
+    "Fiesta o memoria": "Festa o memoria", "Todos los meses": "Tutti i mesi", "Todas las fechas": "Tutte le date",
+    "Filtros": "Filtri", "Hoy": "Oggi", "Mes": "Mese", "1 matrimonio": "1 coppia", "Día anterior": "Giorno precedente", "Día siguiente": "Giorno successivo", "Ver todos los días": "Vedi tutti i giorni", "Ningún matrimonio con estos filtros este día.": "Nessuna coppia con questi filtri in questo giorno.",
     "Ver todas": "Vedi tutte", "Ver menos": "Vedi meno",
     "Galería": "Galleria", "{n} fotos": "{n} foto", "1 foto": "1 foto", "Ver foto {n}": "Vedi la foto {n}", "Ver las fotos": "Vedi le foto", "Cerrar": "Chiudi", "Foto anterior": "Foto precedente", "Foto siguiente": "Foto successiva",
     "Santo": "Santo", "Santos": "Santi",
