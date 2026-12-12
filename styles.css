@@ -421,3 +421,50 @@ a.c-col:hover .c-pila, a.c-col:focus-visible .c-pila { opacity: .8; }
 
 /* Galería de una sola foto: el visor no muestra flechas ni contador */
 .visor.una .visor-flecha, .visor.una .visor-n { display: none; }
+
+/* Recuadro de filtros colapsable: siempre se ven los títulos y el buscador; "Filtros" abre el resto. */
+.filtros-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filtros-fila .chips { display: contents; }
+.mas-filtros { margin-left: auto; }
+.mas-filtros { font: inherit; font-size: .9rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; display: inline-flex; align-items: center; gap: 7px; flex: none; }
+.mas-filtros svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.mas-filtros b { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: var(--surface); font-size: .75rem; display: inline-grid; place-items: center; }
+.mas-filtros[aria-expanded="true"] { background: var(--accent); color: var(--surface); }
+.mas-filtros[aria-expanded="true"] b { background: var(--surface); color: var(--accent); }
+.filtros > *, .filtros-mas > *, .dia-barra, .dia-fila { min-width: 0; }
+.filtros-mas { order: 2; display: grid; gap: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+/* Barra de días */
+.dia-barra { display: grid; gap: 4px; }
+.dia-cab { display: flex; align-items: baseline; gap: 14px; }
+.dia-cab .lbl { font-size: .8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.limpiar-dia { font: inherit; font-size: .85rem; font-weight: 700; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+.dia-fila { display: flex; align-items: center; gap: 8px; }
+#dia-mes { font: inherit; font-size: .95rem; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); flex: none; max-width: 140px; }
+.cal-dias { display: flex; gap: 3px; overflow-x: auto; scrollbar-width: none; padding: 2px; min-width: 0; position: relative; }
+.cal-dias::-webkit-scrollbar { display: none; }
+.cal-d { flex: none; width: 36px; height: 46px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: var(--ink); font: inherit; cursor: pointer; display: grid; grid-template-rows: 1fr 9px; justify-items: center; align-items: center; padding: 4px 0 6px; font-variant-numeric: tabular-nums; }
+.cal-d b { font-weight: 700; font-size: .92rem; }
+.cal-d i { width: 7px; height: 7px; border-radius: 50%; background: var(--c); }
+.cal-d.vacio { color: var(--muted); }
+.cal-d.vacio b { font-weight: 400; }
+.cal-d.vacio i { background: none; }
+.cal-d:hover { border-color: var(--line); background: var(--bg); }
+.cal-d.hoy { border-color: var(--gold); }
+.cal-d.sel { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+/* El día elegido, sobre las tarjetas */
+.dia-actual { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; margin: 18px 0 14px; }
+.dia-txt { text-align: center; display: grid; justify-items: center; gap: 2px; }
+.dia-txt h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.dia-txt p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: .92rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+.quitar-dia { font: inherit; font-weight: 700; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.cal-flecha { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--accent); font-size: 1.8rem; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 4px; }
+.cal-flecha:hover { border-color: var(--accent); }
+.grid.desde-der { animation: dia-der .25s ease-out; }
+.grid.desde-izq { animation: dia-izq .25s ease-out; }
+@keyframes dia-der { from { opacity: 0; transform: translateX(40px); } }
+@keyframes dia-izq { from { opacity: 0; transform: translateX(-40px); } }
+@media (prefers-reduced-motion: reduce) { .grid.desde-der, .grid.desde-izq { animation: none; } }
+@media (max-width: 720px) {
+  .filtros-mas { order: 0; }
+  .filtros .filtros-fila { order: -2; }
+}

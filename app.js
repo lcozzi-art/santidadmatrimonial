@@ -104,24 +104,151 @@
       (m.fiesta ? '<span>' + esc(m.fiesta) + '</span>' : '') + '</div></div></a>';
   }
 
-  function aplicarFiltros() {
+  // Filtro por día (barra de días en el recuadro de filtros): muestra las fichas cuya fiesta o memoria cae ese día,
+  // de los santos a los siervos de Dios. Con un día elegido, ‹ ›, deslizar sobre las tarjetas o ←/→ pasan al día
+  // anterior o siguiente que tenga fichas (con los demás filtros puestos).
+  var DIAS_MES = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  var diaSel = null, diaMes = null, mesSel = null; // mesSel: month filter (1-12) when no day is chosen
+  function hoyOrden() { var d = new Date(); return (d.getMonth() + 1) * 100 + d.getDate(); }
+  function fechaTxt(o) {
+    var s = (o % 100) + " de " + MESES_LARGOS[Math.floor(o / 100) - 1].toLowerCase();
+    return TR.fecha ? TR.fecha(s) : s;
+  }
+  function nMatrimonios(n) { return n === 1 ? t("1 matrimonio") : t("{n} matrimonios", { n: n }); }
+  function iniciarDias() {
+    $("dia-barra").innerHTML = '<div class="dia-cab"><span class="lbl" id="dia-lbl">' + esc(t("Fiesta o memoria")) + '</span>' +
+      '<button type="button" class="limpiar-dia" id="dia-hoy" data-dia="hoy">' + esc(t("Hoy")) + '</button>' +
+      '<button type="button" class="limpiar-dia" id="dia-todos" hidden>' + esc(t("Todas las fechas")) + '</button></div>' +
+      '<div class="dia-fila"><label class="sr" for="dia-mes">' + esc(t("Mes")) + '</label><select id="dia-mes"><option value="">' + esc(t("Todos los meses")) + '</option>' +
+      MESES_LARGOS.map(function (m, i) { return '<option value="' + (i + 1) + '">' + esc(tv("meses", m)) + '</option>'; }).join("") +
+      '</select><div class="cal-dias" id="dia-dias" role="group" aria-labelledby="dia-lbl"></div></div>';
+    $("dia-barra").addEventListener("click", function (ev) {
+      if (ev.target.closest("#dia-todos")) { elegirDia(null); return; }
+      var b = ev.target.closest("[data-dia]"); if (!b) return;
+      var o = b.dataset.dia === "hoy" ? hoyOrden() : +b.dataset.dia;
+      elegirDia(o === diaSel && b.dataset.dia !== "hoy" ? null : o);
+    });
+    // A month alone lists that month's cases in calendar order; a day inside it narrows to that day.
+    $("dia-mes").addEventListener("change", function () { elegirMes(+this.value || null); });
+    $("dia-actual").addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-paso]"); if (b) pasarDia(+b.dataset.paso);
+      if (ev.target.closest("[data-quitar]")) elegirDia(null);
+    });
+    var x0 = null, y0 = 0, zona = [$("grid"), $("dia-actual")];
+    zona.forEach(function (z) {
+      z.addEventListener("touchstart", function (ev) { x0 = diaSel ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
+      z.addEventListener("touchend", function (ev) {
+        if (x0 === null) return;
+        var dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) pasarDia(dx < 0 ? 1 : -1);
+      });
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (!diaSel || $("vista-inicio").hidden || !$("ficha").hidden || visorAbierto() || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+      if (ev.target.closest && ev.target.closest("input, select, textarea, details")) return;
+      if (ev.key === "ArrowLeft") pasarDia(-1); else if (ev.key === "ArrowRight") pasarDia(1);
+    });
+    pintarDias(Math.floor(hoyOrden() / 100));
+  }
+  // The strip of days of one month: a dot in the colour of the highest title among that day's fichas.
+  function pintarDias(mes) {
+    var porDia = {}, orden = ETAPAS.map(function (e) { return e.cod; });
+    datos.forEach(function (m) {
+      var k = m.fiestaOrden; if (!k || Math.floor(k / 100) !== mes) return;
+      if (!porDia[k] || orden.indexOf(m.proceso) < orden.indexOf(porDia[k].proceso)) porDia[k] = m;
+    });
+    var cuenta = {}; datos.forEach(function (m) { if (m.fiestaOrden) cuenta[m.fiestaOrden] = (cuenta[m.fiestaOrden] || 0) + 1; });
+    var h = "";
+    for (var n = 1; n <= DIAS_MES[mes - 1]; n++) {
+      var k = mes * 100 + n, m = porDia[k];
+      h += '<button type="button" class="cal-d' + (m ? '' : ' vacio') + (k === hoyOrden() ? ' hoy' : '') + (k === diaSel ? ' sel' : '') + '" data-dia="' + k + '"' +
+        (m ? ' style="--c:' + etapa(m).c + '"' : '') + ' aria-pressed="' + (k === diaSel) + '" aria-label="' + esc(fechaTxt(k) + (cuenta[k] ? " · " + nMatrimonios(cuenta[k]) : "")) + '">' +
+        '<b>' + n + '</b><i></i></button>';
+    }
+    diaMes = mes; $("dia-mes").value = diaSel || mesSel ? mes : "";
+    var dias = $("dia-dias"); dias.innerHTML = h;
+    centrarDia();
+  }
+  function centrarDia() {
+    var dias = $("dia-dias"), b = dias.querySelector(".sel") || dias.querySelector(".hoy");
+    if (b && dias.clientWidth) dias.scrollLeft = b.offsetLeft - dias.clientWidth / 2 + b.offsetWidth / 2;
+  }
+  function elegirDia(o, paso) {
+    diaSel = o;
+    mesSel = o ? Math.floor(o / 100) : null;
+    $("dia-todos").hidden = !o;
+    pintarDias(o ? Math.floor(o / 100) : diaMes);
+    aplicarFiltros();
+    var g = $("grid");
+    g.classList.remove("desde-der", "desde-izq");
+    if (paso) { void g.offsetWidth; g.classList.add(paso > 0 ? "desde-der" : "desde-izq"); }
+  }
+  function elegirMes(mes) {
+    diaSel = null; mesSel = mes;
+    if (mes && $("f-orden").value === "destacados") $("f-orden").value = "fiesta";
+    $("dia-todos").hidden = !mes;
+    pintarDias(mes || Math.floor(hoyOrden() / 100));
+    aplicarFiltros();
+  }
+  // Next (d = 1) or previous (d = -1) day with fichas under the other filters, going round the year.
+  function pasarDia(d) {
+    var guardado = [diaSel, mesSel]; diaSel = mesSel = null;
+    var dias = {}; filtrar().forEach(function (m) { if (m.fiestaOrden) dias[m.fiestaOrden] = 1; });
+    diaSel = guardado[0]; mesSel = guardado[1];
+    var l = Object.keys(dias).map(Number).sort(function (a, b) { return a - b; }), i, desde = diaSel || hoyOrden();
+    if (!l.length) return;
+    if (d > 0) { i = l.findIndex(function (o) { return o > desde; }); if (i < 0) i = 0; }
+    else { i = -1; l.forEach(function (o, j) { if (o < desde) i = j; }); if (i < 0) i = l.length - 1; }
+    elegirDia(l[i], d);
+  }
+  function pintarDiaActual(n) {
+    var c = $("dia-actual");
+    c.hidden = !diaSel;
+    if (!diaSel) { c.innerHTML = ""; return; }
+    c.innerHTML = '<button type="button" class="cal-flecha" data-paso="-1" aria-label="' + esc(t("Día anterior")) + '">‹</button>' +
+      '<div class="dia-txt">' + (diaSel === hoyOrden() ? '<p class="eyebrow">' + esc(t("Hoy")) + '</p>' : '') +
+      '<h2>' + esc(fechaTxt(diaSel)) + '</h2><p>' + esc(n ? nMatrimonios(n) : t("Ningún matrimonio con estos filtros este día.")) +
+      '<button type="button" class="quitar-dia" data-quitar>' + esc(t("Ver todos los días")) + '</button></p></div>' +
+      '<button type="button" class="cal-flecha" data-paso="1" aria-label="' + esc(t("Día siguiente")) + '">›</button>';
+  }
+
+  // The filter box shows only the titles and the search box; "Filtros" opens the rest and counts what is set there.
+  function contarFiltros() {
+    var n = ["f-pais", "f-siglo", "f-ref"].filter(function (id) { return elegidos(id).length; }).length +
+      ($("f-ambos").checked ? 1 : 0) + ($("f-religiosos").checked ? 1 : 0) + ($("f-orden").value !== "destacados" ? 1 : 0) + (diaSel || mesSel ? 1 : 0);
+    $("mas-filtros").innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>' + esc(t("Filtros")) + '</span>' +
+      (n ? '<b>' + n + '</b>' : '');
+  }
+  function abrirFiltros(abrir) {
+    $("filtros-mas").hidden = !abrir;
+    $("mas-filtros").setAttribute("aria-expanded", abrir);
+    if (abrir) centrarDia();
+  }
+  function filtrar() {
     var q = norm($("q").value).trim();
-    var pais = elegidos("f-pais"), siglo = elegidos("f-siglo"), ref = elegidos("f-ref"), mes = elegidos("f-mes");
+    var pais = elegidos("f-pais"), siglo = elegidos("f-siglo"), ref = elegidos("f-ref");
     var ambos = $("f-ambos").checked, religiosos = $("f-religiosos").checked || ref.indexOf("religioso/a") >= 0;
     var algunaEtapa = Object.keys(etapasActivas).some(function (k) { return etapasActivas[k]; });
-    filtrados = datos.filter(function (m) {
+    return datos.filter(function (m) {
       if (algunaEtapa && !etapasActivas[m.proceso]) return false;
       if (pais.length && !m._paises.some(function (p) { return pais.indexOf(p) >= 0; })) return false;
       if (siglo.length && siglo.indexOf(m.siglo) < 0) return false;
       if (ref.length && ref.indexOf(m.referencia) < 0 && ref.indexOf(m.referencia2) < 0) return false;
-      if (mes.length && mes.indexOf(m._mes) < 0) return false;
+      if (!diaSel && mesSel && Math.floor((m.fiestaOrden || 0) / 100) !== mesSel) return false;
       if (ambos && !m.ambos) return false;
       if (!religiosos && m.referencia === "religioso/a") return false;
       if (q && m._txt.indexOf(q) < 0) return false;
+      if (diaSel && m.fiestaOrden !== diaSel) return false;
       return true;
     });
+  }
+  var ORDEN_ETAPA = { S: 0, B: 1, V: 2, SdD: 3 };
+  function aplicarFiltros() {
+    filtrados = filtrar();
     var orden = $("f-orden").value;
     filtrados.sort(function (a, b) {
+      // One day: from santos down to siervos de Dios.
+      if (diaSel) return ORDEN_ETAPA[a.proceso] - ORDEN_ETAPA[b.proceso] || (a.destacado || 1e9) - (b.destacado || 1e9) || b._peso - a._peso || a._orden.localeCompare(b._orden, LOCALE);
       if (orden === "siglo") return sigloNum(a.siglo) - sigloNum(b.siglo) || a._orden.localeCompare(b._orden);
       if (orden === "siglo-desc") return sigloNum(b.siglo) - sigloNum(a.siglo) || a._orden.localeCompare(b._orden);
       if (orden === "fiesta") return (a.fiestaOrden || 9999) - (b.fiestaOrden || 9999) || a._orden.localeCompare(b._orden, LOCALE);
@@ -132,8 +259,11 @@
     $("grid").innerHTML = "";
     pintarLote();
     var n = filtrados.length;
+    pintarDiaActual(n);
+    contarFiltros();
+    $("conteo").hidden = !!diaSel;
     $("conteo").textContent = n === datos.length ? t("{n} matrimonios", { n: n }) : t("{n} de {total} matrimonios", { n: n, total: datos.length });
-    if (!n) $("grid").innerHTML = '<p class="conteo">' + esc(t("No hay fichas con esos filtros. Probá quitar alguno.")) + '</p>';
+    if (!n && !diaSel) $("grid").innerHTML = '<p class="conteo">' + esc(t("No hay fichas con esos filtros. Probá quitar alguno.")) + '</p>';
   }
   function pintarLote() {
     var trozo = filtrados.slice(mostrados, mostrados + LOTE);
@@ -339,7 +469,7 @@
   }
   var etiquetas = {
     "f-pais": function (v) { return tv("paises", v); }, "f-siglo": function (v) { return v; },
-    "f-ref": refTxt, "f-mes": function (v) { return tv("meses", v); }
+    "f-ref": refTxt
   };
   function elegidos(sel) {
     return Array.prototype.map.call($(sel).querySelectorAll("input:checked"), function (i) { return i.value; });
@@ -499,19 +629,24 @@
     $("q").value = "";
     ["f-ambos"].forEach(function (id) { $(id).checked = false; });
     $("f-religiosos").checked = true; // the bars count every case
-    ["f-pais", "f-siglo", "f-ref", "f-mes"].forEach(function (id) {
+    ["f-pais", "f-siglo", "f-ref"].forEach(function (id) {
       $(id).querySelectorAll("input").forEach(function (i) { i.checked = false; });
     });
+    diaSel = mesSel = null; $("dia-todos").hidden = true;
+    if (tipo !== "etapa") abrirFiltros(true);
     etapasActivas = {};
     $("chips-etapa").querySelectorAll("[data-etapa]").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
     if (tipo === "etapa") { etapasActivas[valor] = true; $("chips-etapa").querySelector('[data-etapa="' + valor + '"]').setAttribute("aria-pressed", "true"); }
     else if (tipo === "ambos" || tipo === "podcast") $("f-" + tipo).checked = true;
+    else if (tipo === "mes") mesSel = MESES_LARGOS.indexOf(valor) + 1 || null;
     else {
-      var sel = { pais: "f-pais", siglo: "f-siglo", ref: "f-ref", mes: "f-mes" }[tipo];
+      var sel = { pais: "f-pais", siglo: "f-siglo", ref: "f-ref" }[tipo];
       var valores = valor.split(",");
       $(sel).querySelectorAll("input").forEach(function (i) { if (valores.indexOf(i.value) >= 0) i.checked = true; });
     }
-    ["f-pais", "f-siglo", "f-ref", "f-mes"].forEach(rotular);
+    ["f-pais", "f-siglo", "f-ref"].forEach(rotular);
+    $("dia-todos").hidden = !mesSel;
+    pintarDias(mesSel || Math.floor(hoyOrden() / 100));
     // Within one month, list the cases in calendar order.
     if (tipo === "mes") $("f-orden").value = "fiesta";
     aplicarFiltros();
@@ -581,7 +716,6 @@
     // A second Referencia only widens the filter; stats count the first one alone.
     var refs = {}; cuenta("referencia").concat(cuenta("referencia2")).forEach(function (r) { refs[r] = 1; });
     opciones("f-ref", Object.keys(refs).sort(porEtiqueta("f-ref")));
-    opciones("f-mes", MESES_LARGOS);
 
     $("episodios").innerHTML = episodios.map(function (ep) {
       // Each episode links to its couple's ficha (matched by the same YouTube video).
@@ -623,6 +757,8 @@
       return [p.titulo, p.descripcion, m && m.nombres].join(" ");
     });
     pintarEstadisticas();
+    iniciarDias();
+    $("mas-filtros").addEventListener("click", function () { abrirFiltros($("filtros-mas").hidden); });
     fetch(BASE + "data/mundo.json?v=2026-11-07").then(function (r) { return r.json(); }).then(pintarMapa).catch(function () {
       $("est-mapa").textContent = t("No se pudo cargar el mapa.");
     });
@@ -638,12 +774,10 @@
     ["q", "f-orden", "f-ambos", "f-religiosos"].forEach(function (id) {
       $(id).addEventListener(id === "q" ? "input" : "change", aplicarFiltros);
     });
-    var multis = ["f-pais", "f-siglo", "f-ref", "f-mes"];
+    var multis = ["f-pais", "f-siglo", "f-ref"];
     multis.forEach(function (id) {
       var d = $(id);
       d.addEventListener("change", function () {
-        // Picking a month lists its cases in calendar order.
-        if (id === "f-mes" && elegidos(id).length) $("f-orden").value = "fiesta";
         rotular(id); aplicarFiltros();
       });
       d.addEventListener("click", function (ev) {

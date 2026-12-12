@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap">
-<link rel="stylesheet" href="../styles.css?v=2026-12-12-barolo2">
+<link rel="stylesheet" href="../styles.css?v=2026-12-12-dia3">
 </head>
 <body>
 <header class="top">
@@ -75,12 +75,15 @@
   </section>
 
   <section class="filtros" aria-label="Search and filter">
-    <div class="chips" id="chips-etapa" role="group" aria-label="Title"></div>
+    <div class="filtros-fila">
+      <div class="chips" id="chips-etapa" role="group" aria-label="Title"></div>
+      <button type="button" class="mas-filtros" id="mas-filtros" aria-expanded="false" aria-controls="filtros-mas"></button>
+    </div>
+    <div class="filtros-mas" id="filtros-mas" hidden>
     <div class="selects">
       <div class="campo"><span class="lbl" id="f-pais-lbl">Country</span><details class="multi" id="f-pais" data-todos="All"><summary aria-labelledby="f-pais-lbl f-pais-txt"><span id="f-pais-txt">All</span></summary><div class="opts" role="group" aria-labelledby="f-pais-lbl"><button type="button" class="limpiar" data-limpiar>All</button></div></details></div>
       <div class="campo"><span class="lbl" id="f-siglo-lbl">Century</span><details class="multi" id="f-siglo" data-todos="All"><summary aria-labelledby="f-siglo-lbl f-siglo-txt"><span id="f-siglo-txt">All</span></summary><div class="opts" role="group" aria-labelledby="f-siglo-lbl"><button type="button" class="limpiar" data-limpiar>All</button></div></details></div>
       <div class="campo"><span class="lbl" id="f-ref-lbl">Reference</span><details class="multi" id="f-ref" data-todos="All"><summary aria-labelledby="f-ref-lbl f-ref-txt"><span id="f-ref-txt">All</span></summary><div class="opts" role="group" aria-labelledby="f-ref-lbl"><button type="button" class="limpiar" data-limpiar>All</button></div></details></div>
-      <div class="campo"><span class="lbl" id="f-mes-lbl">Feast or memorial</span><details class="multi" id="f-mes" data-todos="All"><summary aria-labelledby="f-mes-lbl f-mes-txt"><span id="f-mes-txt">All</span></summary><div class="opts" role="group" aria-labelledby="f-mes-lbl"><button type="button" class="limpiar" data-limpiar>All</button></div></details></div>
       <label>Sort <select id="f-orden">
         <option value="destacados">Featured first</option>
         <option value="nombre">Name</option>
@@ -93,6 +96,8 @@
       <label><input type="checkbox" id="f-ambos"> Cause for both spouses</label>
       <label><input type="checkbox" id="f-religiosos"> Include those with a mainly religious vocation</label>
     </div>
+    <div class="dia-barra" id="dia-barra"></div>
+    </div>
     <div class="buscar">
       <label for="q" class="sr">Search</label>
       <svg class="lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
@@ -100,6 +105,7 @@
     </div>
   </section>
 
+  <div class="dia-actual" id="dia-actual" hidden></div>
   <p class="conteo" id="conteo" aria-live="polite"></p>
   <div class="grid" id="grid"></div>
   <div class="mas"><button id="btn-mas" type="button" hidden>Show more</button></div>
@@ -332,8 +338,8 @@
 <footer class="pie">
   <div class="wrap">Caminos de Santidad Matrimonial</div>
 </footer>
-<script src="../i18n-en.js?v=2026-12-12-barolo2"></script>
-<script src="../app.js?v=2026-12-12-barolo2"></script>
+<script src="../i18n-en.js?v=2026-12-12-dia3"></script>
+<script src="../app.js?v=2026-12-12-dia3"></script>
 <script data-goatcounter="https://lcozzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
