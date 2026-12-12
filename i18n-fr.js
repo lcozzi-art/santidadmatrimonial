@@ -21,8 +21,8 @@ window.TRADUCCION = {
       .replace(/\bhijos\b/g, "enfants").replace(/\bhijo\b/g, "fils").replace(/\by\b/g, "et");
   },
   ui: {
-    // Calendario
-    "Día anterior": "Jour précédent", "Día siguiente": "Jour suivant", "Hoy": "Aujourd’hui", "Ir a hoy": "Aller à aujourd’hui", "1 matrimonio": "1 couple", "Ningún matrimonio tiene su fiesta o memoria este día.": "Aucun couple n’a sa fête ou sa mémoire ce jour-là.",
+    // Filtro por día
+    "Filtros": "Filtres", "Día de fiesta o memoria": "Jour de fête ou de mémoire", "Hoy": "Aujourd’hui", "Todos los días": "Tous les jours", "Mes": "Mois", "1 matrimonio": "1 couple", "Día anterior": "Jour précédent", "Día siguiente": "Jour suivant", "Ver todos los días": "Voir tous les jours", "Ningún matrimonio con estos filtros este día.": "Aucun couple ne correspond à ces filtres ce jour-là.",
     "Ver todas": "Tout voir", "Ver menos": "Voir moins",
     "Galería": "Galerie", "{n} fotos": "{n} photos", "1 foto": "1 photo", "Ver foto {n}": "Voir la photo {n}", "Ver las fotos": "Voir les photos", "Cerrar": "Fermer", "Foto anterior": "Photo précédente", "Foto siguiente": "Photo suivante",
     "Santo": "Saint", "Santos": "Saints",

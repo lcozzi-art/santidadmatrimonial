@@ -11,19 +11,6 @@ import traducir_html
 
 # (español, italiano). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
-    # Calendario
-    ('data-nav="calendario">Calendario</a>',
-     'data-nav="calendario">Calendario</a>'),
-    ('<p class="eyebrow">Calendario</p>',
-     '<p class="eyebrow">Calendario</p>'),
-    ('<h1>Fiestas y memorias, día por día</h1>',
-     '<h1>Feste e memorie, giorno per giorno</h1>'),
-    ('<p class="lede">Los esposos que se recuerdan cada día del año, de los santos a los siervos de Dios. Pase al día anterior o al siguiente con las flechas o deslizando hacia los costados.</p>',
-     '<p class="lede">Gli sposi che si ricordano ogni giorno dell’anno, dai santi ai servi di Dio. Passa al giorno precedente o successivo con le frecce o scorrendo di lato.</p>'),
-    ('<label class="sr" for="cal-mes">Mes</label>',
-     '<label class="sr" for="cal-mes">Mese</label>'),
-    ('aria-label="Días del mes"',
-     'aria-label="Giorni del mese"'),
     # Buscadores de Podcast y Películas
     ('placeholder="Nombre o palabra clave"', 'placeholder="Nome o parola chiave"'),
     ('class="sr">Buscar episodios</label>', 'class="sr">Cerca episodi</label>'),
@@ -263,7 +250,7 @@ TEXTOS = [
 
 # Textos que quedan igual en italiano (nombres propios, marcas, palabras iguales).
 IGUALES = {
-    "Santidad Matrimonial", "Caminos de Santidad Matrimonial", "Podcast", "Calendario", "ES", "EN", "FR", "English version",
+    "Santidad Matrimonial", "Caminos de Santidad Matrimonial", "Podcast", "ES", "EN", "FR", "English version",
     "Version française", "PT", "Versão em português", "×", "Libro", "Formato", "Santo", "Beato",
     "P. Thomas Kevin Kraft, OP", "Ediciones Logos, Áncora", "Ediciones Logos", "Schoenstatt.store",
     "Video · Radio María", "schoenstatt.org · enero 2024", "AICA · abril 2024", "UCALP · abril 2024",

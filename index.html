@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap">
-<link rel="stylesheet" href="styles.css?v=2026-12-12-calendario">
+<link rel="stylesheet" href="styles.css?v=2026-12-12-dia">
 </head>
 <body>
 <header class="top">
@@ -39,7 +39,6 @@
     </a>
     <nav class="nav" aria-label="Secciones">
       <a href="#inicio" data-nav="inicio">Matrimonios</a>
-      <a href="#calendario" data-nav="calendario">Calendario</a>
       <a href="#podcast" data-nav="podcast">Podcast</a>
       <a href="#peliculas" data-nav="peliculas">Películas</a>
       <a href="#estadisticas" data-nav="estadisticas"><span class="nav-largo">En números</span><span class="nav-corto">Números</span></a>
@@ -76,7 +75,12 @@
   </section>
 
   <section class="filtros" aria-label="Buscar y filtrar">
-    <div class="chips" id="chips-etapa" role="group" aria-label="Título"></div>
+    <div class="filtros-fila">
+      <div class="chips" id="chips-etapa" role="group" aria-label="Título"></div>
+      <button type="button" class="mas-filtros" id="mas-filtros" aria-expanded="false" aria-controls="filtros-mas"></button>
+    </div>
+    <div class="filtros-mas" id="filtros-mas" hidden>
+    <div class="dia-barra" id="dia-barra"></div>
     <div class="selects">
       <div class="campo"><span class="lbl" id="f-pais-lbl">País</span><details class="multi" id="f-pais" data-todos="Todos"><summary aria-labelledby="f-pais-lbl f-pais-txt"><span id="f-pais-txt">Todos</span></summary><div class="opts" role="group" aria-labelledby="f-pais-lbl"><button type="button" class="limpiar" data-limpiar>Todos</button></div></details></div>
       <div class="campo"><span class="lbl" id="f-siglo-lbl">Siglo</span><details class="multi" id="f-siglo" data-todos="Todos"><summary aria-labelledby="f-siglo-lbl f-siglo-txt"><span id="f-siglo-txt">Todos</span></summary><div class="opts" role="group" aria-labelledby="f-siglo-lbl"><button type="button" class="limpiar" data-limpiar>Todos</button></div></details></div>
@@ -94,6 +98,7 @@
       <label><input type="checkbox" id="f-ambos"> Ambos esposos con causa</label>
       <label><input type="checkbox" id="f-religiosos"> Incluir los de vocación principalmente religiosa</label>
     </div>
+    </div>
     <div class="buscar">
       <label for="q" class="sr">Buscar</label>
       <svg class="lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
@@ -101,24 +106,10 @@
     </div>
   </section>
 
+  <div class="dia-actual" id="dia-actual" hidden></div>
   <p class="conteo" id="conteo" aria-live="polite"></p>
   <div class="grid" id="grid"></div>
   <div class="mas"><button id="btn-mas" type="button" hidden>Mostrar más</button></div>
-</main>
-
-<main id="vista-calendario" class="wrap" hidden>
-  <section class="intro">
-    <p class="eyebrow">Calendario</p>
-    <h1>Fiestas y memorias, día por día</h1>
-    <p class="lede">Los esposos que se recuerdan cada día del año, de los santos a los siervos de Dios. Pase al día anterior o al siguiente con las flechas o deslizando hacia los costados.</p>
-  </section>
-  <div class="cal-cab"></div>
-  <div class="cal-tira">
-    <label class="sr" for="cal-mes">Mes</label>
-    <select class="cal-mes" id="cal-mes"></select>
-    <div class="cal-dias" role="group" aria-label="Días del mes"></div>
-  </div>
-  <div class="cal-lista"></div>
 </main>
 
 <main id="vista-podcast" class="wrap" hidden>
@@ -348,7 +339,7 @@
 <footer class="pie">
   <div class="wrap">Caminos de Santidad Matrimonial</div>
 </footer>
-<script src="app.js?v=2026-12-12-calendario"></script>
+<script src="app.js?v=2026-12-12-dia"></script>
 <script data-goatcounter="https://lcozzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

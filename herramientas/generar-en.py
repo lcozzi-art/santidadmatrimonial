@@ -12,19 +12,6 @@ import traducir_html
 
 # (español, inglés). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
-    # Calendario
-    ('data-nav="calendario">Calendario</a>',
-     'data-nav="calendario">Calendar</a>'),
-    ('<p class="eyebrow">Calendario</p>',
-     '<p class="eyebrow">Calendar</p>'),
-    ('<h1>Fiestas y memorias, día por día</h1>',
-     '<h1>Feasts and memorials, day by day</h1>'),
-    ('<p class="lede">Los esposos que se recuerdan cada día del año, de los santos a los siervos de Dios. Pase al día anterior o al siguiente con las flechas o deslizando hacia los costados.</p>',
-     '<p class="lede">The spouses remembered on each day of the year, from saints to servants of God. Move to the previous or next day with the arrows or by swiping sideways.</p>'),
-    ('<label class="sr" for="cal-mes">Mes</label>',
-     '<label class="sr" for="cal-mes">Month</label>'),
-    ('aria-label="Días del mes"',
-     'aria-label="Days of the month"'),
     # Buscadores de Podcast y Películas
     ('placeholder="Nombre o palabra clave"', 'placeholder="Name or keyword"'),
     ('class="sr">Buscar episodios</label>', 'class="sr">Search episodes</label>'),

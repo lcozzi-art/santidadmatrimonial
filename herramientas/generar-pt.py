@@ -11,19 +11,6 @@ import traducir_html
 
 # (español, portugués). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
-    # Calendario
-    ('data-nav="calendario">Calendario</a>',
-     'data-nav="calendario">Calendário</a>'),
-    ('<p class="eyebrow">Calendario</p>',
-     '<p class="eyebrow">Calendário</p>'),
-    ('<h1>Fiestas y memorias, día por día</h1>',
-     '<h1>Festas e memórias, dia a dia</h1>'),
-    ('<p class="lede">Los esposos que se recuerdan cada día del año, de los santos a los siervos de Dios. Pase al día anterior o al siguiente con las flechas o deslizando hacia los costados.</p>',
-     '<p class="lede">Os esposos lembrados em cada dia do ano, dos santos aos servos de Deus. Passe ao dia anterior ou ao seguinte com as setas ou deslizando para os lados.</p>'),
-    ('<label class="sr" for="cal-mes">Mes</label>',
-     '<label class="sr" for="cal-mes">Mês</label>'),
-    ('aria-label="Días del mes"',
-     'aria-label="Dias do mês"'),
     # Buscadores de Podcast y Películas
     ('placeholder="Nombre o palabra clave"', 'placeholder="Nome ou palavra-chave"'),
     ('class="sr">Buscar episodios</label>', 'class="sr">Buscar episódios</label>'),
@@ -259,7 +246,7 @@ TEXTOS = [
 
 # Textos que quedan igual en portugués (nombres propios, marcas, palabras iguales).
 IGUALES = {
-    "Santidad Matrimonial", "Caminos de Santidad Matrimonial", "Podcast", "Ver todas", "ES", "EN", "FR", "IT", "English version",
+    "Santidad Matrimonial", "Caminos de Santidad Matrimonial", "Podcast", "ES", "EN", "FR", "IT", "English version",
     "Version française", "Versione italiana", "×", "Formato", "Santo", "Beato", "Todos", "Todas", "Buscar", "Enviar",
     "País", "Título", "Autores", "Números", "Por continente", "Por país", "Mapa de casos por país", "Fichas por título",
     "Monarcas evangelizadores", "Aristocracia comprometida", "Esposas orantes", "Servidores públicos", "Educadores de almas",

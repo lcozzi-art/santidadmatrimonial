@@ -15,19 +15,6 @@ import traducir_html
 
 # (español, francés). Se aplican en orden; cada texto en español debe aparecer en index.html.
 TEXTOS = [
-    # Calendario
-    ('data-nav="calendario">Calendario</a>',
-     'data-nav="calendario">Calendrier</a>'),
-    ('<p class="eyebrow">Calendario</p>',
-     '<p class="eyebrow">Calendrier</p>'),
-    ('<h1>Fiestas y memorias, día por día</h1>',
-     '<h1>Fêtes et mémoires, jour après jour</h1>'),
-    ('<p class="lede">Los esposos que se recuerdan cada día del año, de los santos a los siervos de Dios. Pase al día anterior o al siguiente con las flechas o deslizando hacia los costados.</p>',
-     '<p class="lede">Les époux dont on fait mémoire chaque jour de l’année, des saints aux serviteurs de Dieu. Passez au jour précédent ou suivant avec les flèches ou en glissant sur le côté.</p>'),
-    ('<label class="sr" for="cal-mes">Mes</label>',
-     '<label class="sr" for="cal-mes">Mois</label>'),
-    ('aria-label="Días del mes"',
-     'aria-label="Jours du mois"'),
     # Buscadores de Podcast y Películas
     ('placeholder="Nombre o palabra clave"', 'placeholder="Nom ou mot-clé"'),
     ('class="sr">Buscar episodios</label>', 'class="sr">Rechercher des épisodes</label>'),
