@@ -21,6 +21,8 @@ window.TRADUCCION = {
       .replace(/\bhijos\b/g, "enfants").replace(/\bhijo\b/g, "fils").replace(/\by\b/g, "et");
   },
   ui: {
+    // Calendario
+    "Día anterior": "Jour précédent", "Día siguiente": "Jour suivant", "Hoy": "Aujourd’hui", "Ir a hoy": "Aller à aujourd’hui", "1 matrimonio": "1 couple", "Ningún matrimonio tiene su fiesta o memoria este día.": "Aucun couple n’a sa fête ou sa mémoire ce jour-là.",
     "Ver todas": "Tout voir", "Ver menos": "Voir moins",
     "Galería": "Galerie", "{n} fotos": "{n} photos", "1 foto": "1 photo", "Ver foto {n}": "Voir la photo {n}", "Ver las fotos": "Voir les photos", "Cerrar": "Fermer", "Foto anterior": "Photo précédente", "Foto siguiente": "Photo suivante",
     "Santo": "Saint", "Santos": "Saints",

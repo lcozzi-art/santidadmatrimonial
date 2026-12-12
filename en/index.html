@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap">
-<link rel="stylesheet" href="../styles.css?v=2026-12-12-barolo2">
+<link rel="stylesheet" href="../styles.css?v=2026-12-12-calendario">
 </head>
 <body>
 <header class="top">
@@ -39,6 +39,7 @@
     </a>
     <nav class="nav" aria-label="Sections">
       <a href="#inicio" data-nav="inicio">Couples</a>
+      <a href="#calendario" data-nav="calendario">Calendar</a>
       <a href="#podcast" data-nav="podcast">Podcast</a>
       <a href="#peliculas" data-nav="peliculas">Films</a>
       <a href="#estadisticas" data-nav="estadisticas"><span class="nav-largo">By the numbers</span><span class="nav-corto">Numbers</span></a>
@@ -103,6 +104,21 @@
   <p class="conteo" id="conteo" aria-live="polite"></p>
   <div class="grid" id="grid"></div>
   <div class="mas"><button id="btn-mas" type="button" hidden>Show more</button></div>
+</main>
+
+<main id="vista-calendario" class="wrap" hidden>
+  <section class="intro">
+    <p class="eyebrow">Calendar</p>
+    <h1>Feasts and memorials, day by day</h1>
+    <p class="lede">The spouses remembered on each day of the year, from saints to servants of God. Move to the previous or next day with the arrows or by swiping sideways.</p>
+  </section>
+  <div class="cal-cab"></div>
+  <div class="cal-tira">
+    <label class="sr" for="cal-mes">Month</label>
+    <select class="cal-mes" id="cal-mes"></select>
+    <div class="cal-dias" role="group" aria-label="Days of the month"></div>
+  </div>
+  <div class="cal-lista"></div>
 </main>
 
 <main id="vista-podcast" class="wrap" hidden>
@@ -332,8 +348,8 @@
 <footer class="pie">
   <div class="wrap">Caminos de Santidad Matrimonial</div>
 </footer>
-<script src="../i18n-en.js?v=2026-12-12-barolo2"></script>
-<script src="../app.js?v=2026-12-12-barolo2"></script>
+<script src="../i18n-en.js?v=2026-12-12-calendario"></script>
+<script src="../app.js?v=2026-12-12-calendario"></script>
 <script data-goatcounter="https://lcozzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

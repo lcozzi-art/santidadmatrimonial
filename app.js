@@ -18,7 +18,7 @@
   function beatitudTxt(b) { return b ? b.split("/").map(function (x) { return tv("beatitudes", x.trim().toLowerCase()); }).join("/") : b; }
   var LOCALE = TR.locale || "es";
   // The Films tab is hidden in a translation that sets peliculas: false (no dubbed or subtitled versions yet).
-  var VISTAS = ["podcast", "peliculas", "libro", "estadisticas", "acerca"].filter(function (n) { return n !== "peliculas" || TR.peliculas !== false; });
+  var VISTAS = ["calendario", "podcast", "peliculas", "libro", "estadisticas", "acerca"].filter(function (n) { return n !== "peliculas" || TR.peliculas !== false; });
   if (TR.peliculas === false) document.querySelectorAll('[data-nav="peliculas"]').forEach(function (a) { a.remove(); });
 
   var ETAPAS = [
@@ -262,10 +262,122 @@
       '</div></div></div>';
   }
 
+  // Calendario: the fichas whose feast or memorial falls on one day, from santos down to siervos de Dios.
+  // ‹ ›, a sideways swipe or the ←/→ keys move to the previous or next day that has fichas;
+  // the strip of days under the date jumps to any day of the month (empty days included).
+  var DIAS_MES = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  var cal = { dia: null, porDia: {}, conFichas: [] };
+  function hoyOrden() { var d = new Date(); return (d.getMonth() + 1) * 100 + d.getDate(); }
+  function fechaTxt(o) {
+    var s = (o % 100) + " de " + MESES_LARGOS[Math.floor(o / 100) - 1].toLowerCase();
+    return TR.fecha ? TR.fecha(s) : s;
+  }
+  function iniciarCalendario() {
+    var orden = ETAPAS.map(function (e) { return e.cod; });
+    datos.forEach(function (m) { if (m.fiestaOrden) (cal.porDia[m.fiestaOrden] = cal.porDia[m.fiestaOrden] || []).push(m); });
+    Object.keys(cal.porDia).forEach(function (k) {
+      cal.porDia[k].sort(function (a, b) {
+        return orden.indexOf(a.proceso) - orden.indexOf(b.proceso) || (a.destacado || 1e9) - (b.destacado || 1e9) ||
+          b._peso - a._peso || a._orden.localeCompare(b._orden, LOCALE);
+      });
+    });
+    cal.conFichas = Object.keys(cal.porDia).map(Number).sort(function (a, b) { return a - b; });
+    var v = $("vista-calendario");
+    v.querySelector(".cal-cab").innerHTML =
+      '<button type="button" class="cal-flecha" data-cal="-1" aria-label="' + esc(t("Día anterior")) + '">‹</button>' +
+      '<div class="cal-hoy"><p class="eyebrow" id="cal-eyebrow"></p><h2 id="cal-fecha" aria-live="polite"></h2><p class="cal-cuenta" id="cal-cuenta"></p></div>' +
+      '<button type="button" class="cal-flecha" data-cal="1" aria-label="' + esc(t("Día siguiente")) + '">›</button>';
+    v.querySelector(".cal-mes").innerHTML = MESES_LARGOS.map(function (m, i) {
+      return '<option value="' + (i + 1) + '">' + esc(tv("meses", m)) + '</option>';
+    }).join("");
+    v.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-cal]"); if (b) { pasarDia(+b.dataset.cal); return; }
+      var d = ev.target.closest("[data-dia]"); if (d) irADia(+d.dataset.dia);
+    });
+    v.querySelector(".cal-mes").addEventListener("change", function () {
+      // Picking a month opens its first day with fichas (or day 1 if it has none).
+      var mes = +this.value, primero = cal.conFichas.find(function (o) { return Math.floor(o / 100) === mes; });
+      irADia(primero || mes * 100 + 1);
+    });
+    var x0 = null, y0 = 0;
+    v.addEventListener("touchstart", function (ev) {
+      x0 = ev.target.closest(".cal-dias, select") ? null : ev.touches[0].clientX; y0 = ev.touches[0].clientY;
+    }, { passive: true });
+    v.addEventListener("touchend", function (ev) {
+      if (x0 === null) return;
+      var dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) pasarDia(dx < 0 ? 1 : -1);
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (v.hidden || !$("ficha").hidden || visorAbierto() || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+      if (ev.target.closest && ev.target.closest("input, select, textarea")) return;
+      if (ev.key === "ArrowLeft") pasarDia(-1); else if (ev.key === "ArrowRight") pasarDia(1);
+    });
+    irADia(hoyOrden());
+  }
+  // Next (d = 1) or previous (d = -1) day with fichas, going round the year.
+  function pasarDia(d) {
+    var l = cal.conFichas, i;
+    if (!l.length) return;
+    if (d > 0) { i = l.findIndex(function (o) { return o > cal.dia; }); if (i < 0) i = 0; }
+    else { i = -1; l.forEach(function (o, j) { if (o < cal.dia) i = j; }); if (i < 0) i = l.length - 1; }
+    irADia(l[i], d);
+  }
+  function irADia(o, d) {
+    var cambiaMes = !cal.dia || Math.floor(cal.dia / 100) !== Math.floor(o / 100);
+    cal.dia = o;
+    var v = $("vista-calendario"), lista = cal.porDia[o] || [], mes = Math.floor(o / 100);
+    $("cal-eyebrow").textContent = o === hoyOrden() ? t("Hoy") : "";
+    $("cal-eyebrow").hidden = o !== hoyOrden();
+    $("cal-fecha").textContent = fechaTxt(o);
+    $("cal-cuenta").innerHTML = (lista.length === 1 ? esc(t("1 matrimonio")) : lista.length ? esc(t("{n} matrimonios", { n: lista.length })) : "") +
+      (o !== hoyOrden() ? '<button type="button" class="cal-ir-hoy" data-dia="' + hoyOrden() + '">' + esc(t("Ir a hoy")) + '</button>' : "");
+    v.querySelector(".cal-mes").value = mes;
+    var dias = v.querySelector(".cal-dias");
+    if (cambiaMes) {
+      var h = "";
+      for (var n = 1; n <= DIAS_MES[mes - 1]; n++) {
+        var k = mes * 100 + n, l = cal.porDia[k];
+        h += '<button type="button" class="cal-d' + (l ? '' : ' vacio') + (k === hoyOrden() ? ' hoy' : '') + '" data-dia="' + k + '"' +
+          (l ? ' style="--c:' + etapa(l[0]).c + '"' : '') + ' aria-label="' + esc(fechaTxt(k) + (l ? " · " + (l.length === 1 ? t("1 matrimonio") : t("{n} matrimonios", { n: l.length })) : "")) + '">' +
+          '<b>' + n + '</b><i></i></button>';
+      }
+      dias.innerHTML = h;
+    }
+    dias.querySelectorAll(".cal-d").forEach(function (b) {
+      var sel = +b.dataset.dia === o;
+      b.classList.toggle("sel", sel);
+      if (sel) b.setAttribute("aria-current", "date"); else b.removeAttribute("aria-current");
+    });
+    var b = dias.querySelector(".sel");
+    if (b && !v.hidden) dias.scrollTo({ left: b.offsetLeft - dias.clientWidth / 2 + b.offsetWidth / 2, behavior: cambiaMes ? "auto" : "smooth" });
+    else if (b) cal.centrar = true;
+    // Grouped by title, in ETAPAS order.
+    var html = "";
+    ETAPAS.forEach(function (e) {
+      var g = lista.filter(function (m) { return etapa(m) === e; });
+      if (!g.length) return;
+      html += '<section class="cal-grupo" style="--c:' + e.c + '"><h3><i></i>' + esc(e.plural) + '</h3>' +
+        '<div class="grid cal-grid">' + g.map(tarjeta).join("") + '</div></section>';
+    });
+    var cuerpo = v.querySelector(".cal-lista");
+    cuerpo.innerHTML = html || '<p class="cal-vacio">' + esc(t("Ningún matrimonio tiene su fiesta o memoria este día.")) + '</p>';
+    cuerpo.classList.remove("desde-der", "desde-izq");
+    if (d) { void cuerpo.offsetWidth; cuerpo.classList.add(d > 0 ? "desde-der" : "desde-izq"); }
+  }
+  // The strip can only scroll to the chosen day once the tab is visible.
+  function mostrarCalendario() {
+    if (!cal.centrar) return;
+    cal.centrar = false;
+    var dias = $("vista-calendario").querySelector(".cal-dias"), b = dias.querySelector(".sel");
+    if (b) dias.scrollLeft = b.offsetLeft - dias.clientWidth / 2 + b.offsetWidth / 2;
+  }
+
   var ultimaVista = "inicio";
   var TITULO = document.title;
   function mostrarVista(v) {
-    ["inicio", "podcast", "peliculas", "libro", "estadisticas", "acerca"].forEach(function (n) { $("vista-" + n).hidden = n !== v; });
+    ["inicio", "calendario", "podcast", "peliculas", "libro", "estadisticas", "acerca"].forEach(function (n) { $("vista-" + n).hidden = n !== v; });
+    if (v === "calendario") mostrarCalendario();
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       if (a.dataset.nav === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -623,6 +735,7 @@
       return [p.titulo, p.descripcion, m && m.nombres].join(" ");
     });
     pintarEstadisticas();
+    iniciarCalendario();
     fetch(BASE + "data/mundo.json?v=2026-11-07").then(function (r) { return r.json(); }).then(pintarMapa).catch(function () {
       $("est-mapa").textContent = t("No se pudo cargar el mapa.");
     });
