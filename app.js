@@ -678,6 +678,8 @@
       if (x) ["titulo", "nombres", "descripcion", "resumen", "cita"].forEach(function (k) { if (x[k] != null && m[k]) m[k] = x[k]; });
       // A language may keep its own video for a ficha (e.g. one in English).
       if (x && x.video) { m.video = x.video; m.videoId = x.videoId || null; }
+      // ...or its own main article (e.g. one in English); if it equals "Más información", that button is not repeated.
+      if (x && x.articulo) m.articulo = x.articulo;
       if (m.fiesta && TR.fecha) m.fiesta = TR.fecha(m.fiesta);
     });
     json.episodios.forEach(function (ep) {
@@ -905,7 +907,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-12-occhiena1";
+  var DATOS_V = "2026-12-13-doherty1";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
