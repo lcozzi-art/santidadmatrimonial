@@ -4504,5 +4504,63 @@
       "it": "Tomba di Teresa e Gutierre",
       "pt": "Túmulo de Teresa e Gutierre"
     }
+  ],
+  "301": [
+    {
+      "src": "img/galeria/301/1.jpg",
+      "texto": "Józef y Wiktoria Ulma",
+      "en": "Józef and Wiktoria Ulma",
+      "fr": "Józef et Wiktoria Ulma",
+      "it": "Józef e Wiktoria Ulma",
+      "pt": "Józef e Wiktoria Ulma"
+    },
+    {
+      "src": "img/galeria/301/2.jpg",
+      "texto": "Wiktoria Ulma",
+      "en": "Wiktoria Ulma",
+      "fr": "Wiktoria Ulma",
+      "it": "Wiktoria Ulma",
+      "pt": "Wiktoria Ulma"
+    },
+    {
+      "src": "img/galeria/301/3.jpg",
+      "texto": "Józef Ulma",
+      "en": "Józef Ulma",
+      "fr": "Józef Ulma",
+      "it": "Józef Ulma",
+      "pt": "Józef Ulma"
+    },
+    {
+      "src": "img/galeria/301/4.jpg",
+      "texto": "Los Ulma con sus hijos",
+      "en": "The Ulmas with their children",
+      "fr": "Les Ulma avec leurs enfants",
+      "it": "Gli Ulma con i loro figli",
+      "pt": "Os Ulma com seus filhos"
+    },
+    {
+      "src": "img/galeria/301/5.jpg",
+      "texto": "Wiktoria con sus hijos en Markowa",
+      "en": "Wiktoria with her children in Markowa",
+      "fr": "Wiktoria avec ses enfants à Markowa",
+      "it": "Wiktoria con i suoi figli a Markowa",
+      "pt": "Wiktoria com seus filhos em Markowa"
+    },
+    {
+      "src": "img/galeria/301/6.jpg",
+      "texto": "La casa de los Ulma en Markowa",
+      "en": "The Ulma home in Markowa",
+      "fr": "La maison des Ulma à Markowa",
+      "it": "La casa degli Ulma a Markowa",
+      "pt": "A casa dos Ulma em Markowa"
+    },
+    {
+      "src": "img/galeria/301/7.jpg",
+      "texto": "Retratos de la familia Ulma en una exposición",
+      "en": "Portraits of the Ulma family in an exhibition",
+      "fr": "Portraits de la famille Ulma dans une exposition",
+      "it": "Ritratti della famiglia Ulma in una mostra",
+      "pt": "Retratos da família Ulma em uma exposição"
+    }
   ]
 }
