@@ -4548,19 +4548,19 @@
     },
     {
       "src": "img/galeria/301/6.jpg",
-      "texto": "La casa de los Ulma en Markowa",
-      "en": "The Ulma home in Markowa",
-      "fr": "La maison des Ulma à Markowa",
-      "it": "La casa degli Ulma a Markowa",
-      "pt": "A casa dos Ulma em Markowa"
+      "texto": "La granja Ulma en Markowa",
+      "en": "The Ulma farm in Markowa",
+      "fr": "La ferme des Ulma à Markowa",
+      "it": "La fattoria degli Ulma a Markowa",
+      "pt": "A fazenda dos Ulma em Markowa"
     },
     {
       "src": "img/galeria/301/7.jpg",
-      "texto": "Retratos de la familia Ulma en una exposición",
-      "en": "Portraits of the Ulma family in an exhibition",
-      "fr": "Portraits de la famille Ulma dans une exposition",
-      "it": "Ritratti della famiglia Ulma in una mostra",
-      "pt": "Retratos da família Ulma em uma exposição"
+      "texto": "Museo memorial de la beatificación de la familia Ulma",
+      "en": "Memorial museum of the beatification of the Ulma family",
+      "fr": "Musée mémorial de la béatification de la famille Ulma",
+      "it": "Museo memoriale della beatificazione della famiglia Ulma",
+      "pt": "Museu memorial da beatificação da família Ulma"
     }
   ]
 }
