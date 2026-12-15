@@ -4470,5 +4470,39 @@
       "it": "Ruth negli ultimi anni · Fonte: Ruth V. K. Pakaluk Foundation",
       "pt": "Ruth em seus últimos anos · Fonte: Ruth V. K. Pakaluk Foundation"
     }
+  ],
+  "490": [
+    {
+      "src": "img/galeria/490/1.jpg",
+      "texto": "Doña Teresa Enríquez",
+      "en": "Doña Teresa Enríquez",
+      "fr": "Doña Teresa Enríquez",
+      "it": "Donna Teresa Enríquez",
+      "pt": "Dona Teresa Enríquez"
+    },
+    {
+      "src": "img/galeria/490/2.jpg",
+      "texto": "Doña Teresa Enríquez y la Colegiata de Torrijos",
+      "en": "Doña Teresa Enríquez and the Collegiate Church of Torrijos",
+      "fr": "Doña Teresa Enríquez et la collégiale de Torrijos",
+      "it": "Donna Teresa Enríquez e la Collegiata di Torrijos",
+      "pt": "Dona Teresa Enríquez e a Colegiada de Torrijos"
+    },
+    {
+      "src": "img/galeria/490/3.jpg",
+      "texto": "Restos incorruptos de doña Teresa Enríquez",
+      "en": "Incorrupt remains of Doña Teresa Enríquez",
+      "fr": "Restes incorrompus de Doña Teresa Enríquez",
+      "it": "Resti incorrotti di donna Teresa Enríquez",
+      "pt": "Restos incorruptos de dona Teresa Enríquez"
+    },
+    {
+      "src": "img/galeria/490/4.jpg",
+      "texto": "Tumba de Teresa y Gutierre",
+      "en": "Tomb of Teresa and Gutierre",
+      "fr": "Tombeau de Teresa et Gutierre",
+      "it": "Tomba di Teresa e Gutierre",
+      "pt": "Túmulo de Teresa e Gutierre"
+    }
   ]
 }
