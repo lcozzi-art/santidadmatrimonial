@@ -4760,5 +4760,47 @@
       "it": "La sezione di Parma dell’Associazione Medici Cattolici Italiani porta il suo nome",
       "pt": "A seção de Parma da Associação dos Médicos Católicos Italianos leva o seu nome"
     }
+  ],
+  "302": [
+    {
+      "src": "img/galeria/302/1.jpg",
+      "texto": "Estatua de Justo Takayama",
+      "en": "Statue of Justo Takayama",
+      "fr": "Statue de Justo Takayama",
+      "it": "Statua di Giusto Takayama",
+      "pt": "Estátua de Justo Takayama"
+    },
+    {
+      "src": "img/galeria/302/2.jpg",
+      "texto": "Takayama Ukon como samurái, en un grabado japonés del siglo XIX",
+      "en": "Takayama Ukon as a samurai, in a 19th-century Japanese woodblock print",
+      "fr": "Takayama Ukon en samouraï, dans une estampe japonaise du XIXᵉ siècle",
+      "it": "Takayama Ukon come samurai, in una stampa giapponese del XIX secolo",
+      "pt": "Takayama Ukon como samurai, numa gravura japonesa do século XIX"
+    },
+    {
+      "src": "img/galeria/302/3.jpg",
+      "texto": "Justo abrazado a la cruz, con sus armas a los pies; grabado de un jesuita (1615)",
+      "en": "Justo embracing the cross, with his weapons at his feet; engraving by a Jesuit (1615)",
+      "fr": "Justo embrassant la croix, ses armes à ses pieds ; gravure d’un jésuite (1615)",
+      "it": "Giusto abbracciato alla croce, con le armi ai suoi piedi; incisione di un gesuita (1615)",
+      "pt": "Justo abraçado à cruz, com as armas a seus pés; gravura de um jesuíta (1615)"
+    },
+    {
+      "src": "img/galeria/302/4.jpg",
+      "texto": "Justo Takayama con el crucifijo",
+      "en": "Justo Takayama with the crucifix",
+      "fr": "Justo Takayama avec le crucifix",
+      "it": "Giusto Takayama con il crocifisso",
+      "pt": "Justo Takayama com o crucifixo"
+    },
+    {
+      "src": "img/galeria/302/5.jpg",
+      "texto": "Batalla de Shizugatake (1583), en la que combatió Justo",
+      "en": "Battle of Shizugatake (1583), in which Justo fought",
+      "fr": "Bataille de Shizugatake (1583), où combattit Justo",
+      "it": "Battaglia di Shizugatake (1583), nella quale combatté Giusto",
+      "pt": "Batalha de Shizugatake (1583), na qual Justo combateu"
+    }
   ]
 }
