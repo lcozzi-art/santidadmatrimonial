@@ -4644,5 +4644,71 @@
       "it": "Gérard Fesch, figlio di Jacques, con il suo libro",
       "pt": "Gérard Fesch, filho de Jacques, com seu livro"
     }
+  ],
+  "486": [
+    {
+      "src": "img/galeria/486/1.jpg",
+      "texto": "Boda de Stanisława y Bronisław, 1916",
+      "en": "Wedding of Stanisława and Bronisław, 1916",
+      "fr": "Mariage de Stanisława et Bronisław, 1916",
+      "it": "Nozze di Stanisława e Bronisław, 1916",
+      "pt": "Casamento de Stanisława e Bronisław, 1916"
+    },
+    {
+      "src": "img/galeria/486/2.jpg",
+      "texto": "Stanisława en su juventud",
+      "en": "Stanisława in her youth",
+      "fr": "Stanisława dans sa jeunesse",
+      "it": "Stanisława in gioventù",
+      "pt": "Stanisława na juventude"
+    },
+    {
+      "src": "img/galeria/486/3.jpg",
+      "texto": "Stanisława y Bronisław con sus cuatro hijos",
+      "en": "Stanisława and Bronisław with their four children",
+      "fr": "Stanisława et Bronisław avec leurs quatre enfants",
+      "it": "Stanisława e Bronisław con i loro quattro figli",
+      "pt": "Stanisława e Bronisław com seus quatro filhos"
+    },
+    {
+      "src": "img/galeria/486/4.jpg",
+      "texto": "Entrada del campo de Auschwitz-Birkenau",
+      "en": "Entrance to the Auschwitz-Birkenau camp",
+      "fr": "Entrée du camp d'Auschwitz-Birkenau",
+      "it": "Ingresso del campo di Auschwitz-Birkenau",
+      "pt": "Entrada do campo de Auschwitz-Birkenau"
+    },
+    {
+      "src": "img/galeria/486/5.jpg",
+      "texto": "Stanisława Leszczyńska, partera",
+      "en": "Stanisława Leszczyńska, midwife",
+      "fr": "Stanisława Leszczyńska, sage-femme",
+      "it": "Stanisława Leszczyńska, ostetrica",
+      "pt": "Stanisława Leszczyńska, parteira"
+    },
+    {
+      "src": "img/galeria/486/6.jpg",
+      "texto": "Stanisława con otras parteras",
+      "en": "Stanisława with other midwives",
+      "fr": "Stanisława avec d'autres sages-femmes",
+      "it": "Stanisława con altre ostetriche",
+      "pt": "Stanisława com outras parteiras"
+    },
+    {
+      "src": "img/galeria/486/7.jpg",
+      "texto": "Stanisława en sus últimos años",
+      "en": "Stanisława in her later years",
+      "fr": "Stanisława dans ses dernières années",
+      "it": "Stanisława negli ultimi anni",
+      "pt": "Stanisława em seus últimos anos"
+    },
+    {
+      "src": "img/galeria/486/8.jpg",
+      "texto": "Estatua de Stanisława Leszczyńska, prisionera de Auschwitz",
+      "en": "Statue of Stanisława Leszczyńska, prisoner of Auschwitz",
+      "fr": "Statue de Stanisława Leszczyńska, prisonnière d'Auschwitz",
+      "it": "Statua di Stanisława Leszczyńska, prigioniera di Auschwitz",
+      "pt": "Estátua de Stanisława Leszczyńska, prisioneira de Auschwitz"
+    }
   ]
 }
