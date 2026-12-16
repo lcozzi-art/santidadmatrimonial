@@ -4706,5 +4706,59 @@
       "it": "Statua di Stanisława Leszczyńska, prigioniera di Auschwitz",
       "pt": "Estátua de Stanisława Leszczyńska, prisioneira de Auschwitz"
     }
+  ],
+  "223": [
+    {
+      "src": "img/galeria/223/1.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/223/2.jpg",
+      "texto": "Giancarlo con su hermana Rosangela y su esposa Anna (1968)",
+      "en": "Giancarlo with his sister Rosangela and his wife Anna (1968)",
+      "fr": "Giancarlo avec sa sœur Rosangela et son épouse Anna (1968)",
+      "it": "Giancarlo con la sorella Rosangela e la moglie Anna (1968)",
+      "pt": "Giancarlo com sua irmã Rosangela e sua esposa Anna (1968)"
+    },
+    {
+      "src": "img/galeria/223/3.jpg",
+      "texto": "Giancarlo amaba la montaña",
+      "en": "Giancarlo loved the mountains",
+      "fr": "Giancarlo aimait la montagne",
+      "it": "Giancarlo amava la montagna",
+      "pt": "Giancarlo amava as montanhas"
+    },
+    {
+      "src": "img/galeria/223/4.jpg",
+      "texto": "Giancarlo en la Clínica Mayo de Rochester (Minnesota)",
+      "en": "Giancarlo at the Mayo Clinic in Rochester (Minnesota)",
+      "fr": "Giancarlo à la Mayo Clinic de Rochester (Minnesota)",
+      "it": "Giancarlo alla Mayo Clinic di Rochester (Minnesota)",
+      "pt": "Giancarlo na Clínica Mayo de Rochester (Minnesota)"
+    },
+    {
+      "src": "img/galeria/223/5.jpg",
+      "texto": "Giancarlo con un paciente y la frase que exhibía en su consultorio",
+      "en": "Giancarlo with a patient, and the motto he displayed in his office",
+      "fr": "Giancarlo avec un patient, et la phrase qu’il affichait dans son cabinet",
+      "it": "Giancarlo con un paziente e la frase che esponeva nel suo studio",
+      "pt": "Giancarlo com um paciente e a frase que exibia em seu consultório"
+    },
+    {
+      "src": "img/galeria/223/6.jpg",
+      "texto": "Postal desde San Francisco, de su puño y letra (1968)",
+      "en": "Postcard from San Francisco, in his own handwriting (1968)",
+      "fr": "Carte postale de San Francisco, de sa propre main (1968)",
+      "it": "Cartolina da San Francisco, di suo pugno (1968)",
+      "pt": "Cartão-postal de São Francisco, de próprio punho (1968)"
+    },
+    {
+      "src": "img/galeria/223/7.jpg",
+      "texto": "La sección de Parma de la Asociación de Médicos Católicos Italianos lleva su nombre",
+      "en": "The Parma section of the Italian Catholic Physicians’ Association bears his name",
+      "fr": "La section de Parme de l’Association des médecins catholiques italiens porte son nom",
+      "it": "La sezione di Parma dell’Associazione Medici Cattolici Italiani porta il suo nome",
+      "pt": "A seção de Parma da Associação dos Médicos Católicos Italianos leva o seu nome"
+    }
   ]
 }
