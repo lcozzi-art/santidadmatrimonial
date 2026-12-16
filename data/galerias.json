@@ -4582,19 +4582,67 @@
     },
     {
       "src": "img/galeria/274/3.jpg",
-      "texto": "Jacques Fesch",
-      "en": "Jacques Fesch",
-      "fr": "Jacques Fesch",
-      "it": "Jacques Fesch",
-      "pt": "Jacques Fesch"
+      "texto": "Jacques Fesch tras su detención, 1954",
+      "en": "Jacques Fesch after his arrest, 1954",
+      "fr": "Jacques Fesch après son arrestation, 1954",
+      "it": "Jacques Fesch dopo l'arresto, 1954",
+      "pt": "Jacques Fesch após sua prisão, 1954"
     },
     {
       "src": "img/galeria/274/4.jpg",
+      "texto": "Jacques Fesch tras su detención, 1954",
+      "en": "Jacques Fesch after his arrest, 1954",
+      "fr": "Jacques Fesch après son arrestation, 1954",
+      "it": "Jacques Fesch dopo l'arresto, 1954",
+      "pt": "Jacques Fesch após sua prisão, 1954"
+    },
+    {
+      "src": "img/galeria/274/5.jpg",
+      "texto": "Jacques Fesch tras su detención, 1954",
+      "en": "Jacques Fesch after his arrest, 1954",
+      "fr": "Jacques Fesch après son arrestation, 1954",
+      "it": "Jacques Fesch dopo l'arresto, 1954",
+      "pt": "Jacques Fesch após sua prisão, 1954"
+    },
+    {
+      "src": "img/galeria/274/6.jpg",
+      "texto": "Jacques Fesch tras su detención, 1954",
+      "en": "Jacques Fesch after his arrest, 1954",
+      "fr": "Jacques Fesch après son arrestation, 1954",
+      "it": "Jacques Fesch dopo l'arresto, 1954",
+      "pt": "Jacques Fesch após sua prisão, 1954"
+    },
+    {
+      "src": "img/galeria/274/7.jpg",
       "texto": "Ficha policial de Jacques Fesch, 1954",
       "en": "Police record photo of Jacques Fesch, 1954",
       "fr": "Photo anthropométrique de Jacques Fesch, 1954",
       "it": "Foto segnaletica di Jacques Fesch, 1954",
       "pt": "Foto de ficha policial de Jacques Fesch, 1954"
+    },
+    {
+      "src": "img/galeria/274/8.jpg",
+      "texto": "Jacques Fesch y la guillotina",
+      "en": "Jacques Fesch and the guillotine",
+      "fr": "Jacques Fesch et la guillotine",
+      "it": "Jacques Fesch e la ghigliottina",
+      "pt": "Jacques Fesch e a guilhotina"
+    },
+    {
+      "src": "img/galeria/274/9.jpg",
+      "texto": "Estampa del siervo de Dios Jacques Fesch",
+      "en": "Holy card of the Servant of God Jacques Fesch",
+      "fr": "Image pieuse du serviteur de Dieu Jacques Fesch",
+      "it": "Santino del servo di Dio Jacques Fesch",
+      "pt": "Santinho do servo de Deus Jacques Fesch"
+    },
+    {
+      "src": "img/galeria/274/10.jpg",
+      "texto": "Gérard Fesch, hijo de Jacques, con su libro",
+      "en": "Gérard Fesch, Jacques's son, with his book",
+      "fr": "Gérard Fesch, fils de Jacques, avec son livre",
+      "it": "Gérard Fesch, figlio di Jacques, con il suo libro",
+      "pt": "Gérard Fesch, filho de Jacques, com seu livro"
     }
   ]
 }
