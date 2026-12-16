@@ -4710,11 +4710,7 @@
   "223": [
     {
       "src": "img/galeria/223/1.jpg",
-      "texto": "Retrato coloreado",
-      "en": "Colorized portrait",
-      "fr": "Portrait colorisé",
-      "it": "Ritratto colorato",
-      "pt": "Retrato colorizado"
+      "texto": ""
     },
     {
       "src": "img/galeria/223/2.jpg",
@@ -4726,35 +4722,35 @@
     },
     {
       "src": "img/galeria/223/3.jpg",
-      "texto": "Giancarlo en la montaña",
-      "en": "Giancarlo in the mountains",
-      "fr": "Giancarlo à la montagne",
-      "it": "Giancarlo in montagna",
-      "pt": "Giancarlo nas montanhas"
+      "texto": "Giancarlo amaba la montaña",
+      "en": "Giancarlo loved the mountains",
+      "fr": "Giancarlo aimait la montagne",
+      "it": "Giancarlo amava la montagna",
+      "pt": "Giancarlo amava as montanhas"
     },
     {
       "src": "img/galeria/223/4.jpg",
-      "texto": "Giancarlo trabajando en el hospital",
-      "en": "Giancarlo at work in the hospital",
-      "fr": "Giancarlo au travail à l’hôpital",
-      "it": "Giancarlo al lavoro in ospedale",
-      "pt": "Giancarlo trabalhando no hospital"
+      "texto": "Giancarlo en la Clínica Mayo de Rochester (Minnesota)",
+      "en": "Giancarlo at the Mayo Clinic in Rochester (Minnesota)",
+      "fr": "Giancarlo à la Mayo Clinic de Rochester (Minnesota)",
+      "it": "Giancarlo alla Mayo Clinic di Rochester (Minnesota)",
+      "pt": "Giancarlo na Clínica Mayo de Rochester (Minnesota)"
     },
     {
       "src": "img/galeria/223/5.jpg",
-      "texto": "Giancarlo con un pequeño paciente",
-      "en": "Giancarlo with a young patient",
-      "fr": "Giancarlo avec un jeune patient",
-      "it": "Giancarlo con un piccolo paziente",
-      "pt": "Giancarlo com um pequeno paciente"
+      "texto": "Giancarlo con un paciente y la frase que exhibía en su consultorio",
+      "en": "Giancarlo with a patient, and the motto he displayed in his office",
+      "fr": "Giancarlo avec un patient, et la phrase qu’il affichait dans son cabinet",
+      "it": "Giancarlo con un paziente e la frase che esponeva nel suo studio",
+      "pt": "Giancarlo com um paciente e a frase que exibia em seu consultório"
     },
     {
       "src": "img/galeria/223/6.jpg",
-      "texto": "Postal desde San Francisco (1968): «Arremángate y ven, muchacho. Aquí hay pan y gloria para todos»",
-      "en": "Postcard from San Francisco (1968): “Roll up your sleeves and come, boy. Here there is bread and glory for all”",
-      "fr": "Carte postale de San Francisco (1968) : « Retrousse tes manches et viens, mon garçon. Ici, il y a du pain et de la gloire pour tous »",
-      "it": "Cartolina da San Francisco (1968): «Rimboccati le maniche e vieni, ragazzo. Qui c’è pane e gloria per tutti»",
-      "pt": "Cartão-postal de São Francisco (1968): “Arregace as mangas e venha, rapaz. Aqui há pão e glória para todos”"
+      "texto": "Postal desde San Francisco, de su puño y letra (1968)",
+      "en": "Postcard from San Francisco, in his own handwriting (1968)",
+      "fr": "Carte postale de San Francisco, de sa propre main (1968)",
+      "it": "Cartolina da San Francisco, di suo pugno (1968)",
+      "pt": "Cartão-postal de São Francisco, de próprio punho (1968)"
     },
     {
       "src": "img/galeria/223/7.jpg",
