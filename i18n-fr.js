@@ -14,7 +14,7 @@ window.TRADUCCION = {
   },
   // "4 hijos y 25 años de matrimonio" -> "4 enfants et 25 ans de mariage"
   familia: function (s) {
-    return s.replace(/(\d+) años de matrimonio/g, "$1 ans de mariage").replace(/años de casado/g, "ans de mariage")
+    return s.replace(/pocas horas de matrimonio/g, "quelques heures de mariage").replace(/(\d+) años de matrimonio/g, "$1 ans de mariage").replace(/años de casado/g, "ans de mariage")
       .replace(/años entre ambos matrimonios/g, "ans entre les deux mariages").replace(/meses de matrimonio/g, "mois de mariage")
       .replace(/hijo biológico y (\d+) adoptados/g, "enfant biologique et $1 adoptés").replace(/hijos sacerdotes/g, "fils prêtres")
       .replace(/\(aprox\)/g, "(env.)").replace(/\bhijas\b/g, "filles").replace(/\bhija\b/g, "fille")
