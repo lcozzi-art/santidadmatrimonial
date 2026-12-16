@@ -4710,6 +4710,14 @@
   "223": [
     {
       "src": "img/galeria/223/1.jpg",
+      "texto": "Retrato coloreado",
+      "en": "Colorized portrait",
+      "fr": "Portrait colorisé",
+      "it": "Ritratto colorato",
+      "pt": "Retrato colorizado"
+    },
+    {
+      "src": "img/galeria/223/2.jpg",
       "texto": "Giancarlo con su hermana Rosangela y su esposa Anna (1968)",
       "en": "Giancarlo with his sister Rosangela and his wife Anna (1968)",
       "fr": "Giancarlo avec sa sœur Rosangela et son épouse Anna (1968)",
@@ -4717,12 +4725,44 @@
       "pt": "Giancarlo com sua irmã Rosangela e sua esposa Anna (1968)"
     },
     {
-      "src": "img/galeria/223/2.jpg",
+      "src": "img/galeria/223/3.jpg",
       "texto": "Giancarlo en la montaña",
       "en": "Giancarlo in the mountains",
       "fr": "Giancarlo à la montagne",
       "it": "Giancarlo in montagna",
       "pt": "Giancarlo nas montanhas"
+    },
+    {
+      "src": "img/galeria/223/4.jpg",
+      "texto": "Giancarlo trabajando en el hospital",
+      "en": "Giancarlo at work in the hospital",
+      "fr": "Giancarlo au travail à l’hôpital",
+      "it": "Giancarlo al lavoro in ospedale",
+      "pt": "Giancarlo trabalhando no hospital"
+    },
+    {
+      "src": "img/galeria/223/5.jpg",
+      "texto": "Giancarlo con un pequeño paciente",
+      "en": "Giancarlo with a young patient",
+      "fr": "Giancarlo avec un jeune patient",
+      "it": "Giancarlo con un piccolo paziente",
+      "pt": "Giancarlo com um pequeno paciente"
+    },
+    {
+      "src": "img/galeria/223/6.jpg",
+      "texto": "Postal desde San Francisco (1968): «Arremángate y ven, muchacho. Aquí hay pan y gloria para todos»",
+      "en": "Postcard from San Francisco (1968): “Roll up your sleeves and come, boy. Here there is bread and glory for all”",
+      "fr": "Carte postale de San Francisco (1968) : « Retrousse tes manches et viens, mon garçon. Ici, il y a du pain et de la gloire pour tous »",
+      "it": "Cartolina da San Francisco (1968): «Rimboccati le maniche e vieni, ragazzo. Qui c’è pane e gloria per tutti»",
+      "pt": "Cartão-postal de São Francisco (1968): “Arregace as mangas e venha, rapaz. Aqui há pão e glória para todos”"
+    },
+    {
+      "src": "img/galeria/223/7.jpg",
+      "texto": "La sección de Parma de la Asociación de Médicos Católicos Italianos lleva su nombre",
+      "en": "The Parma section of the Italian Catholic Physicians’ Association bears his name",
+      "fr": "La section de Parme de l’Association des médecins catholiques italiens porte son nom",
+      "it": "La sezione di Parma dell’Associazione Medici Cattolici Italiani porta il suo nome",
+      "pt": "A seção de Parma da Associação dos Médicos Católicos Italianos leva o seu nome"
     }
   ]
 }
