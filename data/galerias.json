@@ -4706,5 +4706,23 @@
       "it": "Statua di Stanisława Leszczyńska, prigioniera di Auschwitz",
       "pt": "Estátua de Stanisława Leszczyńska, prisioneira de Auschwitz"
     }
+  ],
+  "223": [
+    {
+      "src": "img/galeria/223/1.jpg",
+      "texto": "Giancarlo con su hermana Rosangela y su esposa Anna (1968)",
+      "en": "Giancarlo with his sister Rosangela and his wife Anna (1968)",
+      "fr": "Giancarlo avec sa sœur Rosangela et son épouse Anna (1968)",
+      "it": "Giancarlo con la sorella Rosangela e la moglie Anna (1968)",
+      "pt": "Giancarlo com sua irmã Rosangela e sua esposa Anna (1968)"
+    },
+    {
+      "src": "img/galeria/223/2.jpg",
+      "texto": "Giancarlo en la montaña",
+      "en": "Giancarlo in the mountains",
+      "fr": "Giancarlo à la montagne",
+      "it": "Giancarlo in montagna",
+      "pt": "Giancarlo nas montanhas"
+    }
   ]
 }
