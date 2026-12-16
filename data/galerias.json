@@ -4562,5 +4562,39 @@
       "it": "Museo memoriale della beatificazione della famiglia Ulma",
       "pt": "Museu memorial da beatificação da família Ulma"
     }
+  ],
+  "274": [
+    {
+      "src": "img/galeria/274/1.jpg",
+      "texto": "Jacques y Pierrette",
+      "en": "Jacques and Pierrette",
+      "fr": "Jacques et Pierrette",
+      "it": "Jacques e Pierrette",
+      "pt": "Jacques e Pierrette"
+    },
+    {
+      "src": "img/galeria/274/2.jpg",
+      "texto": "Fesch con Pierrette y su suegro",
+      "en": "Fesch with Pierrette and his father-in-law",
+      "fr": "Fesch avec Pierrette et son beau-père",
+      "it": "Fesch con Pierrette e il suocero",
+      "pt": "Fesch com Pierrette e o sogro"
+    },
+    {
+      "src": "img/galeria/274/3.jpg",
+      "texto": "Jacques Fesch",
+      "en": "Jacques Fesch",
+      "fr": "Jacques Fesch",
+      "it": "Jacques Fesch",
+      "pt": "Jacques Fesch"
+    },
+    {
+      "src": "img/galeria/274/4.jpg",
+      "texto": "Ficha policial de Jacques Fesch, 1954",
+      "en": "Police record photo of Jacques Fesch, 1954",
+      "fr": "Photo anthropométrique de Jacques Fesch, 1954",
+      "it": "Foto segnaletica di Jacques Fesch, 1954",
+      "pt": "Foto de ficha policial de Jacques Fesch, 1954"
+    }
   ]
 }
