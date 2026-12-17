@@ -4764,19 +4764,19 @@
   "302": [
     {
       "src": "img/galeria/302/1.jpg",
-      "texto": "Takayama Ukon como samurái, en un grabado japonés del siglo XIX",
-      "en": "Takayama Ukon as a samurai, in a 19th-century Japanese woodblock print",
-      "fr": "Takayama Ukon en samouraï, dans une estampe japonaise du XIXᵉ siècle",
-      "it": "Takayama Ukon come samurai, in una stampa giapponese del XIX secolo",
-      "pt": "Takayama Ukon como samurai, numa gravura japonesa do século XIX"
+      "texto": "Takayama Ukon samurái, grabado japonés del siglo XIX",
+      "en": "Takayama Ukon as a samurai, 19th-century Japanese woodblock print",
+      "fr": "Takayama Ukon en samouraï, estampe japonaise du XIXᵉ siècle",
+      "it": "Takayama Ukon samurai, stampa giapponese del XIX secolo",
+      "pt": "Takayama Ukon samurai, gravura japonesa do século XIX"
     },
     {
       "src": "img/galeria/302/2.jpg",
-      "texto": "Justo abrazado a la cruz, con sus armas a los pies; grabado de un jesuita (1615)",
-      "en": "Justo embracing the cross, with his weapons at his feet; engraving by a Jesuit (1615)",
-      "fr": "Justo embrassant la croix, ses armes à ses pieds ; gravure d’un jésuite (1615)",
-      "it": "Giusto abbracciato alla croce, con le armi ai suoi piedi; incisione di un gesuita (1615)",
-      "pt": "Justo abraçado à cruz, com as armas a seus pés; gravura de um jesuíta (1615)"
+      "texto": "Justo abrazado a la cruz y sus armas abandonadas; grabado jesuita (1615)",
+      "en": "Justo embracing the cross, his weapons cast aside; Jesuit engraving (1615)",
+      "fr": "Justo embrassant la croix, ses armes abandonnées ; gravure jésuite (1615)",
+      "it": "Giusto abbracciato alla croce e le sue armi abbandonate; incisione gesuita (1615)",
+      "pt": "Justo abraçado à cruz e suas armas abandonadas; gravura jesuíta (1615)"
     },
     {
       "src": "img/galeria/302/3.jpg",
@@ -4788,19 +4788,11 @@
     },
     {
       "src": "img/galeria/302/4.jpg",
-      "texto": "Justo Takayama con el crucifijo",
-      "en": "Justo Takayama with the crucifix",
-      "fr": "Justo Takayama avec le crucifix",
-      "it": "Giusto Takayama con il crocifisso",
-      "pt": "Justo Takayama com o crucifixo"
+      "texto": ""
     },
     {
       "src": "img/galeria/302/5.jpg",
-      "texto": "Estatua de Justo Takayama arrodillado",
-      "en": "Statue of Justo Takayama kneeling",
-      "fr": "Statue de Justo Takayama agenouillé",
-      "it": "Statua di Giusto Takayama in ginocchio",
-      "pt": "Estátua de Justo Takayama ajoelhado"
+      "texto": ""
     },
     {
       "src": "img/galeria/302/6.jpg",
@@ -4812,11 +4804,7 @@
     },
     {
       "src": "img/galeria/302/7.jpg",
-      "texto": "Retrato de Justo Takayama",
-      "en": "Portrait of Justo Takayama",
-      "fr": "Portrait de Justo Takayama",
-      "it": "Ritratto di Giusto Takayama",
-      "pt": "Retrato de Justo Takayama"
+      "texto": ""
     }
   ]
 }
