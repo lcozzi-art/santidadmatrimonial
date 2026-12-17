@@ -4788,6 +4788,14 @@
     },
     {
       "src": "img/galeria/302/4.jpg",
+      "texto": "Estatua de Justo Takayama en la plaza Dilao, Manila",
+      "en": "Statue of Justo Takayama in Plaza Dilao, Manila",
+      "fr": "Statue de Justo Takayama sur la place Dilao, à Manille",
+      "it": "Statua di Giusto Takayama in piazza Dilao, a Manila",
+      "pt": "Estátua de Justo Takayama na praça Dilao, em Manila"
+    },
+    {
+      "src": "img/galeria/302/5.jpg",
       "texto": "Justo Takayama con el crucifijo",
       "en": "Justo Takayama with the crucifix",
       "fr": "Justo Takayama avec le crucifix",
@@ -4795,12 +4803,28 @@
       "pt": "Justo Takayama com o crucifixo"
     },
     {
-      "src": "img/galeria/302/5.jpg",
+      "src": "img/galeria/302/6.jpg",
+      "texto": "Estatua de Justo Takayama arrodillado",
+      "en": "Statue of Justo Takayama kneeling",
+      "fr": "Statue de Justo Takayama agenouillé",
+      "it": "Statua di Giusto Takayama in ginocchio",
+      "pt": "Estátua de Justo Takayama ajoelhado"
+    },
+    {
+      "src": "img/galeria/302/7.jpg",
       "texto": "Batalla de Shizugatake (1583), en la que combatió Justo",
       "en": "Battle of Shizugatake (1583), in which Justo fought",
       "fr": "Bataille de Shizugatake (1583), où combattit Justo",
       "it": "Battaglia di Shizugatake (1583), nella quale combatté Giusto",
       "pt": "Batalha de Shizugatake (1583), na qual Justo combateu"
+    },
+    {
+      "src": "img/galeria/302/8.jpg",
+      "texto": "Retrato de Justo Takayama",
+      "en": "Portrait of Justo Takayama",
+      "fr": "Portrait de Justo Takayama",
+      "it": "Ritratto di Giusto Takayama",
+      "pt": "Retrato de Justo Takayama"
     }
   ]
 }
