@@ -4902,14 +4902,6 @@
     },
     {
       "src": "img/galeria/371/3.jpg",
-      "texto": "Retrato de Cecilia",
-      "en": "Portrait of Cecilia",
-      "fr": "Portrait de Cecilia",
-      "it": "Ritratto di Cecilia",
-      "pt": "Retrato de Cecília"
-    },
-    {
-      "src": "img/galeria/371/4.jpg",
       "texto": "Cecilia en una reunión familiar",
       "en": "Cecilia at a family gathering",
       "fr": "Cecilia lors d'une réunion de famille",
@@ -4917,7 +4909,7 @@
       "pt": "Cecília numa reunião de família"
     },
     {
-      "src": "img/galeria/371/5.jpg",
+      "src": "img/galeria/371/4.jpg",
       "texto": "Cecilia con su madre, Angelita",
       "en": "Cecilia with her mother, Angelita",
       "fr": "Cecilia avec sa mère, Angelita",
@@ -4925,7 +4917,7 @@
       "pt": "Cecília com a mãe, Angelita"
     },
     {
-      "src": "img/galeria/371/6.jpg",
+      "src": "img/galeria/371/5.jpg",
       "texto": "Cecilia con su hija Agustina",
       "en": "Cecilia with her daughter Agustina",
       "fr": "Cecilia avec sa fille Agustina",
@@ -4933,8 +4925,16 @@
       "pt": "Cecília com a filha Agustina"
     },
     {
-      "src": "img/galeria/371/7.jpg",
+      "src": "img/galeria/371/6.jpg",
       "texto": ""
+    },
+    {
+      "src": "img/galeria/371/7.jpg",
+      "texto": "Retrato de Cecilia",
+      "en": "Portrait of Cecilia",
+      "fr": "Portrait de Cecilia",
+      "it": "Ritratto di Cecilia",
+      "pt": "Retrato de Cecília"
     },
     {
       "src": "img/galeria/371/8.jpg",
