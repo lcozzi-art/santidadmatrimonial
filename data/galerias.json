@@ -4828,7 +4828,11 @@
     },
     {
       "src": "img/galeria/54/2.jpg",
-      "texto": ""
+      "texto": "Conferencia de Moro en el 7º congreso de la Democracia Cristiana",
+      "en": "Moro speaking at the 7th Christian Democracy congress",
+      "fr": "Discours de Moro au 7e congrès de la Démocratie chrétienne",
+      "it": "Intervento di Moro al VII congresso della Democrazia Cristiana",
+      "pt": "Conferência de Moro no 7º congresso da Democracia Cristã"
     },
     {
       "src": "img/galeria/54/3.jpg",
@@ -4860,15 +4864,19 @@
     },
     {
       "src": "img/galeria/54/8.jpg",
-      "texto": ""
+      "texto": "Aldo con su nieto Luca",
+      "en": "Aldo with his grandson Luca",
+      "fr": "Aldo avec son petit-fils Luca",
+      "it": "Aldo con il nipote Luca",
+      "pt": "Aldo com o neto Luca"
     },
     {
       "src": "img/galeria/54/9.jpg",
-      "texto": "Moro mostrando el diario La Repubblica del día anterior como evidencia de vida",
-      "en": "Moro holding the previous day's La Repubblica as proof of life",
-      "fr": "Moro montrant La Repubblica de la veille comme preuve de vie",
-      "it": "Moro mostra La Repubblica del giorno prima come prova in vita",
-      "pt": "Moro mostrando o jornal La Repubblica do dia anterior como prova de vida"
+      "texto": "Moro cautivo mostrando el diario La Repubblica del día anterior como prueba de vida",
+      "en": "Moro in captivity holding the previous day's La Repubblica as proof of life",
+      "fr": "Moro captif montrant La Repubblica de la veille comme preuve de vie",
+      "it": "Moro prigioniero mostra La Repubblica del giorno prima come prova in vita",
+      "pt": "Moro cativo mostrando o jornal La Repubblica do dia anterior como prova de vida"
     },
     {
       "src": "img/galeria/54/10.jpg",
