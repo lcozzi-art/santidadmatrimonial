@@ -4816,5 +4816,67 @@
       "src": "img/galeria/420/2.jpg",
       "texto": ""
     }
+  ],
+  "54": [
+    {
+      "src": "img/galeria/54/1.jpg",
+      "texto": "Casamiento de Aldo y Eleonora · Montemarciano (Ancona), 5 de abril de 1945",
+      "en": "Wedding of Aldo and Eleonora · Montemarciano (Ancona), April 5, 1945",
+      "fr": "Mariage d'Aldo et Eleonora · Montemarciano (Ancône), 5 avril 1945",
+      "it": "Matrimonio di Aldo ed Eleonora · Montemarciano (Ancona), 5 aprile 1945",
+      "pt": "Casamento de Aldo e Eleonora · Montemarciano (Ancona), 5 de abril de 1945"
+    },
+    {
+      "src": "img/galeria/54/2.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/54/3.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/54/4.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/54/5.jpg",
+      "texto": "Con Pablo VI, Eleonora y sus hijos · Vaticano, 20 de enero de 1964",
+      "en": "With Paul VI, Eleonora and their children · Vatican, January 20, 1964",
+      "fr": "Avec Paul VI, Eleonora et leurs enfants · Vatican, 20 janvier 1964",
+      "it": "Con Paolo VI, Eleonora e i figli · Vaticano, 20 gennaio 1964",
+      "pt": "Com Paulo VI, Eleonora e os filhos · Vaticano, 20 de janeiro de 1964"
+    },
+    {
+      "src": "img/galeria/54/6.jpg",
+      "texto": "Aldo Moro con su esposa",
+      "en": "Aldo Moro with his wife",
+      "fr": "Aldo Moro avec son épouse",
+      "it": "Aldo Moro con la moglie",
+      "pt": "Aldo Moro com a esposa"
+    },
+    {
+      "src": "img/galeria/54/7.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/54/8.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/54/9.jpg",
+      "texto": "Moro mostrando el diario La Repubblica del día anterior como evidencia de vida",
+      "en": "Moro holding the previous day's La Repubblica as proof of life",
+      "fr": "Moro montrant La Repubblica de la veille comme preuve de vie",
+      "it": "Moro mostra La Repubblica del giorno prima come prova in vita",
+      "pt": "Moro mostrando o jornal La Repubblica do dia anterior como prova de vida"
+    },
+    {
+      "src": "img/galeria/54/10.jpg",
+      "texto": "Juicio a los secuestradores de Moro · Foto: ABC",
+      "en": "Trial of Moro's kidnappers · Photo: ABC",
+      "fr": "Procès des ravisseurs de Moro · Photo : ABC",
+      "it": "Processo ai rapitori di Moro · Foto: ABC",
+      "pt": "Julgamento dos sequestradores de Moro · Foto: ABC"
+    }
   ]
 }
