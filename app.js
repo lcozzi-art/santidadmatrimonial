@@ -291,7 +291,8 @@
       var host = r.fuente.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
       fuente = '<p class="fuente">' + t("Fuente") + ': <a href="' + esc(r.fuente) + '" target="_blank" rel="noopener">' + esc(host) + '</a></p>';
     }
-    var texto = r.texto.map(function (p) { return "<p>" + esc(LOCALE === "es" ? angulares(p) : p) + "</p>"; }).join("");
+    // *texto* va en bastardilla (por ejemplo, una cita de una carta).
+    var texto = r.texto.map(function (p) { return "<p>" + esc(LOCALE === "es" ? angulares(p) : p).replace(/\*([^*]+)\*/g, "<em>$1</em>") + "</p>"; }).join("");
     return '<div class="resena"><h4>' + t("Su historia") + '</h4>' +
       (LOCALE !== "es" && resenaES[m.id] ? '<p class="fuente">' + t("(en español)") + '</p>' : '') +
       texto + fuente + '</div>';
@@ -907,7 +908,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-17-nuno-galeria-2";
+  var DATOS_V = "2026-12-17-moro-hijos";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
