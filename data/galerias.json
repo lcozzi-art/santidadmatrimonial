@@ -4948,11 +4948,11 @@
   "81": [
     {
       "src": "img/galeria/81/1.jpg",
-      "texto": "Boda de Argentino y Susana",
-      "en": "Argentino and Susana's wedding",
-      "fr": "Mariage d'Argentino et Susana",
-      "it": "Nozze di Argentino e Susana",
-      "pt": "Casamento de Argentino e Susana"
+      "texto": "Boda de Argentino del Valle y Susana",
+      "en": "Argentino del Valle and Susana's wedding",
+      "fr": "Mariage d'Argentino del Valle et Susana",
+      "it": "Nozze di Argentino del Valle e Susana",
+      "pt": "Casamento de Argentino del Valle e Susana"
     },
     {
       "src": "img/galeria/81/2.jpg",
@@ -4980,11 +4980,11 @@
     },
     {
       "src": "img/galeria/81/5.jpg",
-      "texto": "Publicación del ERP que difundió su captura · Foto: Eduardo Lazzari",
-      "en": "ERP publication announcing his capture · Photo: Eduardo Lazzari",
-      "fr": "Publication de l'ERP annonçant sa capture · Photo : Eduardo Lazzari",
-      "it": "Pubblicazione dell'ERP che annunciava la sua cattura · Foto: Eduardo Lazzari",
-      "pt": "Publicação do ERP que divulgou sua captura · Foto: Eduardo Lazzari"
+      "texto": "Publicación del ERP que difundió su captura · Fuente: Eduardo Lazzari",
+      "en": "ERP publication announcing his capture · Source: Eduardo Lazzari",
+      "fr": "Publication de l'ERP annonçant sa capture · Source : Eduardo Lazzari",
+      "it": "Pubblicazione dell'ERP che annunciava la sua cattura · Fonte: Eduardo Lazzari",
+      "pt": "Publicação do ERP que divulgou sua captura · Fonte: Eduardo Lazzari"
     },
     {
       "src": "img/galeria/81/6.jpg",
@@ -5004,11 +5004,11 @@
     },
     {
       "src": "img/galeria/81/8.jpg",
-      "texto": "Foto recibida como prueba de vida, cuando había perdido 50 kilos",
-      "en": "Photo received as proof of life, after he had lost 50 kilos",
-      "fr": "Photo reçue comme preuve de vie, alors qu'il avait perdu 50 kilos",
-      "it": "Foto ricevuta come prova di vita, quando aveva perso 50 chili",
-      "pt": "Foto recebida como prova de vida, quando havia perdido 50 quilos"
+      "texto": "Foto recibida como prueba de vida, cuando ya había perdido 50 kilos",
+      "en": "Photo received as proof of life, when he had already lost 50 kilos",
+      "fr": "Photo reçue comme preuve de vie, alors qu'il avait déjà perdu 50 kilos",
+      "it": "Foto ricevuta come prova di vita, quando aveva già perso 50 chili",
+      "pt": "Foto recebida como prova de vida, quando já havia perdido 50 quilos"
     },
     {
       "src": "img/galeria/81/9.jpg",
