@@ -4886,5 +4886,63 @@
       "it": "Processo ai rapitori di Moro · Foto: ABC",
       "pt": "Julgamento dos sequestradores de Moro · Foto: ABC"
     }
+  ],
+  "371": [
+    {
+      "src": "img/galeria/371/1.jpg",
+      "texto": "Cecilia en su juventud",
+      "en": "Cecilia as a young woman",
+      "fr": "Cecilia dans sa jeunesse",
+      "it": "Cecilia da giovane",
+      "pt": "Cecília na juventude"
+    },
+    {
+      "src": "img/galeria/371/2.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/371/3.jpg",
+      "texto": "Retrato de Cecilia",
+      "en": "Portrait of Cecilia",
+      "fr": "Portrait de Cecilia",
+      "it": "Ritratto di Cecilia",
+      "pt": "Retrato de Cecília"
+    },
+    {
+      "src": "img/galeria/371/4.jpg",
+      "texto": "Cecilia en una reunión familiar",
+      "en": "Cecilia at a family gathering",
+      "fr": "Cecilia lors d'une réunion de famille",
+      "it": "Cecilia a una riunione di famiglia",
+      "pt": "Cecília numa reunião de família"
+    },
+    {
+      "src": "img/galeria/371/5.jpg",
+      "texto": "Cecilia con su madre, Angelita",
+      "en": "Cecilia with her mother, Angelita",
+      "fr": "Cecilia avec sa mère, Angelita",
+      "it": "Cecilia con sua madre, Angelita",
+      "pt": "Cecília com a mãe, Angelita"
+    },
+    {
+      "src": "img/galeria/371/6.jpg",
+      "texto": "Cecilia con su hija Agustina",
+      "en": "Cecilia with her daughter Agustina",
+      "fr": "Cecilia avec sa fille Agustina",
+      "it": "Cecilia con sua figlia Agustina",
+      "pt": "Cecília com a filha Agustina"
+    },
+    {
+      "src": "img/galeria/371/7.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/371/8.jpg",
+      "texto": "La tumba de Cecilia en la Mariápolis Lia (O'Higgins, provincia de Buenos Aires)",
+      "en": "Cecilia's grave at the Mariapolis Lia (O'Higgins, Buenos Aires province)",
+      "fr": "La tombe de Cecilia à la Mariapolis Lia (O'Higgins, province de Buenos Aires)",
+      "it": "La tomba di Cecilia nella Mariapoli Lia (O'Higgins, provincia di Buenos Aires)",
+      "pt": "O túmulo de Cecília na Mariápolis Lia (O'Higgins, província de Buenos Aires)"
+    }
   ]
 }
