@@ -5124,5 +5124,47 @@
       "it": "Coca con il libro «Coca y Wence. Historia de amor y martirio», di Silvia Somaré",
       "pt": "Coca com o livro «Coca y Wence. Historia de amor y martirio», de Silvia Somaré"
     }
+  ],
+  "300": [
+    {
+      "src": "img/galeria/300/1.jpg",
+      "texto": "Josefa Rodríguez de casada",
+      "en": "Josefa Rodríguez as a married woman",
+      "fr": "Josefa Rodríguez à l'époque de son mariage",
+      "it": "Josefa Rodríguez da sposata",
+      "pt": "Josefa Rodríguez quando casada"
+    },
+    {
+      "src": "img/galeria/300/2.jpg",
+      "texto": "Las Esclavas del Sagrado Corazón de Jesús, primera congregación femenina argentina de vida apostólica, fundada en 1872",
+      "en": "The Handmaids of the Sacred Heart of Jesus, the first Argentine women's congregation of apostolic life, founded in 1872",
+      "fr": "Les Servantes du Sacré-Cœur de Jésus, première congrégation féminine argentine de vie apostolique, fondée en 1872",
+      "it": "Le Ancelle del Sacro Cuore di Gesù, prima congregazione femminile argentina di vita apostolica, fondata nel 1872",
+      "pt": "As Escravas do Sagrado Coração de Jesus, primeira congregação feminina argentina de vida apostólica, fundada em 1872"
+    },
+    {
+      "src": "img/galeria/300/3.jpg",
+      "texto": "Hermanas Esclavas del Sagrado Corazón cruzando las sierras cordobesas junto al Cura Brochero (pintura)",
+      "en": "Handmaids of the Sacred Heart crossing the hills of Córdoba with the Cura Brochero (painting)",
+      "fr": "Des Servantes du Sacré-Cœur traversant les sierras de Córdoba avec le Cura Brochero (peinture)",
+      "it": "Ancelle del Sacro Cuore attraversano le sierras di Córdoba insieme al Cura Brochero (dipinto)",
+      "pt": "Escravas do Sagrado Coração atravessando as serras de Córdoba com o Cura Brochero (pintura)"
+    },
+    {
+      "src": "img/galeria/300/4.jpg",
+      "texto": "Madre Catalina de María con las Constituciones y Reglas · Fuente: Vidas Santas",
+      "en": "Mother Catalina de María with the Constitutions and Rules · Source: Vidas Santas",
+      "fr": "Mère Catalina de María avec les Constitutions et Règles · Source : Vidas Santas",
+      "it": "Madre Catalina de María con le Costituzioni e Regole · Fonte: Vidas Santas",
+      "pt": "Madre Catalina de María com as Constituições e Regras · Fonte: Vidas Santas"
+    },
+    {
+      "src": "img/galeria/300/5.jpg",
+      "texto": "Colegio fundado por la Madre Catalina",
+      "en": "School founded by Mother Catalina",
+      "fr": "École fondée par Mère Catalina",
+      "it": "Collegio fondato da Madre Catalina",
+      "pt": "Colégio fundado pela Madre Catalina"
+    }
   ]
 }
