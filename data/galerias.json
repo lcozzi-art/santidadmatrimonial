@@ -5094,22 +5094,14 @@
     },
     {
       "src": "img/galeria/515/5.jpg",
-      "texto": "Comida familiar al aire libre",
-      "en": "Family meal outdoors",
-      "fr": "Repas en famille en plein air",
-      "it": "Pranzo in famiglia all'aperto",
-      "pt": "Refeição em família ao ar livre"
+      "texto": "Wenceslao en una comida familiar",
+      "en": "Wenceslao at a family meal",
+      "fr": "Wenceslao lors d'un repas en famille",
+      "it": "Wenceslao durante un pranzo in famiglia",
+      "pt": "Wenceslao numa refeição em família"
     },
     {
       "src": "img/galeria/515/6.jpg",
-      "texto": "Wenceslao en la comida familiar",
-      "en": "Wenceslao at the family meal",
-      "fr": "Wenceslao lors du repas en famille",
-      "it": "Wenceslao durante il pranzo in famiglia",
-      "pt": "Wenceslao na refeição em família"
-    },
-    {
-      "src": "img/galeria/515/7.jpg",
       "texto": "Con Coca y el obispo Enrique Angelelli",
       "en": "With Coca and Bishop Enrique Angelelli",
       "fr": "Avec Coca et l'évêque Enrique Angelelli",
@@ -5117,7 +5109,7 @@
       "pt": "Com Coca e o bispo Enrique Angelelli"
     },
     {
-      "src": "img/galeria/515/8.jpg",
+      "src": "img/galeria/515/7.jpg",
       "texto": "Portada del libro «Coca y Wence. Historia de amor y martirio», de Silvia Somaré",
       "en": "Cover of the book «Coca y Wence. Historia de amor y martirio», by Silvia Somaré",
       "fr": "Couverture du livre « Coca y Wence. Historia de amor y martirio », de Silvia Somaré",
@@ -5125,7 +5117,7 @@
       "pt": "Capa do livro «Coca y Wence. Historia de amor y martirio», de Silvia Somaré"
     },
     {
-      "src": "img/galeria/515/9.jpg",
+      "src": "img/galeria/515/8.jpg",
       "texto": "Coca con el libro «Coca y Wence»",
       "en": "Coca with the book «Coca y Wence»",
       "fr": "Coca avec le livre « Coca y Wence »",
