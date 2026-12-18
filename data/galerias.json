@@ -5124,5 +5124,55 @@
       "it": "Coca con il libro «Coca y Wence. Historia de amor y martirio», di Silvia Somaré",
       "pt": "Coca com o livro «Coca y Wence. Historia de amor y martirio», de Silvia Somaré"
     }
+  ],
+  "300": [
+    {
+      "src": "img/galeria/300/1.jpg",
+      "texto": "Catalina de María Rodríguez de casada",
+      "en": "Catalina de María Rodríguez as a married woman",
+      "fr": "Catalina de María Rodríguez à l'époque de son mariage",
+      "it": "Catalina de María Rodríguez da sposata",
+      "pt": "Catalina de María Rodríguez quando casada"
+    },
+    {
+      "src": "img/galeria/300/2.jpg",
+      "texto": "Las Esclavas del Sagrado Corazón de Jesús, primera congregación femenina argentina de vida apostólica, fundada en 1872",
+      "en": "The Handmaids of the Sacred Heart of Jesus, the first Argentine women's congregation of apostolic life, founded in 1872",
+      "fr": "Les Servantes du Sacré-Cœur de Jésus, première congrégation féminine argentine de vie apostolique, fondée en 1872",
+      "it": "Le Ancelle del Sacro Cuore di Gesù, prima congregazione femminile argentina di vita apostolica, fondata nel 1872",
+      "pt": "As Escravas do Sagrado Coração de Jesus, primeira congregação feminina argentina de vida apostólica, fundada em 1872"
+    },
+    {
+      "src": "img/galeria/300/3.jpg",
+      "texto": "Hermanas Esclavas del Sagrado Corazón cruzando las Sierras cordobesas junto al Cura Brochero (pintura)",
+      "en": "Handmaids of the Sacred Heart crossing the hills of Córdoba with the Cura Brochero (painting)",
+      "fr": "Des Servantes du Sacré-Cœur traversant les sierras de Córdoba avec le Cura Brochero (peinture)",
+      "it": "Ancelle del Sacro Cuore attraversano le sierras di Córdoba insieme al Cura Brochero (dipinto)",
+      "pt": "Escravas do Sagrado Coração atravessando as serras de Córdoba com o Cura Brochero (pintura)"
+    },
+    {
+      "src": "img/galeria/300/4.jpg",
+      "texto": "Madre Catalina de María con las Constituciones y Reglas de las Esclavas del Sagrado Corazón de Jesús",
+      "en": "Mother Catalina de María with the Constitutions and Rules of the Handmaids of the Sacred Heart of Jesus",
+      "fr": "Mère Catalina de María avec les Constitutions et Règles des Servantes du Sacré-Cœur de Jésus",
+      "it": "Madre Catalina de María con le Costituzioni e Regole delle Ancelle del Sacro Cuore di Gesù",
+      "pt": "Madre Catalina de María com as Constituições e Regras das Escravas do Sagrado Coração de Jesus"
+    },
+    {
+      "src": "img/galeria/300/5.jpg",
+      "texto": "Madre Catalina de María con las Constituciones y Reglas (foto restaurada) · Fuente: Vidas Santas",
+      "en": "Mother Catalina de María with the Constitutions and Rules (restored photo) · Source: Vidas Santas",
+      "fr": "Mère Catalina de María avec les Constitutions et Règles (photo restaurée) · Source : Vidas Santas",
+      "it": "Madre Catalina de María con le Costituzioni e Regole (foto restaurata) · Fonte: Vidas Santas",
+      "pt": "Madre Catalina de María com as Constituições e Regras (foto restaurada) · Fonte: Vidas Santas"
+    },
+    {
+      "src": "img/galeria/300/6.jpg",
+      "texto": "Colegio fundado por Catalina de María Rodríguez",
+      "en": "School founded by Catalina de María Rodríguez",
+      "fr": "École fondée par Catalina de María Rodríguez",
+      "it": "Collegio fondato da Catalina de María Rodríguez",
+      "pt": "Colégio fundado por Catalina de María Rodríguez"
+    }
   ]
 }
