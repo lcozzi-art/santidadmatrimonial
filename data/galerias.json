@@ -5294,5 +5294,71 @@
       "it": "La famiglia Michelet",
       "pt": "A família Michelet"
     }
+  ],
+  "131": [
+    {
+      "src": "img/galeria/131/1.jpg",
+      "texto": "Danny con su madre Agnes y sus hermanos, poco antes de la Segunda Guerra Mundial",
+      "en": "Danny with his mother Agnes and his siblings, just before World War II",
+      "fr": "Danny avec sa mère Agnes et ses frère et sœur, peu avant la Seconde Guerre mondiale",
+      "it": "Danny con la madre Agnes e i fratelli, poco prima della Seconda guerra mondiale",
+      "pt": "Danny com a mãe Agnes e os irmãos, pouco antes da Segunda Guerra Mundial"
+    },
+    {
+      "src": "img/galeria/131/2.jpg",
+      "texto": "Día de la boda, 1947",
+      "en": "Wedding day, 1947",
+      "fr": "Le jour du mariage, 1947",
+      "it": "Il giorno delle nozze, 1947",
+      "pt": "Dia do casamento, 1947"
+    },
+    {
+      "src": "img/galeria/131/3.jpg",
+      "texto": "Los hijos de Domitilla y Danny, hacia 1957",
+      "en": "Domitilla and Danny’s children, around 1957",
+      "fr": "Les enfants de Domitilla et Danny, vers 1957",
+      "it": "I figli di Domitilla e Danny, verso il 1957",
+      "pt": "Os filhos de Domitilla e Danny, por volta de 1957"
+    },
+    {
+      "src": "img/galeria/131/4.jpg",
+      "texto": "Primer local del Pequeño Edén, a tiempo parcial, en la iglesia metodista de Edenvale, en 1967",
+      "en": "First part-time premises of Little Eden, at the Methodist Church in Edenvale, in 1967",
+      "fr": "Premiers locaux du Petit Éden, à temps partiel, à l’église méthodiste d’Edenvale, en 1967",
+      "it": "Prima sede del Piccolo Eden, a tempo parziale, presso la chiesa metodista di Edenvale, nel 1967",
+      "pt": "Primeiro local do Pequeno Éden, em meio período, na igreja metodista de Edenvale, em 1967"
+    },
+    {
+      "src": "img/galeria/131/5.jpg",
+      "texto": "Domitilla con sus primeros \"ángeles\" residentes, en los años 70",
+      "en": "Domitilla with her first resident \"angels\", in the 1970s",
+      "fr": "Domitilla avec ses premiers « anges » résidents, dans les années 1970",
+      "it": "Domitilla con i suoi primi \"angeli\" residenti, negli anni '70",
+      "pt": "Domitilla com seus primeiros \"anjos\" residentes, nos anos 70"
+    },
+    {
+      "src": "img/galeria/131/6.jpg",
+      "texto": "Medalla Benemerenti otorgada por la Santa Sede a Domitilla",
+      "en": "Benemerenti medal awarded to Domitilla by the Holy See",
+      "fr": "Médaille Benemerenti décernée à Domitilla par le Saint-Siège",
+      "it": "Medaglia Benemerenti conferita dalla Santa Sede a Domitilla",
+      "pt": "Medalha Benemerenti concedida pela Santa Sé a Domitilla"
+    },
+    {
+      "src": "img/galeria/131/7.jpg",
+      "texto": "Domitilla y Danny dan la primera palada para la futura capilla de la Sagrada Familia en su Pequeño Edén, Bapsfontein (2007)",
+      "en": "Domitilla and Danny turn the first sod for the future Chapel of the Holy Family at their Little Eden, Bapsfontein (2007)",
+      "fr": "Domitilla et Danny donnent le premier coup de pelle de la future chapelle de la Sainte-Famille dans leur Petit Éden, Bapsfontein (2007)",
+      "it": "Domitilla e Danny danno il primo colpo di pala per la futura cappella della Sacra Famiglia nel loro Piccolo Eden, Bapsfontein (2007)",
+      "pt": "Domitilla e Danny dão a primeira pá de terra para a futura capela da Sagrada Família no seu Pequeno Éden, Bapsfontein (2007)"
+    },
+    {
+      "src": "img/galeria/131/8.jpg",
+      "texto": "María \"Domitilla\" Hyams",
+      "en": "Maria \"Domitilla\" Hyams",
+      "fr": "Maria « Domitilla » Hyams",
+      "it": "Maria \"Domitilla\" Hyams",
+      "pt": "Maria \"Domitilla\" Hyams"
+    }
   ]
 }
