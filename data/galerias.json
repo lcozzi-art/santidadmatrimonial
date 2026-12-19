@@ -5386,5 +5386,47 @@
       "it": "Francesco Ugenti · Fonte: santiebeati.it",
       "pt": "Francesco Ugenti · Fonte: santiebeati.it"
     }
+  ],
+  "167": [
+    {
+      "src": "img/galeria/167/1.jpg",
+      "texto": "El joven matrimonio Casolani",
+      "en": "The young Casolani couple",
+      "fr": "Le jeune couple Casolani",
+      "it": "I giovani sposi Casolani",
+      "pt": "O jovem casal Casolani"
+    },
+    {
+      "src": "img/galeria/167/2.jpg",
+      "texto": "Los Casolani con la pequeña Cecilia",
+      "en": "The Casolanis with little Cecilia",
+      "fr": "Les Casolani avec la petite Cecilia",
+      "it": "I Casolani con la piccola Cecilia",
+      "pt": "Os Casolani com a pequena Cecilia"
+    },
+    {
+      "src": "img/galeria/167/3.jpg",
+      "texto": "Los Casolani con su perro y su auto",
+      "en": "The Casolanis with their dog and car",
+      "fr": "Les Casolani avec leur chien et leur voiture",
+      "it": "I Casolani con il loro cane e la loro auto",
+      "pt": "Os Casolani com o cão e o carro"
+    },
+    {
+      "src": "img/galeria/167/4.jpg",
+      "texto": "Retrato de Enrique e Inez en la Curia",
+      "en": "Portrait of Enrico and Inez at the Curia",
+      "fr": "Portrait d'Enrico et Inez à la Curie",
+      "it": "Ritratto di Enrico e Inez nella Curia",
+      "pt": "Retrato de Enrique e Inez na Cúria"
+    },
+    {
+      "src": "img/galeria/167/5.jpg",
+      "texto": "La hermana Cecilia Casolani con la documentación de la causa",
+      "en": "Sister Cecilia Casolani with the paperwork of the cause",
+      "fr": "Sœur Cecilia Casolani avec les documents de la cause",
+      "it": "Suor Cecilia Casolani con la documentazione della causa",
+      "pt": "A irmã Cecilia Casolani com a documentação da causa"
+    }
   ]
 }
