@@ -5194,5 +5194,23 @@
       "it": "Manuel Casesnoves Soler e Adela Soldevilla Galiana",
       "pt": "Manuel Casesnoves Soler e Adela Soldevilla Galiana"
     }
+  ],
+  "208": [
+    {
+      "src": "img/galeria/208/1.jpg",
+      "texto": "Franco Bono",
+      "en": "Franco Bono",
+      "fr": "Franco Bono",
+      "it": "Franco Bono",
+      "pt": "Franco Bono"
+    },
+    {
+      "src": "img/galeria/208/2.jpg",
+      "texto": "Franco y Rosaria",
+      "en": "Franco and Rosaria",
+      "fr": "Franco et Rosaria",
+      "it": "Franco e Rosaria",
+      "pt": "Franco e Rosaria"
+    }
   ]
 }
