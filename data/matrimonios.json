@@ -7093,8 +7093,8 @@
    "articulo": "https://en.fondazionesantiac.org/biografiaiter/franco-bono/franco-bono/",
    "podcast": null,
    "podcastId": null,
-   "video": null,
-   "videoId": null,
+   "video": "https://www.youtube.com/watch?v=egUN6SrLZ_Y",
+   "videoId": "egUN6SrLZ_Y",
    "foto": "img/208.jpg",
    "fotoYT": null
   },
