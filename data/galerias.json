@@ -5298,11 +5298,11 @@
   "131": [
     {
       "src": "img/galeria/131/1.jpg",
-      "texto": "Danny (a la izquierda) con su madre, Agnes Le Breton, su hermana Dina y su hermano Louis, poco antes de la Segunda Guerra Mundial",
-      "en": "Danny (left) with his mother, Agnes Le Breton, his sister Dina and his brother Louis, just before World War II",
-      "fr": "Danny (à gauche) avec sa mère, Agnes Le Breton, sa sœur Dina et son frère Louis, peu avant la Seconde Guerre mondiale",
-      "it": "Danny (a sinistra) con la madre, Agnes Le Breton, la sorella Dina e il fratello Louis, poco prima della Seconda guerra mondiale",
-      "pt": "Danny (à esquerda) com a mãe, Agnes Le Breton, a irmã Dina e o irmão Louis, pouco antes da Segunda Guerra Mundial"
+      "texto": "Danny con su madre Agnes y sus hermanos, poco antes de la Segunda Guerra Mundial",
+      "en": "Danny with his mother Agnes and his siblings, just before World War II",
+      "fr": "Danny avec sa mère Agnes et ses frère et sœur, peu avant la Seconde Guerre mondiale",
+      "it": "Danny con la madre Agnes e i fratelli, poco prima della Seconda guerra mondiale",
+      "pt": "Danny com a mãe Agnes e os irmãos, pouco antes da Segunda Guerra Mundial"
     },
     {
       "src": "img/galeria/131/2.jpg",
@@ -5330,35 +5330,35 @@
     },
     {
       "src": "img/galeria/131/5.jpg",
-      "texto": "Domitilla (a la izquierda) con algunos de sus queridos “ángeles”, residentes, en los años 70",
-      "en": "Domitilla (left) with some of her beloved “angels”, residents, in the 1970s",
-      "fr": "Domitilla (à gauche) avec quelques-uns de ses chers « anges », résidents, dans les années 1970",
-      "it": "Domitilla (a sinistra) con alcuni dei suoi amati “angeli”, residenti, negli anni ’70",
-      "pt": "Domitilla (à esquerda) com alguns de seus queridos “anjos”, residentes, nos anos 70"
+      "texto": "Domitilla con sus primeros \"ángeles\" residentes, en los años 70",
+      "en": "Domitilla with her first resident \"angels\", in the 1970s",
+      "fr": "Domitilla avec ses premiers « anges » résidents, dans les années 1970",
+      "it": "Domitilla con i suoi primi \"angeli\" residenti, negli anni '70",
+      "pt": "Domitilla com seus primeiros \"anjos\" residentes, nos anos 70"
     },
     {
       "src": "img/galeria/131/6.jpg",
-      "texto": "Medalla Benemerenti de Domitilla y Danny Hyams",
-      "en": "Domitilla and Danny Hyams’ Benemerenti medal",
-      "fr": "La médaille Benemerenti de Domitilla et Danny Hyams",
-      "it": "La medaglia Benemerenti di Domitilla e Danny Hyams",
-      "pt": "A medalha Benemerenti de Domitilla e Danny Hyams"
+      "texto": "Medalla Benemerenti otorgada por la Santa Sede a Domitilla",
+      "en": "Benemerenti medal awarded to Domitilla by the Holy See",
+      "fr": "Médaille Benemerenti décernée à Domitilla par le Saint-Siège",
+      "it": "Medaglia Benemerenti conferita dalla Santa Sede a Domitilla",
+      "pt": "Medalha Benemerenti concedida pela Santa Sé a Domitilla"
     },
     {
       "src": "img/galeria/131/7.jpg",
-      "texto": "Domitilla y Danny dan la primera palada para la futura capilla de la Sagrada Familia en Little Eden, Elvira Rota Village, Bapsfontein, en 2007",
-      "en": "Domitilla and Danny turning the first sod for the future Chapel of the Holy Family at Little Eden, Elvira Rota Village, Bapsfontein, in 2007",
-      "fr": "Domitilla et Danny donnent le premier coup de pelle de la future chapelle de la Sainte-Famille à Little Eden, Elvira Rota Village, Bapsfontein, en 2007",
-      "it": "Domitilla e Danny danno il primo colpo di pala per la futura cappella della Sacra Famiglia a Little Eden, Elvira Rota Village, Bapsfontein, nel 2007",
-      "pt": "Domitilla e Danny dão a primeira pá de terra para a futura capela da Sagrada Família em Little Eden, Elvira Rota Village, Bapsfontein, em 2007"
+      "texto": "Domitilla y Danny dan la primera palada para la futura capilla de la Sagrada Familia en su Pequeño Edén, Bapsfontein (2007)",
+      "en": "Domitilla and Danny turn the first sod for the future Chapel of the Holy Family at their Little Eden, Bapsfontein (2007)",
+      "fr": "Domitilla et Danny donnent le premier coup de pelle de la future chapelle de la Sainte-Famille dans leur Petit Éden, Bapsfontein (2007)",
+      "it": "Domitilla e Danny danno il primo colpo di pala per la futura cappella della Sacra Famiglia nel loro Piccolo Eden, Bapsfontein (2007)",
+      "pt": "Domitilla e Danny dão a primeira pá de terra para a futura capela da Sagrada Família no seu Pequeno Éden, Bapsfontein (2007)"
     },
     {
       "src": "img/galeria/131/8.jpg",
-      "texto": "María “Domitilla” Hyams, de soltera Rota, ya anciana",
-      "en": "Maria “Domitilla” Hyams, née Rota, in old age",
-      "fr": "Maria « Domitilla » Hyams, née Rota, âgée",
-      "it": "Maria “Domitilla” Hyams, nata Rota, in età avanzata",
-      "pt": "Maria “Domitilla” Hyams, nascida Rota, já idosa"
+      "texto": "María \"Domitilla\" Hyams",
+      "en": "Maria \"Domitilla\" Hyams",
+      "fr": "Maria « Domitilla » Hyams",
+      "it": "Maria \"Domitilla\" Hyams",
+      "pt": "Maria \"Domitilla\" Hyams"
     }
   ]
 }
