@@ -5047,8 +5047,8 @@
    "articulo": "https://en.wikipedia.org/wiki/Edmond_Michelet",
    "podcast": null,
    "podcastId": null,
-   "video": null,
-   "videoId": null,
+   "video": "https://www.youtube.com/watch?v=JcPb93ZeW1g",
+   "videoId": "JcPb93ZeW1g",
    "foto": "img/139.jpg",
    "fotoYT": null
   },
