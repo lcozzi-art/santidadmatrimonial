@@ -5398,6 +5398,14 @@
     },
     {
       "src": "img/galeria/167/2.jpg",
+      "texto": "La boda de los Casolani",
+      "en": "The Casolanis' wedding",
+      "fr": "Le mariage des Casolani",
+      "it": "Le nozze dei Casolani",
+      "pt": "O casamento dos Casolani"
+    },
+    {
+      "src": "img/galeria/167/3.jpg",
       "texto": "Los Casolani con la pequeña Cecilia",
       "en": "The Casolanis with little Cecilia",
       "fr": "Les Casolani avec la petite Cecilia",
@@ -5405,7 +5413,31 @@
       "pt": "Os Casolani com a pequena Cecilia"
     },
     {
-      "src": "img/galeria/167/3.jpg",
+      "src": "img/galeria/167/4.jpg",
+      "texto": "Los Casolani con Cecilia adolescente",
+      "en": "The Casolanis with young Cecilia",
+      "fr": "Les Casolani avec Cecilia adolescente",
+      "it": "I Casolani con Cecilia adolescente",
+      "pt": "Os Casolani com Cecilia adolescente"
+    },
+    {
+      "src": "img/galeria/167/5.jpg",
+      "texto": "Los Casolani felices",
+      "en": "The happy Casolanis",
+      "fr": "Les Casolani heureux",
+      "it": "I Casolani felici",
+      "pt": "Os Casolani felizes"
+    },
+    {
+      "src": "img/galeria/167/6.jpg",
+      "texto": "Henry e Inez junto a su auto",
+      "en": "Henry and Inez by their car",
+      "fr": "Henry et Inez près de leur voiture",
+      "it": "Henry e Inez accanto alla loro auto",
+      "pt": "Henry e Inez junto ao carro"
+    },
+    {
+      "src": "img/galeria/167/7.jpg",
       "texto": "Los Casolani con su perro y su auto",
       "en": "The Casolanis with their dog and car",
       "fr": "Les Casolani avec leur chien et leur voiture",
@@ -5413,7 +5445,71 @@
       "pt": "Os Casolani com o cão e o carro"
     },
     {
-      "src": "img/galeria/167/4.jpg",
+      "src": "img/galeria/167/8.jpg",
+      "texto": "Henry e Inez",
+      "en": "Henry and Inez",
+      "fr": "Henry et Inez",
+      "it": "Henry e Inez",
+      "pt": "Henry e Inez"
+    },
+    {
+      "src": "img/galeria/167/9.jpg",
+      "texto": "Una vida sencilla",
+      "en": "A simple way of life",
+      "fr": "Une vie simple",
+      "it": "Una vita semplice",
+      "pt": "Uma vida simples"
+    },
+    {
+      "src": "img/galeria/167/10.jpg",
+      "texto": "Dibujo de Henry Casolani",
+      "en": "Sketch by Henry Casolani",
+      "fr": "Dessin d'Henry Casolani",
+      "it": "Disegno di Henry Casolani",
+      "pt": "Desenho de Henry Casolani"
+    },
+    {
+      "src": "img/galeria/167/11.jpg",
+      "texto": "Estampas de la Madre Teresa a Henry e Inez Casolani",
+      "en": "Cards from Mother Teresa to Henry and Inez Casolani",
+      "fr": "Images de Mère Teresa à Henry et Inez Casolani",
+      "it": "Immaginette di Madre Teresa a Henry e Inez Casolani",
+      "pt": "Santinhos de Madre Teresa para Henry e Inez Casolani"
+    },
+    {
+      "src": "img/galeria/167/12.jpg",
+      "texto": "Nota de la Madre Teresa a Henry e Inez Casolani",
+      "en": "Note from Mother Teresa to Henry and Inez Casolani",
+      "fr": "Mot de Mère Teresa à Henry et Inez Casolani",
+      "it": "Biglietto di Madre Teresa a Henry e Inez Casolani",
+      "pt": "Bilhete de Madre Teresa para Henry e Inez Casolani"
+    },
+    {
+      "src": "img/galeria/167/13.jpg",
+      "texto": "Henry recibiendo la Comunión",
+      "en": "Henry receiving Communion",
+      "fr": "Henry recevant la communion",
+      "it": "Henry riceve la Comunione",
+      "pt": "Henry recebendo a Comunhão"
+    },
+    {
+      "src": "img/galeria/167/14.jpg",
+      "texto": "Henry e Inez Casolani",
+      "en": "Henry and Inez Casolani",
+      "fr": "Henry et Inez Casolani",
+      "it": "Henry e Inez Casolani",
+      "pt": "Henry e Inez Casolani"
+    },
+    {
+      "src": "img/galeria/167/15.jpg",
+      "texto": "Los Casolani ya mayores",
+      "en": "The elderly Casolanis",
+      "fr": "Les Casolani âgés",
+      "it": "I Casolani anziani",
+      "pt": "Os Casolani já idosos"
+    },
+    {
+      "src": "img/galeria/167/16.jpg",
       "texto": "Retrato de Henry e Inez en la Curia",
       "en": "Portrait of Henry and Inez at the Curia",
       "fr": "Portrait d'Henry et Inez à la Curie",
@@ -5421,7 +5517,7 @@
       "pt": "Retrato de Henry e Inez na Cúria"
     },
     {
-      "src": "img/galeria/167/5.jpg",
+      "src": "img/galeria/167/17.jpg",
       "texto": "La hermana Cecilia Casolani con la documentación de la causa",
       "en": "Sister Cecilia Casolani with the paperwork of the cause",
       "fr": "Sœur Cecilia Casolani avec les documents de la cause",
