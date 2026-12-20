@@ -5854,5 +5854,39 @@
       "it": "Cristina con Francesco e Lucia",
       "pt": "Cristina com Francesco e Lucia"
     }
+  ],
+  "86": [
+    {
+      "src": "img/galeria/86/1.jpg",
+      "texto": "Attilio y Noemi con sus hijos",
+      "en": "Attilio and Noemi with their children",
+      "fr": "Attilio et Noemi avec leurs enfants",
+      "it": "Attilio e Noemi con i figli",
+      "pt": "Attilio e Noemi com os filhos"
+    },
+    {
+      "src": "img/galeria/86/2.jpg",
+      "texto": "Con los chicos del oratorio",
+      "en": "With the boys of the oratory",
+      "fr": "Avec les garçons du patronage",
+      "it": "Con i ragazzi dell'oratorio",
+      "pt": "Com os meninos do oratório"
+    },
+    {
+      "src": "img/galeria/86/3.jpg",
+      "texto": "Entre jóvenes",
+      "en": "Among young people",
+      "fr": "Parmi les jeunes",
+      "it": "Tra i giovani",
+      "pt": "Entre jovens"
+    },
+    {
+      "src": "img/galeria/86/4.jpg",
+      "texto": "En Brasil",
+      "en": "In Brazil",
+      "fr": "Au Brésil",
+      "it": "In Brasile",
+      "pt": "No Brasil"
+    }
   ]
 }
