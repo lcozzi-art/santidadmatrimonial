@@ -5598,5 +5598,71 @@
       "it": "",
       "pt": ""
     }
+  ],
+  "204": [
+    {
+      "src": "img/galeria/204/1.jpg",
+      "texto": "Monumento a Francisco de Borja en Gandía, su ciudad natal",
+      "en": "Monument to Francis Borgia in Gandía, his hometown",
+      "fr": "Monument à François de Borgia à Gandia, sa ville natale",
+      "it": "Monumento a Francesco Borgia a Gandía, sua città natale",
+      "pt": "Monumento a Francisco de Borja em Gandía, sua cidade natal"
+    },
+    {
+      "src": "img/galeria/204/2.jpg",
+      "texto": "Francisco de Borja ante el cadáver de la emperatriz Isabel de Portugal (1539), por Pietro Muttoni",
+      "en": "Francis Borgia before the body of Empress Isabella of Portugal (1539), by Pietro Muttoni",
+      "fr": "François de Borgia devant la dépouille de l'impératrice Isabelle de Portugal (1539), par Pietro Muttoni",
+      "it": "Francesco Borgia davanti alla salma dell'imperatrice Isabella del Portogallo (1539), di Pietro Muttoni",
+      "pt": "Francisco de Borja diante do corpo da imperatriz Isabel de Portugal (1539), por Pietro Muttoni"
+    },
+    {
+      "src": "img/galeria/204/3.jpg",
+      "texto": "La conversión del duque de Gandía, por José Moreno Carbonero (1884)",
+      "en": "The Conversion of the Duke of Gandía, by José Moreno Carbonero (1884)",
+      "fr": "La conversion du duc de Gandia, par José Moreno Carbonero (1884)",
+      "it": "La conversione del duca di Gandía, di José Moreno Carbonero (1884)",
+      "pt": "A conversão do duque de Gandía, por José Moreno Carbonero (1884)"
+    },
+    {
+      "src": "img/galeria/204/4.jpg",
+      "texto": "Francisco de Borja se despide de su familia, por Francisco de Goya (1788)",
+      "en": "Francis Borgia taking leave of his family, by Francisco de Goya (1788)",
+      "fr": "François de Borgia faisant ses adieux à sa famille, par Francisco de Goya (1788)",
+      "it": "Francesco Borgia si congeda dalla sua famiglia, di Francisco de Goya (1788)",
+      "pt": "Francisco de Borja despede-se de sua família, por Francisco de Goya (1788)"
+    },
+    {
+      "src": "img/galeria/204/5.jpg",
+      "texto": "Carlos V recibe a Francisco de Borja en Yuste, por Joaquín María Herrer (1862)",
+      "en": "Charles V receives Francis Borgia at Yuste, by Joaquín María Herrer (1862)",
+      "fr": "Charles Quint reçoit François de Borgia à Yuste, par Joaquín María Herrer (1862)",
+      "it": "Carlo V riceve Francesco Borgia a Yuste, di Joaquín María Herrer (1862)",
+      "pt": "Carlos V recebe Francisco de Borja em Yuste, por Joaquín María Herrer (1862)"
+    },
+    {
+      "src": "img/galeria/204/6.jpg",
+      "texto": "San Francisco de Borja, jesuita, con la calavera coronada",
+      "en": "Saint Francis Borgia, Jesuit, with the crowned skull",
+      "fr": "Saint François de Borgia, jésuite, avec le crâne couronné",
+      "it": "San Francesco Borgia, gesuita, con il teschio coronato",
+      "pt": "São Francisco de Borja, jesuíta, com a caveira coroada"
+    },
+    {
+      "src": "img/galeria/204/7.jpg",
+      "texto": "San Francisco de Borja en oración ante el crucifijo",
+      "en": "Saint Francis Borgia in prayer before the crucifix",
+      "fr": "Saint François de Borgia en prière devant le crucifix",
+      "it": "San Francesco Borgia in preghiera davanti al crocifisso",
+      "pt": "São Francisco de Borja em oração diante do crucifixo"
+    },
+    {
+      "src": "img/galeria/204/8.jpg",
+      "texto": "Máscara mortuoria de san Francisco de Borja (1572)",
+      "en": "Death mask of Saint Francis Borgia (1572)",
+      "fr": "Masque mortuaire de saint François de Borgia (1572)",
+      "it": "Maschera funeraria di san Francesco Borgia (1572)",
+      "pt": "Máscara mortuária de São Francisco de Borja (1572)"
+    }
   ]
 }
