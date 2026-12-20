@@ -5892,11 +5892,11 @@
   "258": [
     {
       "src": "img/galeria/258/1.jpg",
-      "texto": "De joven, en el seminario",
-      "en": "As a young man, in the seminary",
-      "fr": "Jeune, au séminaire",
-      "it": "Da giovane, in seminario",
-      "pt": "Quando jovem, no seminário"
+      "texto": "En el seminario",
+      "en": "In the seminary",
+      "fr": "Au séminaire",
+      "it": "In seminario",
+      "pt": "No seminário"
     },
     {
       "src": "img/galeria/258/2.jpg",
@@ -5908,11 +5908,11 @@
     },
     {
       "src": "img/galeria/258/3.jpg",
-      "texto": "De joven, con sus papeles",
-      "en": "As a young man, with his papers",
-      "fr": "Jeune, avec ses papiers",
-      "it": "Da giovane, con le sue carte",
-      "pt": "Quando jovem, com seus papéis"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
       "src": "img/galeria/258/4.jpg",
@@ -5980,19 +5980,19 @@
     },
     {
       "src": "img/galeria/258/12.jpg",
-      "texto": "Leyendo el diario",
-      "en": "Reading the newspaper",
-      "fr": "Lisant le journal",
-      "it": "Leggendo il giornale",
-      "pt": "Lendo o jornal"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
       "src": "img/galeria/258/13.jpg",
-      "texto": "En sus últimos años",
-      "en": "In his later years",
-      "fr": "Dans ses dernières années",
-      "it": "Negli ultimi anni",
-      "pt": "Em seus últimos anos"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     }
   ]
 }
