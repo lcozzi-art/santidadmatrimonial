@@ -5788,5 +5788,71 @@
       "it": "Targa con la sua citazione sulla vita come un cerchio",
       "pt": "Placa com a sua citação sobre a vida como um círculo"
     }
+  ],
+  "374": [
+    {
+      "src": "img/galeria/374/1.jpg",
+      "texto": "Carlo y Cristina de novios",
+      "en": "Carlo and Cristina when engaged",
+      "fr": "Carlo et Cristina fiancés",
+      "it": "Carlo e Cristina fidanzati",
+      "pt": "Carlo e Cristina noivos"
+    },
+    {
+      "src": "img/galeria/374/2.jpg",
+      "texto": "Cristina en Cambridge (agosto de 1989)",
+      "en": "Cristina in Cambridge (August 1989)",
+      "fr": "Cristina à Cambridge (août 1989)",
+      "it": "Cristina a Cambridge (agosto 1989)",
+      "pt": "Cristina em Cambridge (agosto de 1989)"
+    },
+    {
+      "src": "img/galeria/374/3.jpg",
+      "texto": "Cristina en la nieve",
+      "en": "Cristina in the snow",
+      "fr": "Cristina dans la neige",
+      "it": "Cristina sulla neve",
+      "pt": "Cristina na neve"
+    },
+    {
+      "src": "img/galeria/374/4.jpg",
+      "texto": "Cristina y Carlo",
+      "en": "Cristina and Carlo",
+      "fr": "Cristina et Carlo",
+      "it": "Cristina e Carlo",
+      "pt": "Cristina e Carlo"
+    },
+    {
+      "src": "img/galeria/374/5.jpg",
+      "texto": "Cristina y Carlo recién casados (1991)",
+      "en": "Cristina and Carlo just married (1991)",
+      "fr": "Cristina et Carlo jeunes mariés (1991)",
+      "it": "Cristina e Carlo sposi (1991)",
+      "pt": "Cristina e Carlo recém-casados (1991)"
+    },
+    {
+      "src": "img/galeria/374/6.jpg",
+      "texto": "Con su primer hijo, Francesco, recién nacido",
+      "en": "With their first son, Francesco, newborn",
+      "fr": "Avec leur premier fils, Francesco, nouveau-né",
+      "it": "Con il primo figlio, Francesco, appena nato",
+      "pt": "Com o primeiro filho, Francesco, recém-nascido"
+    },
+    {
+      "src": "img/galeria/374/7.jpg",
+      "texto": "Cristina con su hijo Francesco",
+      "en": "Cristina with her son Francesco",
+      "fr": "Cristina avec son fils Francesco",
+      "it": "Cristina con il figlio Francesco",
+      "pt": "Cristina com o filho Francesco"
+    },
+    {
+      "src": "img/galeria/374/8.jpg",
+      "texto": "Cristina con Francesco y Lucia",
+      "en": "Cristina with Francesco and Lucia",
+      "fr": "Cristina avec Francesco et Lucia",
+      "it": "Cristina con Francesco e Lucia",
+      "pt": "Cristina com Francesco e Lucia"
+    }
   ]
 }
