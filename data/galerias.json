@@ -5601,12 +5601,12 @@
   ],
   "204": [
     {
-      "src": "img/galeria/204/7.jpg",
-      "texto": "San Francisco de Borja en oración ante el crucifijo",
-      "en": "Saint Francis Borgia in prayer before the crucifix",
-      "fr": "Saint François de Borgia en prière devant le crucifix",
-      "it": "San Francesco Borgia in preghiera davanti al crocifisso",
-      "pt": "São Francisco de Borja em oração diante do crucifixo"
+      "src": "img/galeria/204/9.jpg",
+      "texto": "Francisco de Borja, duque de Gandía, con el manto de la Orden de Santiago",
+      "en": "Francis Borgia, Duke of Gandía, wearing the mantle of the Order of Santiago",
+      "fr": "François de Borgia, duc de Gandia, avec le manteau de l'ordre de Santiago",
+      "it": "Francesco Borgia, duca di Gandía, con il mantello dell'Ordine di Santiago",
+      "pt": "Francisco de Borja, duque de Gandía, com o manto da Ordem de Santiago"
     },
     {
       "src": "img/galeria/204/2.jpg",
@@ -5655,6 +5655,14 @@
       "fr": "Monument à François de Borgia à Gandia, sa ville natale",
       "it": "Monumento a Francesco Borgia a Gandía, sua città natale",
       "pt": "Monumento a Francisco de Borja em Gandía, sua cidade natal"
+    },
+    {
+      "src": "img/galeria/204/7.jpg",
+      "texto": "San Francisco de Borja en oración ante el crucifijo",
+      "en": "Saint Francis Borgia in prayer before the crucifix",
+      "fr": "Saint François de Borgia en prière devant le crucifix",
+      "it": "San Francesco Borgia in preghiera davanti al crocifisso",
+      "pt": "São Francisco de Borja em oração diante do crucifixo"
     },
     {
       "src": "img/galeria/204/8.jpg",
