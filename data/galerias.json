@@ -5718,11 +5718,11 @@
   "413": [
     {
       "src": "img/galeria/413/1.jpg",
-      "texto": "Black Elk (izquierda) y Elk, bailarines lakota oglala en el espectáculo de Buffalo Bill, Londres (1887)",
-      "en": "Black Elk (left) and Elk, Oglala Lakota dancers in Buffalo Bill's Wild West Show, London (1887)",
-      "fr": "Black Elk (à gauche) et Elk, danseurs lakotas oglalas du spectacle de Buffalo Bill, Londres (1887)",
-      "it": "Black Elk (a sinistra) ed Elk, danzatori lakota oglala nello spettacolo di Buffalo Bill, Londra (1887)",
-      "pt": "Black Elk (à esquerda) e Elk, dançarinos lakota oglala no espetáculo de Buffalo Bill, Londres (1887)"
+      "texto": "De gira con el «Show del Salvaje Oeste de Buffalo Bill» (Londres, 1887)",
+      "en": "On tour with \"Buffalo Bill's Wild West Show\" (London, 1887)",
+      "fr": "En tournée avec le « Wild West Show de Buffalo Bill » (Londres, 1887)",
+      "it": "In tournée con il «Wild West Show di Buffalo Bill» (Londra, 1887)",
+      "pt": "Em turnê com o «Show do Velho Oeste de Buffalo Bill» (Londres, 1887)"
     },
     {
       "src": "img/galeria/413/2.jpg",
@@ -5766,11 +5766,11 @@
     },
     {
       "src": "img/galeria/413/7.jpg",
-      "texto": "Con tocado de plumas, fotografiado por Bill Groethe (1948)",
-      "en": "In a feather headdress, photographed by Bill Groethe (1948)",
-      "fr": "Avec une coiffe de plumes, photographié par Bill Groethe (1948)",
-      "it": "Con il copricapo di piume, fotografato da Bill Groethe (1948)",
-      "pt": "Com cocar de penas, fotografado por Bill Groethe (1948)"
+      "texto": "Con el traje tradicional de plumas (Bill Groethe, 1948)",
+      "en": "In traditional feather regalia (Bill Groethe, 1948)",
+      "fr": "En costume traditionnel de plumes (Bill Groethe, 1948)",
+      "it": "Con l'abito tradizionale di piume (Bill Groethe, 1948)",
+      "pt": "Com o traje tradicional de penas (Bill Groethe, 1948)"
     },
     {
       "src": "img/galeria/413/8.jpg",
@@ -5782,11 +5782,11 @@
     },
     {
       "src": "img/galeria/413/9.jpg",
-      "texto": "Placa con una cita de Black Elk: «Todo lo que hace el Poder del Mundo lo hace en un círculo»",
-      "en": "Plaque with a Black Elk quote: \"Everything the Power of the World does is done in a circle\"",
-      "fr": "Plaque avec une citation de Black Elk : « Tout ce que fait le Pouvoir du Monde se fait en cercle »",
-      "it": "Targa con una citazione di Black Elk: «Tutto ciò che il Potere del Mondo fa, lo fa in cerchio»",
-      "pt": "Placa com uma citação de Black Elk: «Tudo o que o Poder do Mundo faz é feito em círculo»"
+      "texto": "Placa con su cita sobre la vida como un círculo",
+      "en": "Plaque with his quote on life as a circle",
+      "fr": "Plaque avec sa citation sur la vie comme un cercle",
+      "it": "Targa con la sua citazione sulla vita come un cerchio",
+      "pt": "Placa com a sua citação sobre a vida como um círculo"
     }
   ]
 }
