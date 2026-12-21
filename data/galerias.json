@@ -6052,5 +6052,55 @@
       "it": "Padre Stefano Manelli, figlio di Settimio e Licia",
       "pt": "Padre Stefano Manelli, filho de Settimio e Licia"
     }
+  ],
+  "77": [
+    {
+      "src": "img/galeria/77/1.jpg",
+      "texto": "Nino joven",
+      "en": "Young Nino",
+      "fr": "Nino jeune",
+      "it": "Nino da giovane",
+      "pt": "Nino jovem"
+    },
+    {
+      "src": "img/galeria/77/2.jpg",
+      "texto": "Boda de Nino y Maria Felicia Mortillaro",
+      "en": "Wedding of Nino and Maria Felicia Mortillaro",
+      "fr": "Mariage de Nino et Maria Felicia Mortillaro",
+      "it": "Matrimonio di Nino e Maria Felicia Mortillaro",
+      "pt": "Casamento de Nino e Maria Felicia Mortillaro"
+    },
+    {
+      "src": "img/galeria/77/3.jpg",
+      "texto": "Nino y Maria Felicia con sus primeros hijos",
+      "en": "Nino and Maria Felicia with their first children",
+      "fr": "Nino et Maria Felicia avec leurs premiers enfants",
+      "it": "Nino e Maria Felicia con i primi figli",
+      "pt": "Nino e Maria Felicia com os primeiros filhos"
+    },
+    {
+      "src": "img/galeria/77/4.jpg",
+      "texto": "Estampa del Siervo de Dios, «apóstol de la caridad»",
+      "en": "Holy card of the Servant of God, \"apostle of charity\"",
+      "fr": "Image pieuse du Serviteur de Dieu, « apôtre de la charité »",
+      "it": "Santino del Servo di Dio, \"apostolo della carità\"",
+      "pt": "Santinho do Servo de Deus, \"apóstolo da caridade\""
+    },
+    {
+      "src": "img/galeria/77/5.jpg",
+      "texto": "Nino en sus últimos años",
+      "en": "Nino in his later years",
+      "fr": "Nino dans ses dernières années",
+      "it": "Nino negli ultimi anni",
+      "pt": "Nino nos últimos anos"
+    },
+    {
+      "src": "img/galeria/77/6.jpg",
+      "texto": "Su sepultura",
+      "en": "His tomb",
+      "fr": "Sa sépulture",
+      "it": "La sua sepoltura",
+      "pt": "O seu túmulo"
+    }
   ]
 }
