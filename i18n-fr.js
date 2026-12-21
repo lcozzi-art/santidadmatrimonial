@@ -88,7 +88,7 @@ window.TRADUCCION = {
     "mártir": "martyr", "religioso/a": "religieux/se", "monarcas": "monarques", "funcionario/a": "fonctionnaire",
     "fundador/a": "fondateur/trice", "educador/a": "éducateur/trice", "nobles": "noblesse", "benefactor/a": "bienfaiteur/trice",
     "padres de santo": "parents d’un saint", "otros": "autres", "médico": "médecin", "profesional": "profession libérale",
-    "mística o vidente": "mystique ou voyante", "escritor/periodista": "écrivain/journaliste", "esposas orantes": "épouses en prière",
+    "vidente o mística": "voyante ou mystique", "escritor/periodista": "écrivain/journaliste", "esposas orantes": "épouses en prière",
     "activista social": "militant social", "labrador": "laboureur", "pro vida": "pro-vie", "artesano": "artisan"
   },
   continentes: { "Europa": "Europe", "América": "Amérique", "Asia": "Asie", "África": "Afrique", "Oceanía": "Océanie" },
