@@ -6250,5 +6250,31 @@
       "it": "Busto in bronzo di Giuseppe",
       "pt": "Busto de bronze de Giuseppe"
     }
+  ],
+  "59": [
+    {
+      "src": "img/galeria/59/1.jpg",
+      "texto": "Alma en sus últimos años",
+      "en": "Alma in her later years",
+      "fr": "Alma dans ses dernières années",
+      "it": "Alma negli ultimi anni",
+      "pt": "Alma em seus últimos anos"
+    },
+    {
+      "src": "img/galeria/59/2.jpg",
+      "texto": "«Alma Ferrara. Una vita in dialogo con Dio», libro a cargo de Simone Dell’Erba (Edizioni Segno)",
+      "en": "“Alma Ferrara. Una vita in dialogo con Dio”, a book edited by Simone Dell’Erba (Edizioni Segno)",
+      "fr": "« Alma Ferrara. Una vita in dialogo con Dio », livre dirigé par Simone Dell’Erba (Edizioni Segno)",
+      "it": "«Alma Ferrara. Una vita in dialogo con Dio», libro a cura di Simone Dell’Erba (Edizioni Segno)",
+      "pt": "“Alma Ferrara. Una vita in dialogo con Dio”, livro organizado por Simone Dell’Erba (Edizioni Segno)"
+    },
+    {
+      "src": "img/galeria/59/3.jpg",
+      "texto": "Afiche de la placa descubierta en su casa natal de Teora el 10 de junio de 2022, día de su cumpleaños",
+      "en": "Poster for the unveiling of a plaque at her birthplace in Teora on June 10, 2022, her birthday",
+      "fr": "Affiche du dévoilement d’une plaque sur sa maison natale à Teora, le 10 juin 2022, jour de son anniversaire",
+      "it": "Manifesto per lo scoprimento di una targa sulla sua casa natale a Teora, il 10 giugno 2022, giorno del suo genetliaco",
+      "pt": "Cartaz da inauguração de uma placa em sua casa natal em Teora, em 10 de junho de 2022, dia de seu aniversário"
+    }
   ]
 }
