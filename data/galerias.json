@@ -6208,5 +6208,47 @@
       "it": "",
       "pt": ""
     }
+  ],
+  "227": [
+    {
+      "src": "img/galeria/227/1.jpg",
+      "texto": "Giuseppe y Giovannina",
+      "en": "Giuseppe and Giovannina",
+      "fr": "Giuseppe et Giovannina",
+      "it": "Giuseppe e Giovannina",
+      "pt": "Giuseppe e Giovannina"
+    },
+    {
+      "src": "img/galeria/227/2.jpg",
+      "texto": "Giuseppe y Giovannina con sus hijos",
+      "en": "Giuseppe and Giovannina with their children",
+      "fr": "Giuseppe et Giovannina avec leurs enfants",
+      "it": "Giuseppe e Giovannina con i figli",
+      "pt": "Giuseppe e Giovannina com os filhos"
+    },
+    {
+      "src": "img/galeria/227/3.jpg",
+      "texto": "Giuseppe con su banda de alcalde y sus características sandalias, en la plaza de San Pedro",
+      "en": "Giuseppe with his mayor's sash and his trademark sandals in St. Peter's Square",
+      "fr": "Giuseppe avec son écharpe de maire et ses sandales caractéristiques, place Saint-Pierre",
+      "it": "Giuseppe con la sua fascia da sindaco e i suoi caratteristici sandali, in piazza San Pietro",
+      "pt": "Giuseppe com sua faixa de prefeito e suas características sandálias, na praça de São Pedro"
+    },
+    {
+      "src": "img/galeria/227/4.jpg",
+      "texto": "Busto de bronce de Giuseppe",
+      "en": "Bronze bust of Giuseppe",
+      "fr": "Buste en bronze de Giuseppe",
+      "it": "Busto in bronzo di Giuseppe",
+      "pt": "Busto de bronze de Giuseppe"
+    },
+    {
+      "src": "img/galeria/227/5.jpg",
+      "texto": "Retrato de Giuseppe",
+      "en": "Portrait of Giuseppe",
+      "fr": "Portrait de Giuseppe",
+      "it": "Ritratto di Giuseppe",
+      "pt": "Retrato de Giuseppe"
+    }
   ]
 }
