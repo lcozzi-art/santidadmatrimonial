@@ -6276,5 +6276,31 @@
       "it": "Manifesto per lo scoprimento di una targa sulla sua casa natale a Teora, il 10 giugno 2022, giorno del suo genetliaco",
       "pt": "Cartaz da inauguração de uma placa em sua casa natal em Teora, em 10 de junho de 2022, dia de seu aniversário"
     }
+  ],
+  "82": [
+    {
+      "src": "img/galeria/82/1.jpg",
+      "texto": "María Aristea con el crucifijo",
+      "en": "Maria Aristea with the crucifix",
+      "fr": "Maria Aristea avec le crucifix",
+      "it": "Maria Aristea con il crocifisso",
+      "pt": "Maria Aristea com o crucifixo"
+    },
+    {
+      "src": "img/galeria/82/2.jpg",
+      "texto": "Aristea y Gino de jóvenes",
+      "en": "Aristea and Gino as young people",
+      "fr": "Aristea et Gino jeunes",
+      "it": "Aristea e Gino da giovani",
+      "pt": "Aristea e Gino quando jovens"
+    },
+    {
+      "src": "img/galeria/82/3.jpg",
+      "texto": "María Aristea en sus últimos años",
+      "en": "Maria Aristea in her later years",
+      "fr": "Maria Aristea dans ses dernières années",
+      "it": "Maria Aristea negli ultimi anni",
+      "pt": "Maria Aristea em seus últimos anos"
+    }
   ]
 }
