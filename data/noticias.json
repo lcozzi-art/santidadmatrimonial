@@ -48,6 +48,30 @@
     }
   },
   {
+    "fecha": "2026-07-07",
+    "fuente": "Opus Dei",
+    "titulo": "Entregada la Positio de Tomás Alvira y Paquita Domínguez",
+    "texto": "El 6 de julio, el postulador Francesco Russo entregó al Dicasterio para las Causas de los Santos los dos volúmenes sobre las virtudes de este matrimonio aragonés, padres de nueve hijos. Sus causas se estudiarán juntas.",
+    "link": "https://opusdei.org/es/article/entrega-positio-causa-matrimonio-tomas-alvira-paquita-dominguez/",
+    "foto": "img/40.jpg",
+    "en": {
+      "titulo": "Positio of Tomás Alvira and Paquita Domínguez submitted",
+      "texto": "On July 6, postulator Francesco Russo delivered to the Dicastery for the Causes of Saints the two volumes on the virtues of this couple from Aragon, parents of nine. Their causes will be studied together."
+    },
+    "fr": {
+      "titulo": "Remise de la Positio de Tomás Alvira et Paquita Domínguez",
+      "texto": "Le 6 juillet, le postulateur Francesco Russo a remis au Dicastère pour les causes des saints les deux volumes sur les vertus de ce couple aragonais, parents de neuf enfants. Leurs causes seront étudiées ensemble."
+    },
+    "it": {
+      "titulo": "Consegnata la Positio di Tomás Alvira e Paquita Domínguez",
+      "texto": "Il 6 luglio il postulatore Francesco Russo ha consegnato al Dicastero delle Cause dei Santi i due volumi sulle virtù di questi coniugi aragonesi, genitori di nove figli. Le loro cause saranno esaminate insieme."
+    },
+    "pt": {
+      "titulo": "Entregue a Positio de Tomás Alvira e Paquita Domínguez",
+      "texto": "Em 6 de julho, o postulador Francesco Russo entregou ao Dicastério para as Causas dos Santos os dois volumes sobre as virtudes deste casal aragonês, pais de nove filhos. Suas causas serão estudadas em conjunto."
+    }
+  },
+  {
     "fecha": "2026-06-12",
     "fuente": "Cremona Sera",
     "titulo": "Se cierra en Parma la fase diocesana de la causa de Giancarlo Rastelli",
@@ -69,6 +93,30 @@
     "pt": {
       "titulo": "Encerra-se em Parma a fase diocesana da causa de Giancarlo Rastelli",
       "texto": "No sábado, 13 de junho, o bispo Enrico Solmi preside na catedral de Parma o encerramento da fase diocesana da causa do cirurgião cardíaco pediátrico, esposo de Anna Anghileri, criador das operações que levam o seu nome."
+    }
+  },
+  {
+    "fecha": "2026-03-23",
+    "fuente": "Avvenire",
+    "titulo": "Giuseppe Castagnetti, esposo y padre de doce hijos, declarado venerable",
+    "texto": "El papa León XIV reconoció las virtudes heroicas de este quesero y alcalde de Prignano (Módena), casado con Giovannina Sghedoni, que vivió la política como servicio y caridad.",
+    "link": "https://www.avvenire.it/chiesa/dal-fondatore-delle-equipes-notre-dame-al-sindaco-modenese-chi-sono-i-sei-nuovi-venerabili_106199",
+    "foto": "https://avv-naxos-prod-cdn.azureedge.net/avvenire/stories/2026/07/07/1920x1080/2e8e4bac-277b-4a8a-9269-2900a5c7246d.jpeg?v=1783451114",
+    "en": {
+      "titulo": "Giuseppe Castagnetti, husband and father of twelve, declared venerable",
+      "texto": "Pope Leo XIV recognized the heroic virtues of this cheesemaker and mayor of Prignano (Modena), married to Giovannina Sghedoni, who lived politics as service and charity."
+    },
+    "fr": {
+      "titulo": "Giuseppe Castagnetti, époux et père de douze enfants, déclaré vénérable",
+      "texto": "Le pape Léon XIV a reconnu les vertus héroïques de ce fromager et maire de Prignano (Modène), époux de Giovannina Sghedoni, qui a vécu la politique comme service et charité."
+    },
+    "it": {
+      "titulo": "Giuseppe Castagnetti, sposo e padre di dodici figli, dichiarato venerabile",
+      "texto": "Papa Leone XIV ha riconosciuto le virtù eroiche di questo casaro e sindaco di Prignano (Modena), sposato con Giovannina Sghedoni, che visse la politica come servizio e carità."
+    },
+    "pt": {
+      "titulo": "Giuseppe Castagnetti, esposo e pai de doze filhos, é declarado venerável",
+      "texto": "O papa Leão XIV reconheceu as virtudes heroicas deste queijeiro e prefeito de Prignano (Módena), casado com Giovannina Sghedoni, que viveu a política como serviço e caridade."
     }
   },
   {
