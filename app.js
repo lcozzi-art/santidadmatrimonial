@@ -378,7 +378,7 @@
     if (m.articulo) links.push('<a class="btn' + (m.podcast ? ' sec' : '') + '" href="' + esc(m.articulo) + '" target="_blank" rel="noopener">' + t("Leer artículo") + '</a>');
     if (m.video) links.push('<a class="btn sec" href="' + esc(m.video) + '"' + ytAttr(m.videoId) + ' target="_blank" rel="noopener">' + t("Ver video") + '</a>');
     if (m.masInfo && m.masInfo !== m.articulo) links.push('<a class="btn sec" href="' + esc(m.masInfo) + '" target="_blank" rel="noopener">' + t("Más información") + '</a>');
-    links.push('<a class="btn sec" href="https://www.google.com/search?q=' + encodeURIComponent(sinSdD(m._tituloES || m.titulo)) + '" target="_blank" rel="noopener">' + t("Buscar en la web") + '</a>');
+    links.push('<a class="btn sec" href="https://www.google.com/search?q=' + encodeURIComponent(sinPrefijo(m._tituloES || m.titulo)) + '" target="_blank" rel="noopener">' + t("Buscar en la web") + '</a>');
     links.push('<button class="btn sec compartir" type="button" data-compartir="' + m.id + '">' + ICONO_COMPARTIR + '<span>' + t("Compartir") + '</span></button>');
     return '<button class="cerrar" type="button" aria-label="' + esc(t("Cerrar ficha")) + '" data-cerrar>×</button>' +
       '<div class="ficha-cuerpo" style="--c:' + e.c + '"><div class="ficha-izq">' + fotoFichaHTML(m) + '<div class="ficha-in">' +
@@ -669,10 +669,13 @@
     document.addEventListener("scroll", function () { t.hidden = true; }, { passive: true });
   }
 
-  // "Buscar en la web" leaves out the Servant of God prefix (SdD, SSdD, SS. de Dios, Siervo/a/os de Dios),
-  // which only adds noise to the search: "SdD Aldo Moro y Eleonora Chiavarelli" → "Aldo Moro y Eleonora Chiavarelli".
-  function sinSdD(s) {
-    return String(s || "").replace(/(^|\s)(SS?dD|SS\.\s?de Dios|Sierv[oa]s? de Dios)(?=\s)/g, "$1").replace(/\s+/g, " ").trim();
+  // "Buscar en la web" leaves out the Servant of God and Venerable prefixes (SdD, SSdD, SS. de Dios,
+  // Siervo/a/os de Dios, Ven., Venerable(s), VV.), which only add noise to the search:
+  // "SdD Aldo Moro y Eleonora Chiavarelli" → "Aldo Moro y Eleonora Chiavarelli". Beato and Santo stay.
+  function sinPrefijo(s) {
+    return String(s || "")
+      .replace(/(^|\s)(SS?dD|SS\.\s?de Dios|Sierv[oa]s? de Dios|Venerables?|Ven\b\.?|VV\.)(?:\s+|(?<=\.)(?=\S))/g, "$1")
+      .replace(/\s+/g, " ").trim();
   }
 
   // Translated fields for each ficha and episode (data/en.json), keyed by id and by video id.
@@ -914,7 +917,7 @@
   }
 
   // Change DATOS_V whenever data/*.json changes, so browsers don't keep the cached copy.
-  var DATOS_V = "2026-12-21-buscar-sin-sdd";
+  var DATOS_V = "2026-12-21-buscar-sin-prefijo";
   function leer(url) { return fetch(BASE + url + "?v=" + DATOS_V).then(function (r) { return r.json(); }); }
   var listo = Promise.all([leer("data/matrimonios.json"), TR.datos ? leer(TR.datos).catch(function () { return {}; }) : null])
     .then(function (r) { iniciar(r[1] ? traducir(r[0], r[1]) : r[0]); });
