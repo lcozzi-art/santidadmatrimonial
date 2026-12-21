@@ -6102,5 +6102,119 @@
       "it": "La sua sepoltura",
       "pt": "O seu túmulo"
     }
+  ],
+  "65": [
+    {
+      "src": "img/galeria/65/1.jpg",
+      "texto": "Amparo joven, con el traje regional valenciano",
+      "en": "Young Amparo in traditional Valencian dress",
+      "fr": "Amparo jeune, en costume traditionnel valencien",
+      "it": "Amparo da giovane, con l'abito tradizionale valenciano",
+      "pt": "Amparo jovem, com o traje típico valenciano"
+    },
+    {
+      "src": "img/galeria/65/2.jpg",
+      "texto": "Amparo y Federico",
+      "en": "Amparo and Federico",
+      "fr": "Amparo et Federico",
+      "it": "Amparo e Federico",
+      "pt": "Amparo e Federico"
+    },
+    {
+      "src": "img/galeria/65/3.jpg",
+      "texto": "Amparo y Federico el día de su boda",
+      "en": "Amparo and Federico on their wedding day",
+      "fr": "Amparo et Federico le jour de leur mariage",
+      "it": "Amparo e Federico il giorno delle nozze",
+      "pt": "Amparo e Federico no dia do casamento"
+    },
+    {
+      "src": "img/galeria/65/4.jpg",
+      "texto": "Con sus primeros hijos",
+      "en": "With their first children",
+      "fr": "Avec leurs premiers enfants",
+      "it": "Con i primi figli",
+      "pt": "Com os primeiros filhos"
+    },
+    {
+      "src": "img/galeria/65/5.jpg",
+      "texto": "Amparo y Federico ante monseñor García Lahiguera",
+      "en": "Amparo and Federico before Archbishop García Lahiguera",
+      "fr": "Amparo et Federico devant Mgr García Lahiguera",
+      "it": "Amparo e Federico davanti a mons. García Lahiguera",
+      "pt": "Amparo e Federico diante de dom García Lahiguera"
+    },
+    {
+      "src": "img/galeria/65/6.jpg",
+      "texto": "Amparo en el mar",
+      "en": "Amparo at the seaside",
+      "fr": "Amparo à la mer",
+      "it": "Amparo al mare",
+      "pt": "Amparo no mar"
+    },
+    {
+      "src": "img/galeria/65/7.jpg",
+      "texto": "Amparo en la montaña",
+      "en": "Amparo in the mountains",
+      "fr": "Amparo à la montagne",
+      "it": "Amparo in montagna",
+      "pt": "Amparo na montanha"
+    },
+    {
+      "src": "img/galeria/65/8.jpg",
+      "texto": "Amparo y Federico en el campo",
+      "en": "Amparo and Federico in the countryside",
+      "fr": "Amparo et Federico à la campagne",
+      "it": "Amparo e Federico in campagna",
+      "pt": "Amparo e Federico no campo"
+    },
+    {
+      "src": "img/galeria/65/9.jpg",
+      "texto": "Amparo y Federico con sus once hijos",
+      "en": "Amparo and Federico with their eleven children",
+      "fr": "Amparo et Federico avec leurs onze enfants",
+      "it": "Amparo e Federico con gli undici figli",
+      "pt": "Amparo e Federico com os onze filhos"
+    },
+    {
+      "src": "img/galeria/65/10.jpg",
+      "texto": "Amparo al aire libre",
+      "en": "Amparo outdoors",
+      "fr": "Amparo en plein air",
+      "it": "Amparo all'aria aperta",
+      "pt": "Amparo ao ar livre"
+    },
+    {
+      "src": "img/galeria/65/11.jpg",
+      "texto": "La familia reunida, con los hijos ya grandes",
+      "en": "The family together, with the children grown up",
+      "fr": "La famille réunie, avec les enfants devenus grands",
+      "it": "La famiglia riunita, con i figli ormai grandi",
+      "pt": "A família reunida, com os filhos já crescidos"
+    },
+    {
+      "src": "img/galeria/65/12.jpg",
+      "texto": "Retrato de Amparo",
+      "en": "Portrait of Amparo",
+      "fr": "Portrait d'Amparo",
+      "it": "Ritratto di Amparo",
+      "pt": "Retrato de Amparo"
+    },
+    {
+      "src": "img/galeria/65/13.jpg",
+      "texto": "Amparo en sus últimos años",
+      "en": "Amparo in her later years",
+      "fr": "Amparo dans ses dernières années",
+      "it": "Amparo negli ultimi anni",
+      "pt": "Amparo nos últimos anos"
+    },
+    {
+      "src": "img/galeria/65/14.jpg",
+      "texto": "Amparo y Federico ya mayores, con sus hijas",
+      "en": "Amparo and Federico in old age, with their daughters",
+      "fr": "Amparo et Federico âgés, avec leurs filles",
+      "it": "Amparo e Federico anziani, con le figlie",
+      "pt": "Amparo e Federico já idosos, com as filhas"
+    }
   ]
 }
