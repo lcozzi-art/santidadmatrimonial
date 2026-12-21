@@ -5994,5 +5994,63 @@
       "it": "",
       "pt": ""
     }
+  ],
+  "478": [
+    {
+      "src": "img/galeria/478/1.jpg",
+      "texto": "Settimio de uniforme",
+      "en": "Settimio in uniform",
+      "fr": "Settimio en uniforme",
+      "it": "Settimio in uniforme",
+      "pt": "Settimio de uniforme"
+    },
+    {
+      "src": "img/galeria/478/2.jpg",
+      "texto": "Licia joven",
+      "en": "Young Licia",
+      "fr": "Licia jeune",
+      "it": "Licia da giovane",
+      "pt": "Licia jovem"
+    },
+    {
+      "src": "img/galeria/478/3.jpg",
+      "texto": "Licia y Settimio con su hijo, el Padre Stefano Manelli",
+      "en": "Licia and Settimio with their son, Fr. Stefano Manelli",
+      "fr": "Licia et Settimio avec leur fils, le P. Stefano Manelli",
+      "it": "Licia e Settimio con il figlio, padre Stefano Manelli",
+      "pt": "Licia e Settimio com o filho, Padre Stefano Manelli"
+    },
+    {
+      "src": "img/galeria/478/4.jpg",
+      "texto": "La familia Manelli",
+      "en": "The Manelli family",
+      "fr": "La famille Manelli",
+      "it": "La famiglia Manelli",
+      "pt": "A família Manelli"
+    },
+    {
+      "src": "img/galeria/478/5.jpg",
+      "texto": "Settimio y Licia con parte de la familia",
+      "en": "Settimio and Licia with part of the family",
+      "fr": "Settimio et Licia avec une partie de la famille",
+      "it": "Settimio e Licia con parte della famiglia",
+      "pt": "Settimio e Licia com parte da família"
+    },
+    {
+      "src": "img/galeria/478/6.jpg",
+      "texto": "Licia en sus últimos años",
+      "en": "Licia in her last years",
+      "fr": "Licia dans ses dernières années",
+      "it": "Licia negli ultimi anni",
+      "pt": "Licia em seus últimos anos"
+    },
+    {
+      "src": "img/galeria/478/7.jpg",
+      "texto": "El Padre Stefano Manelli, hijo de Settimio y Licia",
+      "en": "Fr. Stefano Manelli, son of Settimio and Licia",
+      "fr": "Le P. Stefano Manelli, fils de Settimio et Licia",
+      "it": "Padre Stefano Manelli, figlio di Settimio e Licia",
+      "pt": "Padre Stefano Manelli, filho de Settimio e Licia"
+    }
   ]
 }
