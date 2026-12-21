@@ -6052,5 +6052,55 @@
       "it": "Padre Stefano Manelli, figlio di Settimio e Licia",
       "pt": "Padre Stefano Manelli, filho de Settimio e Licia"
     }
+  ],
+  "77": [
+    {
+      "src": "img/galeria/77/1.jpg",
+      "texto": "Antonino joven",
+      "en": "Young Antonino",
+      "fr": "Antonino jeune",
+      "it": "Antonino da giovane",
+      "pt": "Antonino jovem"
+    },
+    {
+      "src": "img/galeria/77/2.jpg",
+      "texto": "Boda de Antonino",
+      "en": "Antonino's wedding",
+      "fr": "Mariage d'Antonino",
+      "it": "Matrimonio di Antonino",
+      "pt": "Casamento de Antonino"
+    },
+    {
+      "src": "img/galeria/77/3.jpg",
+      "texto": "Antonino con su esposa y sus primeros hijos",
+      "en": "Antonino with his wife and their first children",
+      "fr": "Antonino avec son épouse et leurs premiers enfants",
+      "it": "Antonino con la moglie e i primi figli",
+      "pt": "Antonino com a esposa e os primeiros filhos"
+    },
+    {
+      "src": "img/galeria/77/4.jpg",
+      "texto": "Estampa del Siervo de Dios, «apóstol de la caridad»",
+      "en": "Holy card of the Servant of God, \"apostle of charity\"",
+      "fr": "Image pieuse du Serviteur de Dieu, « apôtre de la charité »",
+      "it": "Santino del Servo di Dio, \"apostolo della carità\"",
+      "pt": "Santinho do Servo de Deus, \"apóstolo da caridade\""
+    },
+    {
+      "src": "img/galeria/77/5.jpg",
+      "texto": "Antonino en sus últimos años",
+      "en": "Antonino in his later years",
+      "fr": "Antonino dans ses dernières années",
+      "it": "Antonino negli ultimi anni",
+      "pt": "Antonino nos últimos anos"
+    },
+    {
+      "src": "img/galeria/77/6.jpg",
+      "texto": "Su sepultura",
+      "en": "His tomb",
+      "fr": "Sa sépulture",
+      "it": "La sua sepoltura",
+      "pt": "O seu túmulo"
+    }
   ]
 }
