@@ -6302,5 +6302,39 @@
       "it": "Maria Aristea negli ultimi anni",
       "pt": "Maria Aristea em seus últimos anos"
     }
+  ],
+  "125": [
+    {
+      "src": "img/galeria/125/1.jpg",
+      "texto": "Colette Lamontagne-Samson",
+      "en": "Colette Lamontagne-Samson",
+      "fr": "Colette Lamontagne-Samson",
+      "it": "Colette Lamontagne-Samson",
+      "pt": "Colette Lamontagne-Samson"
+    },
+    {
+      "src": "img/galeria/125/2.jpg",
+      "texto": "Colette y la insignia de la Orden Nacional de Quebec, que recibió en 1987",
+      "en": "Colette and the insignia of the National Order of Quebec, which she received in 1987",
+      "fr": "Colette et l'insigne de l'Ordre national du Québec, reçu en 1987",
+      "it": "Colette e l'insegna dell'Ordine nazionale del Québec, ricevuta nel 1987",
+      "pt": "Colette e a insígnia da Ordem Nacional do Quebec, recebida em 1987"
+    },
+    {
+      "src": "img/galeria/125/3.jpg",
+      "texto": "La Maison Revivre, en la calle Saint-Vallier Ouest de Quebec",
+      "en": "Maison Revivre, on Saint-Vallier Ouest Street in Quebec City",
+      "fr": "La Maison Revivre, rue Saint-Vallier Ouest, à Québec",
+      "it": "La Maison Revivre, in rue Saint-Vallier Ouest a Québec",
+      "pt": "A Maison Revivre, na rua Saint-Vallier Ouest, em Quebec"
+    },
+    {
+      "src": "img/galeria/125/4.jpg",
+      "texto": "Una comida en la Maison Revivre",
+      "en": "A meal at Maison Revivre",
+      "fr": "Un repas à la Maison Revivre",
+      "it": "Un pasto alla Maison Revivre",
+      "pt": "Uma refeição na Maison Revivre"
+    }
   ]
 }
