@@ -6336,5 +6336,87 @@
       "it": "Un pasto alla Maison Revivre",
       "pt": "Uma refeição na Maison Revivre"
     }
+  ],
+  "129": [
+    {
+      "src": "img/galeria/129/1.jpg",
+      "texto": "Cora y Mack en 1952",
+      "en": "Cora and Mack in 1952",
+      "fr": "Cora et Mack en 1952",
+      "it": "Cora e Mack nel 1952",
+      "pt": "Cora e Mack em 1952"
+    },
+    {
+      "src": "img/galeria/129/2.jpg",
+      "texto": "Cora a los 32 años",
+      "en": "Cora at 32",
+      "fr": "Cora à 32 ans",
+      "it": "Cora a 32 anni",
+      "pt": "Cora aos 32 anos"
+    },
+    {
+      "src": "img/galeria/129/3.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
+    },
+    {
+      "src": "img/galeria/129/4.jpg",
+      "texto": "Con su director espiritual, el padre Frank Parrish S.J.",
+      "en": "With her spiritual director, Fr. Frank Parrish, S.J.",
+      "fr": "Avec son directeur spirituel, le père Frank Parrish, S.J.",
+      "it": "Con il suo direttore spirituale, padre Frank Parrish S.J.",
+      "pt": "Com seu diretor espiritual, o padre Frank Parrish, S.J."
+    },
+    {
+      "src": "img/galeria/129/5.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
+    },
+    {
+      "src": "img/galeria/129/6.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
+    },
+    {
+      "src": "img/galeria/129/7.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
+    },
+    {
+      "src": "img/galeria/129/8.jpg",
+      "texto": "Cora muestra la mano con la marca de los estigmas",
+      "en": "Cora shows her hand bearing the mark of the stigmata",
+      "fr": "Cora montre sa main portant la marque des stigmates",
+      "it": "Cora mostra la mano con il segno delle stimmate",
+      "pt": "Cora mostra a mão com a marca dos estigmas"
+    },
+    {
+      "src": "img/galeria/129/9.jpg",
+      "texto": "Cora con los rollos mecanografiados de sus escritos",
+      "en": "Cora with the typed scrolls of her writings",
+      "fr": "Cora avec les rouleaux dactylographiés de ses écrits",
+      "it": "Cora con i rotoli dattiloscritti dei suoi scritti",
+      "pt": "Cora com os rolos datilografados de seus escritos"
+    },
+    {
+      "src": "img/galeria/129/10.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
+    }
   ]
 }
