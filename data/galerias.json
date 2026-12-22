@@ -6336,5 +6336,79 @@
       "it": "Un pasto alla Maison Revivre",
       "pt": "Uma refeição na Maison Revivre"
     }
+  ],
+  "129": [
+    {
+      "src": "img/galeria/129/1.jpg",
+      "texto": "Cora a los 32 años",
+      "en": "Cora at 32",
+      "fr": "Cora à 32 ans",
+      "it": "Cora a 32 anni",
+      "pt": "Cora aos 32 anos"
+    },
+    {
+      "src": "img/galeria/129/2.jpg",
+      "texto": "Cora junto a una pérgola con enredaderas",
+      "en": "Cora by a vine-covered arbor",
+      "fr": "Cora près d'une tonnelle couverte de plantes grimpantes",
+      "it": "Cora accanto a un pergolato coperto di rampicanti",
+      "pt": "Cora junto a uma pérgola coberta de trepadeiras"
+    },
+    {
+      "src": "img/galeria/129/3.jpg",
+      "texto": "Cora con el padre Frank Parish",
+      "en": "Cora with Fr. Frank Parish",
+      "fr": "Cora avec le père Frank Parish",
+      "it": "Cora con padre Frank Parish",
+      "pt": "Cora com o padre Frank Parish"
+    },
+    {
+      "src": "img/galeria/129/4.jpg",
+      "texto": "Cora con un cuadro de Jesús detrás",
+      "en": "Cora with a picture of Jesus behind her",
+      "fr": "Cora avec un tableau de Jésus derrière elle",
+      "it": "Cora con un quadro di Gesù alle spalle",
+      "pt": "Cora com um quadro de Jesus atrás dela"
+    },
+    {
+      "src": "img/galeria/129/5.jpg",
+      "texto": "Cora sonriente",
+      "en": "Cora smiling",
+      "fr": "Cora souriante",
+      "it": "Cora sorridente",
+      "pt": "Cora sorridente"
+    },
+    {
+      "src": "img/galeria/129/6.jpg",
+      "texto": "Retrato de Cora en su madurez",
+      "en": "Portrait of Cora in middle age",
+      "fr": "Portrait de Cora dans sa maturité",
+      "it": "Ritratto di Cora nella maturità",
+      "pt": "Retrato de Cora na maturidade"
+    },
+    {
+      "src": "img/galeria/129/7.jpg",
+      "texto": "Cora muestra la mano con la marca de los estigmas",
+      "en": "Cora shows her hand bearing the mark of the stigmata",
+      "fr": "Cora montre sa main portant la marque des stigmates",
+      "it": "Cora mostra la mano con il segno delle stimmate",
+      "pt": "Cora mostra a mão com a marca dos estigmas"
+    },
+    {
+      "src": "img/galeria/129/8.jpg",
+      "texto": "Cora con los rollos mecanografiados de sus escritos",
+      "en": "Cora with the typed scrolls of her writings",
+      "fr": "Cora avec les rouleaux dactylographiés de ses écrits",
+      "it": "Cora con i rotoli dattiloscritti dei suoi scritti",
+      "pt": "Cora com os rolos datilografados de seus escritos"
+    },
+    {
+      "src": "img/galeria/129/9.jpg",
+      "texto": "Cora con su perro y un rosario",
+      "en": "Cora with her dog and a rosary",
+      "fr": "Cora avec son chien et un chapelet",
+      "it": "Cora con il suo cane e un rosario",
+      "pt": "Cora com seu cachorro e um terço"
+    }
   ]
 }
