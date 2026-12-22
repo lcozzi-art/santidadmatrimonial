@@ -89,7 +89,7 @@ window.TRADUCCION = {
     "fundador/a": "founder", "educador/a": "educator", "nobles": "nobility", "benefactor/a": "benefactor",
     "padres de santo": "parents of a saint", "otros": "other", "médico": "physician", "profesional": "professional",
     "vidente o mística": "seer or mystic", "escritor/periodista": "writer/journalist", "esposas orantes": "praying spouses",
-    "activista social": "social activist", "labrador": "farmer", "pro vida": "pro-life", "artesano": "craftsman"
+    "activista social": "social activist", "labrador": "farmer", "pro vida": "pro-life", "político/a": "politician", "artesano": "craftsman"
   },
   continentes: { "Europa": "Europe", "América": "Americas", "Asia": "Asia", "África": "Africa", "Oceanía": "Oceania" },
   meses: {
