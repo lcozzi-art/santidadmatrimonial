@@ -6522,5 +6522,55 @@
       "src": "img/galeria/98/10.jpg",
       "texto": ""
     }
+  ],
+  "110": [
+    {
+      "src": "img/galeria/110/1.jpg",
+      "texto": "Litografía publicada en Londres en 1851",
+      "en": "Lithograph published in London in 1851",
+      "fr": "Lithographie publiée à Londres en 1851",
+      "it": "Litografia pubblicata a Londra nel 1851",
+      "pt": "Litografia publicada em Londres em 1851"
+    },
+    {
+      "src": "img/galeria/110/2.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/110/3.jpg",
+      "texto": "Grabado a partir de un daguerrotipo de Antoine Claudet",
+      "en": "Engraving after a daguerreotype by Antoine Claudet",
+      "fr": "Gravure d’après un daguerréotype d’Antoine Claudet",
+      "it": "Incisione da un dagherrotipo di Antoine Claudet",
+      "pt": "Gravura a partir de um daguerreótipo de Antoine Claudet"
+    },
+    {
+      "src": "img/galeria/110/4.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/110/5.jpg",
+      "texto": "Tumba de Caroline y Archibald en Northampton",
+      "en": "Tomb of Caroline and Archibald in Northampton",
+      "fr": "Tombe de Caroline et Archibald à Northampton",
+      "it": "Tomba di Caroline e Archibald a Northampton",
+      "pt": "Túmulo de Caroline e Archibald em Northampton"
+    },
+    {
+      "src": "img/galeria/110/6.jpg",
+      "texto": "Caroline en el billete australiano de 5 dólares (1967-1992)",
+      "en": "Caroline on the Australian five-dollar note (1967-1992)",
+      "fr": "Caroline sur le billet australien de 5 dollars (1967-1992)",
+      "it": "Caroline sulla banconota australiana da 5 dollari (1967-1992)",
+      "pt": "Caroline na nota australiana de 5 dólares (1967-1992)"
+    },
+    {
+      "src": "img/galeria/110/7.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/110/8.jpg",
+      "texto": ""
+    }
   ]
 }
