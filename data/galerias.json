@@ -6526,6 +6526,14 @@
   "110": [
     {
       "src": "img/galeria/110/1.jpg",
+      "texto": "Archibald, oficial del ejército de Madrás",
+      "en": "Archibald, an officer of the Madras Army",
+      "fr": "Archibald, officier de l’armée de Madras",
+      "it": "Archibald, ufficiale dell’esercito di Madras",
+      "pt": "Archibald, oficial do exército de Madras"
+    },
+    {
+      "src": "img/galeria/110/2.jpg",
       "texto": "Litografía publicada en Londres en 1851",
       "en": "Lithograph published in London in 1851",
       "fr": "Lithographie publiée à Londres en 1851",
@@ -6533,11 +6541,11 @@
       "pt": "Litografia publicada em Londres em 1851"
     },
     {
-      "src": "img/galeria/110/2.jpg",
+      "src": "img/galeria/110/3.jpg",
       "texto": ""
     },
     {
-      "src": "img/galeria/110/3.jpg",
+      "src": "img/galeria/110/4.jpg",
       "texto": "Grabado a partir de un daguerrotipo de Antoine Claudet",
       "en": "Engraving after a daguerreotype by Antoine Claudet",
       "fr": "Gravure d’après un daguerréotype d’Antoine Claudet",
@@ -6545,11 +6553,11 @@
       "pt": "Gravura a partir de um daguerreótipo de Antoine Claudet"
     },
     {
-      "src": "img/galeria/110/4.jpg",
+      "src": "img/galeria/110/5.jpg",
       "texto": ""
     },
     {
-      "src": "img/galeria/110/5.jpg",
+      "src": "img/galeria/110/6.jpg",
       "texto": "Tumba de Caroline y Archibald en Northampton",
       "en": "Tomb of Caroline and Archibald in Northampton",
       "fr": "Tombe de Caroline et Archibald à Northampton",
@@ -6557,7 +6565,15 @@
       "pt": "Túmulo de Caroline e Archibald em Northampton"
     },
     {
-      "src": "img/galeria/110/6.jpg",
+      "src": "img/galeria/110/7.jpg",
+      "texto": "Placa en East Maitland, donde Caroline fundó un albergue para inmigrantes",
+      "en": "Plaque in East Maitland, where Caroline founded a hostel for immigrants",
+      "fr": "Plaque à East Maitland, où Caroline fonda un foyer pour immigrantes",
+      "it": "Targa a East Maitland, dove Caroline fondò un ostello per immigrate",
+      "pt": "Placa em East Maitland, onde Caroline fundou um albergue para imigrantes"
+    },
+    {
+      "src": "img/galeria/110/8.jpg",
       "texto": "Caroline en el billete australiano de 5 dólares (1967-1992)",
       "en": "Caroline on the Australian five-dollar note (1967-1992)",
       "fr": "Caroline sur le billet australien de 5 dollars (1967-1992)",
@@ -6565,7 +6581,7 @@
       "pt": "Caroline na nota australiana de 5 dólares (1967-1992)"
     },
     {
-      "src": "img/galeria/110/7.jpg",
+      "src": "img/galeria/110/9.jpg",
       "texto": ""
     }
   ]
