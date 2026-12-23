@@ -6430,5 +6430,35 @@
       "it": "Fonte: coraevans.com",
       "pt": "Fonte: coraevans.com"
     }
+  ],
+  "55": [
+    {
+      "src": "img/galeria/55/1.jpg",
+      "texto": "Alessandro de joven",
+      "en": "Alessandro as a young man",
+      "fr": "Alessandro jeune",
+      "it": "Alessandro da giovane",
+      "pt": "Alessandro jovem"
+    },
+    {
+      "src": "img/galeria/55/2.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/55/3.jpg",
+      "texto": "Alessandro y Luisa con sus tres hijos",
+      "en": "Alessandro and Luisa with their three children",
+      "fr": "Alessandro et Luisa avec leurs trois enfants",
+      "it": "Alessandro e Luisa con i loro tre figli",
+      "pt": "Alessandro e Luisa com seus três filhos"
+    },
+    {
+      "src": "img/galeria/55/4.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/55/5.jpg",
+      "texto": ""
+    }
   ]
 }
