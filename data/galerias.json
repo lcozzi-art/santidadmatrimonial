@@ -6480,10 +6480,6 @@
     },
     {
       "src": "img/galeria/98/4.jpg",
-      "texto": ""
-    },
-    {
-      "src": "img/galeria/98/5.jpg",
       "texto": "La familia en abril de 1948, un año después de la aparición",
       "en": "The family in April 1948, a year after the apparition",
       "fr": "La famille en avril 1948, un an après l’apparition",
@@ -6491,7 +6487,7 @@
       "pt": "A família em abril de 1948, um ano depois da aparição"
     },
     {
-      "src": "img/galeria/98/6.jpg",
+      "src": "img/galeria/98/5.jpg",
       "texto": "Procesión a la gruta de las Tre Fontane",
       "en": "Procession to the Tre Fontane grotto",
       "fr": "Procession vers la grotte des Tre Fontane",
@@ -6499,7 +6495,7 @@
       "pt": "Procissão à gruta das Tre Fontane"
     },
     {
-      "src": "img/galeria/98/7.jpg",
+      "src": "img/galeria/98/6.jpg",
       "texto": "La Virgen de la Revelación en la gruta de las Tre Fontane",
       "en": "The Virgin of Revelation in the Tre Fontane grotto",
       "fr": "La Vierge de la Révélation dans la grotte des Tre Fontane",
@@ -6507,11 +6503,11 @@
       "pt": "A Virgem da Revelação na gruta das Tre Fontane"
     },
     {
-      "src": "img/galeria/98/8.jpg",
+      "src": "img/galeria/98/7.jpg",
       "texto": ""
     },
     {
-      "src": "img/galeria/98/9.jpg",
+      "src": "img/galeria/98/8.jpg",
       "texto": "Bruno en tiempos de la SACRI, la asociación que fundó",
       "en": "Bruno at the time of SACRI, the association he founded",
       "fr": "Bruno à l’époque de la SACRI, l’association qu’il a fondée",
@@ -6519,11 +6515,11 @@
       "pt": "Bruno na época da SACRI, a associação que fundou"
     },
     {
-      "src": "img/galeria/98/10.jpg",
+      "src": "img/galeria/98/9.jpg",
       "texto": ""
     },
     {
-      "src": "img/galeria/98/11.jpg",
+      "src": "img/galeria/98/10.jpg",
       "texto": ""
     }
   ]
