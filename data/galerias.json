@@ -6456,5 +6456,75 @@
       "src": "img/galeria/55/4.jpg",
       "texto": ""
     }
+  ],
+  "98": [
+    {
+      "src": "img/galeria/98/1.jpg",
+      "texto": "Bruno de joven",
+      "en": "Bruno as a young man",
+      "fr": "Bruno jeune",
+      "it": "Bruno da giovane",
+      "pt": "Bruno jovem"
+    },
+    {
+      "src": "img/galeria/98/2.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/98/3.jpg",
+      "texto": "Bruno y Yolanda con sus tres hijos",
+      "en": "Bruno and Yolanda with their three children",
+      "fr": "Bruno et Yolanda avec leurs trois enfants",
+      "it": "Bruno e Iolanda con i loro tre figli",
+      "pt": "Bruno e Yolanda com seus três filhos"
+    },
+    {
+      "src": "img/galeria/98/4.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/98/5.jpg",
+      "texto": "La familia en abril de 1948, un año después de la aparición",
+      "en": "The family in April 1948, a year after the apparition",
+      "fr": "La famille en avril 1948, un an après l’apparition",
+      "it": "La famiglia nell’aprile 1948, un anno dopo l’apparizione",
+      "pt": "A família em abril de 1948, um ano depois da aparição"
+    },
+    {
+      "src": "img/galeria/98/6.jpg",
+      "texto": "Procesión a la gruta de las Tre Fontane",
+      "en": "Procession to the Tre Fontane grotto",
+      "fr": "Procession vers la grotte des Tre Fontane",
+      "it": "Processione alla grotta delle Tre Fontane",
+      "pt": "Procissão à gruta das Tre Fontane"
+    },
+    {
+      "src": "img/galeria/98/7.jpg",
+      "texto": "La Virgen de la Revelación en la gruta de las Tre Fontane",
+      "en": "The Virgin of Revelation in the Tre Fontane grotto",
+      "fr": "La Vierge de la Révélation dans la grotte des Tre Fontane",
+      "it": "La Vergine della Rivelazione nella grotta delle Tre Fontane",
+      "pt": "A Virgem da Revelação na gruta das Tre Fontane"
+    },
+    {
+      "src": "img/galeria/98/8.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/98/9.jpg",
+      "texto": "Bruno en tiempos de la SACRI, la asociación que fundó",
+      "en": "Bruno at the time of SACRI, the association he founded",
+      "fr": "Bruno à l’époque de la SACRI, l’association qu’il a fondée",
+      "it": "Bruno al tempo della SACRI, l’associazione da lui fondata",
+      "pt": "Bruno na época da SACRI, a associação que fundou"
+    },
+    {
+      "src": "img/galeria/98/10.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/98/11.jpg",
+      "texto": ""
+    }
   ]
 }
