@@ -6526,6 +6526,10 @@
   "110": [
     {
       "src": "img/galeria/110/1.jpg",
+      "texto": ""
+    },
+    {
+      "src": "img/galeria/110/2.jpg",
       "texto": "Archibald, oficial del ejército de Madrás",
       "en": "Archibald, an officer of the Madras Army",
       "fr": "Archibald, officier de l’armée de Madras",
@@ -6533,7 +6537,7 @@
       "pt": "Archibald, oficial do exército de Madras"
     },
     {
-      "src": "img/galeria/110/2.jpg",
+      "src": "img/galeria/110/3.jpg",
       "texto": "Litografía publicada en Londres en 1851",
       "en": "Lithograph published in London in 1851",
       "fr": "Lithographie publiée à Londres en 1851",
@@ -6541,20 +6545,16 @@
       "pt": "Litografia publicada em Londres em 1851"
     },
     {
-      "src": "img/galeria/110/3.jpg",
+      "src": "img/galeria/110/4.jpg",
       "texto": ""
     },
     {
-      "src": "img/galeria/110/4.jpg",
+      "src": "img/galeria/110/5.jpg",
       "texto": "Grabado a partir de un daguerrotipo de Antoine Claudet",
       "en": "Engraving after a daguerreotype by Antoine Claudet",
       "fr": "Gravure d’après un daguerréotype d’Antoine Claudet",
       "it": "Incisione da un dagherrotipo di Antoine Claudet",
       "pt": "Gravura a partir de um daguerreótipo de Antoine Claudet"
-    },
-    {
-      "src": "img/galeria/110/5.jpg",
-      "texto": ""
     },
     {
       "src": "img/galeria/110/6.jpg",
@@ -6579,10 +6579,6 @@
       "fr": "Caroline sur le billet australien de 5 dollars (1967-1992)",
       "it": "Caroline sulla banconota australiana da 5 dollari (1967-1992)",
       "pt": "Caroline na nota australiana de 5 dólares (1967-1992)"
-    },
-    {
-      "src": "img/galeria/110/9.jpg",
-      "texto": ""
     }
   ]
 }
