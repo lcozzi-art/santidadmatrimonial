@@ -6580,5 +6580,47 @@
       "it": "Caroline sulla banconota australiana da 5 dollari (1967-1992)",
       "pt": "Caroline na nota australiana de 5 dólares (1967-1992)"
     }
+  ],
+  "119": [
+    {
+      "src": "img/galeria/119/1.jpg",
+      "texto": "Celia en su juventud, retrato al óleo",
+      "en": "Celia in her youth, oil portrait",
+      "fr": "Celia dans sa jeunesse, portrait à l’huile",
+      "it": "Celia da giovane, ritratto a olio",
+      "pt": "Celia na juventude, retrato a óleo"
+    },
+    {
+      "src": "img/galeria/119/2.jpg",
+      "texto": "Celia en su juventud",
+      "en": "Celia in her youth",
+      "fr": "Celia dans sa jeunesse",
+      "it": "Celia da giovane",
+      "pt": "Celia na juventude"
+    },
+    {
+      "src": "img/galeria/119/3.jpg",
+      "texto": "Ya religiosa, con Rosa",
+      "en": "As a religious sister, with Rosa",
+      "fr": "Devenue religieuse, avec Rosa",
+      "it": "Ormai religiosa, con Rosa",
+      "pt": "Já religiosa, com Rosa"
+    },
+    {
+      "src": "img/galeria/119/4.jpg",
+      "texto": "Acompañada por una hermana de la congregación",
+      "en": "With a sister of the congregation",
+      "fr": "Avec une sœur de la congrégation",
+      "it": "Con una sorella della congregazione",
+      "pt": "Com uma irmã da congregação"
+    },
+    {
+      "src": "img/galeria/119/5.jpg",
+      "texto": "En comunidad con las Esclavas del Divino Corazón",
+      "en": "In community with the Handmaids of the Divine Heart",
+      "fr": "En communauté avec les Esclaves du Divin Cœur",
+      "it": "In comunità con le Ancelle del Divin Cuore",
+      "pt": "Em comunidade com as Escravas do Divino Coração"
+    }
   ]
 }
