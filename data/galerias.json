@@ -6730,5 +6730,71 @@
       "it": "Papa Francesco con un messale dalla copertina cesellata da Ozsvári · Fonte: L'Osservatore Romano",
       "pt": "O papa Francisco com um missal de capa lavrada por Ozsvári · Fonte: L'Osservatore Romano"
     }
+  ],
+  "50": [
+    {
+      "src": "img/galeria/50/1.jpg",
+      "texto": "Albertina en el campo",
+      "en": "Albertina in the countryside",
+      "fr": "Albertina à la campagne",
+      "it": "Albertina in campagna",
+      "pt": "Albertina no campo"
+    },
+    {
+      "src": "img/galeria/50/2.jpg",
+      "texto": "Con las celadoras de la colonia de verano del CIF de Carpi",
+      "en": "With the counselors of the CIF summer camp in Carpi",
+      "fr": "Avec les monitrices de la colonie de vacances du CIF de Carpi",
+      "it": "Con le vigilatrici della colonia del CIF di Carpi",
+      "pt": "Com as monitoras da colônia de férias do CIF de Carpi"
+    },
+    {
+      "src": "img/galeria/50/3.jpg",
+      "texto": "Albertina",
+      "en": "Albertina",
+      "fr": "Albertina",
+      "it": "Albertina",
+      "pt": "Albertina"
+    },
+    {
+      "src": "img/galeria/50/4.jpg",
+      "texto": "Albertina Violi Zirondoli",
+      "en": "Albertina Violi Zirondoli",
+      "fr": "Albertina Violi Zirondoli",
+      "it": "Albertina Violi Zirondoli",
+      "pt": "Albertina Violi Zirondoli"
+    },
+    {
+      "src": "img/galeria/50/5.jpg",
+      "texto": "Con su hijo Alfredo («Maras»), entonces de quince años",
+      "en": "With her son Alfredo (“Maras”), then fifteen",
+      "fr": "Avec son fils Alfredo (« Maras »), alors âgé de quinze ans",
+      "it": "Con il figlio Alfredo («Maras»), allora quindicenne",
+      "pt": "Com o filho Alfredo («Maras»), então com quinze anos"
+    },
+    {
+      "src": "img/galeria/50/6.jpg",
+      "texto": "Con su hijo Alfredo («Maras») en el hospital",
+      "en": "With her son Alfredo (“Maras”) in the hospital",
+      "fr": "Avec son fils Alfredo (« Maras ») à l’hôpital",
+      "it": "Con il figlio Alfredo («Maras») in ospedale",
+      "pt": "Com o filho Alfredo («Maras») no hospital"
+    },
+    {
+      "src": "img/galeria/50/7.jpg",
+      "texto": "Con su esposo Livio",
+      "en": "With her husband Livio",
+      "fr": "Avec son mari Livio",
+      "it": "Con il marito Livio",
+      "pt": "Com o marido Livio"
+    },
+    {
+      "src": "img/galeria/50/8.jpg",
+      "texto": "Retrato pintado",
+      "en": "Painted portrait",
+      "fr": "Portrait peint",
+      "it": "Ritratto dipinto",
+      "pt": "Retrato pintado"
+    }
   ]
 }
