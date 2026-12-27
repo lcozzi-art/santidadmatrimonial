@@ -6626,19 +6626,19 @@
   "120": [
     {
       "src": "img/galeria/120/1.jpg",
-      "texto": "Celina Chludzińska",
-      "en": "Celina Chludzińska",
-      "fr": "Celina Chludzińska",
-      "it": "Celina Chludzińska",
-      "pt": "Celina Chludzińska"
-    },
-    {
-      "src": "img/galeria/120/2.jpg",
       "texto": "Celina Borzęcka",
       "en": "Celina Borzęcka",
       "fr": "Celina Borzęcka",
       "it": "Celina Borzęcka",
       "pt": "Celina Borzęcka"
+    },
+    {
+      "src": "img/galeria/120/2.jpg",
+      "texto": "Celina Chludzińska",
+      "en": "Celina Chludzińska",
+      "fr": "Celina Chludzińska",
+      "it": "Celina Chludzińska",
+      "pt": "Celina Chludzińska"
     },
     {
       "src": "img/galeria/120/3.jpg",
