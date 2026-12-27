@@ -6734,11 +6734,11 @@
   "50": [
     {
       "src": "img/galeria/50/1.jpg",
-      "texto": "Albertina en el campo",
-      "en": "Albertina in the countryside",
-      "fr": "Albertina à la campagne",
-      "it": "Albertina in campagna",
-      "pt": "Albertina no campo"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
       "src": "img/galeria/50/2.jpg",
@@ -6750,19 +6750,19 @@
     },
     {
       "src": "img/galeria/50/3.jpg",
-      "texto": "Albertina",
-      "en": "Albertina",
-      "fr": "Albertina",
-      "it": "Albertina",
-      "pt": "Albertina"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
       "src": "img/galeria/50/4.jpg",
-      "texto": "Albertina Violi Zirondoli",
-      "en": "Albertina Violi Zirondoli",
-      "fr": "Albertina Violi Zirondoli",
-      "it": "Albertina Violi Zirondoli",
-      "pt": "Albertina Violi Zirondoli"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     },
     {
       "src": "img/galeria/50/5.jpg",
@@ -6790,11 +6790,11 @@
     },
     {
       "src": "img/galeria/50/8.jpg",
-      "texto": "Retrato pintado",
-      "en": "Painted portrait",
-      "fr": "Portrait peint",
-      "it": "Ritratto dipinto",
-      "pt": "Retrato pintado"
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
     }
   ]
 }
