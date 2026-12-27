@@ -6626,6 +6626,14 @@
   "120": [
     {
       "src": "img/galeria/120/1.jpg",
+      "texto": "Celina Chludzińska",
+      "en": "Celina Chludzińska",
+      "fr": "Celina Chludzińska",
+      "it": "Celina Chludzińska",
+      "pt": "Celina Chludzińska"
+    },
+    {
+      "src": "img/galeria/120/2.jpg",
       "texto": "Celina Borzęcka",
       "en": "Celina Borzęcka",
       "fr": "Celina Borzęcka",
@@ -6633,7 +6641,7 @@
       "pt": "Celina Borzęcka"
     },
     {
-      "src": "img/galeria/120/2.jpg",
+      "src": "img/galeria/120/3.jpg",
       "texto": "Józef Borzęcki con su hija Jadwiga",
       "en": "Józef Borzęcki with his daughter Jadwiga",
       "fr": "Józef Borzęcki avec sa fille Jadwiga",
@@ -6641,7 +6649,7 @@
       "pt": "Józef Borzęcki com a filha Jadwiga"
     },
     {
-      "src": "img/galeria/120/3.jpg",
+      "src": "img/galeria/120/4.jpg",
       "texto": "Celina con su hija Jadwiga",
       "en": "Celina with her daughter Jadwiga",
       "fr": "Celina avec sa fille Jadwiga",
@@ -6649,7 +6657,7 @@
       "pt": "Celina com a filha Jadwiga"
     },
     {
-      "src": "img/galeria/120/4.jpg",
+      "src": "img/galeria/120/5.jpg",
       "texto": "Madre Celina, fundadora de las Hermanas de la Resurrección",
       "en": "Mother Celina, foundress of the Sisters of the Resurrection",
       "fr": "Mère Celina, fondatrice des Sœurs de la Résurrection",
