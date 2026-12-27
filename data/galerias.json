@@ -6796,5 +6796,39 @@
       "it": "",
       "pt": ""
     }
+  ],
+  "132": [
+    {
+      "src": "img/galeria/132/1.jpg",
+      "texto": "De joven",
+      "en": "As a young woman",
+      "fr": "Jeune fille",
+      "it": "Da ragazza",
+      "pt": "Quando jovem"
+    },
+    {
+      "src": "img/galeria/132/2.jpg",
+      "texto": "En el taller de encuadernación «Solidaridad y Servicio» de Massa e Cozzile",
+      "en": "At the «Solidarietà e Servizio» bookbinding workshop in Massa e Cozzile",
+      "fr": "À l’atelier de reliure « Solidarietà e Servizio » de Massa e Cozzile",
+      "it": "Nella rilegatoria «Solidarietà e Servizio» di Massa e Cozzile",
+      "pt": "Na oficina de encadernação «Solidarietà e Servizio» de Massa e Cozzile"
+    },
+    {
+      "src": "img/galeria/132/3.jpg",
+      "texto": "Con sus hijos Daniele y Giovanni",
+      "en": "With her sons Daniele and Giovanni",
+      "fr": "Avec ses fils Daniele et Giovanni",
+      "it": "Con i figli Daniele e Giovanni",
+      "pt": "Com os filhos Daniele e Giovanni"
+    },
+    {
+      "src": "img/galeria/132/4.jpg",
+      "texto": "En Lourdes, su lugar preferido",
+      "en": "In Lourdes, her favorite place",
+      "fr": "À Lourdes, son lieu préféré",
+      "it": "A Lourdes, il suo luogo preferito",
+      "pt": "Em Lourdes, seu lugar preferido"
+    }
   ]
 }
