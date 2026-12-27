@@ -1,0 +1,37 @@
+name: Publicar el sitio
+
+# Publica el sitio en GitHub Pages en cada cambio de main. Antes de publicar,
+# herramientas/versionar.py completa las versiones de caché (?v=...), que en el
+# repositorio quedan como "dev". Requiere Settings → Pages → Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versiones de caché
+        run: python3 herramientas/versionar.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4

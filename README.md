@@ -12,15 +12,13 @@ Las fichas sin foto propia usan la miniatura de YouTube del podcast o video, y s
 
 `data/resenas.json` tiene la reseña de cada ficha (por id) sacada de los PowerPoint "Santoral de Laicos Casados - <Mes>.pptx", y se muestra en la ficha como "Su historia". Va aparte de `data/matrimonios.json` para que regenerar la planilla no la borre.
 
-Para agregar o actualizar meses: `python3 herramientas/extraer-resenas.py "Santoral de Laicos Casados - Enero.pptx" ...` (necesita `pip install python-pptx`). Lista las diapositivas que no pudo emparejar con una ficha; se corrigen en la tabla `MANUAL` del script. Después, actualizar `DATOS_V` en `app.js`.
+Para agregar o actualizar meses: `python3 herramientas/extraer-resenas.py "Santoral de Laicos Casados - Enero.pptx" ...` (necesita `pip install python-pptx`). Lista las diapositivas que no pudo emparejar con una ficha; se corrigen en la tabla `MANUAL` del script.
 
 La versión en inglés lee `data/resenas-en.json` (configurado en `i18n-en.js` como `resenas:`): mismas claves, solo `texto`, con un párrafo por cada párrafo del español. Si se agrega o cambia una reseña en español, hay que agregar o corregir su traducción ahí; mientras falte, la ficha en inglés muestra el texto en español con la aclaración "(in Spanish)". El renglón "Family" se traduce solo, en `datosTxt` de `app.js`.
 
 ## Publicar en GitHub Pages
 
-1. Subir esta carpeta a la raíz de un repositorio público.
-2. En el repositorio: Settings → Pages → Source: "Deploy from a branch", rama `main`, carpeta `/ (root)`.
-3. El sitio queda en `https://<usuario>.github.io/<repositorio>/`.
+El sitio se publica solo con el workflow `.github/workflows/publicar.yml` cada vez que algo entra en `main` (en el repositorio: Settings → Pages → Source: "GitHub Actions"). Antes de publicar, el workflow corre `herramientas/versionar.py`, que completa las versiones de caché (ver más abajo). El dominio `santidadmatrimonial.org` se configura en Settings → Pages → Custom domain.
 
 ## Actualizar los datos
 
@@ -36,7 +34,7 @@ Esas páginas (y las imágenes de `og/`) se generan con `python3 herramientas/ge
 
 ## Caché de los navegadores
 
-`index.html` carga `styles.css?v=…` y `app.js?v=…`. Al cambiar esos archivos, actualizar el valor de `v` para que los celulares no sigan usando la versión guardada. Al cambiar `data/matrimonios.json`, `data/en.json`, `data/fr.json`, `data/it.json` o `data/pt.json`, actualizar `DATOS_V` en `app.js` (y el `v` de `app.js`).
+`index.html` (y las versiones en otros idiomas) cargan `styles.css?v=dev`, `i18n-<idioma>.js?v=dev` y `app.js?v=dev`, y `app.js` lee los `data/*.json` y las fotos con `?v=` + `DATOS_V` (también `"dev"`). **No hay que cambiar esas versiones a mano**: al publicar, `herramientas/versionar.py` las reemplaza por una huella del contenido (`DATOS_V`, de todo `data/` e `img/`; cada archivo, de sí mismo). Así, cuando cambia un archivo, los celulares descargan el nuevo, y dos PR abiertos a la vez no chocan por la versión.
 
 ## Versión en inglés
 
@@ -64,8 +62,8 @@ Cada versión muestra arriba a la derecha los otros idiomas (ES · EN · FR · I
 
 `data/galerias.json` tiene, por id de ficha, las fotos extra que se muestran en la ficha como "Galería" (miniaturas bajo el título y un visor a pantalla completa con flechas, deslizar y teclado). La foto principal (`img/<id>.jpg`) no se repite en la galería: si está también en la carpeta Destacadas, se omite. Si una ficha no está en el archivo, se ve como siempre.
 
-Las fotos salen de Drive: `Santidad Matrimonial > Biografias > [Apellido] > Destacadas`. Se copian a `img/galeria/<id>/1.jpg, 2.jpg…`, reducidas a 1200 px como máximo. El orden lo da el número al principio del nombre del archivo ("1- …", "4- …"; las que no tienen número van al final) y el epígrafe es el resto del nombre, sin el número ni la extensión. Cada foto lleva el epígrafe en español (`texto`) y traducido en `en`, `fr`, `it` y `pt`; cada versión del sitio muestra el de su idioma (si falta, el español). Va aparte de `data/matrimonios.json` para que regenerar la planilla no la borre. Al cambiarlo, actualizar `DATOS_V` en `app.js`.
+Las fotos salen de Drive: `Santidad Matrimonial > Biografias > [Apellido] > Destacadas`. Se copian a `img/galeria/<id>/1.jpg, 2.jpg…`, reducidas a 1200 px como máximo. El orden lo da el número al principio del nombre del archivo ("1- …", "4- …"; las que no tienen número van al final) y el epígrafe es el resto del nombre, sin el número ni la extensión. Cada foto lleva el epígrafe en español (`texto`) y traducido en `en`, `fr`, `it` y `pt`; cada versión del sitio muestra el de su idioma (si falta, el español). Va aparte de `data/matrimonios.json` para que regenerar la planilla no la borre.
 
 ## Noticias (recuadro al inicio)
 
-`data/noticias.json` tiene las noticias que se muestran en el recuadro "Noticias", arriba de los filtros. Se ven las 3 más recientes (por `fecha`) y "Ver todas" despliega el resto; si el archivo está vacío (`[]`), el recuadro no aparece. Cada noticia lleva `fecha` (AAAA-MM-DD), `fuente` (el medio, opcional), `titulo`, `texto` (dos o tres líneas), `link` (una nota de afuera, una ficha como `#m22` o una página del sitio) y `foto` (opcional: la imagen para compartir de la nota o una de `img/`). Las traducciones van en `en`, `fr`, `it` y `pt` con `titulo` y `texto`; si faltan, esa versión muestra el español. Al cambiar el archivo, actualizar `DATOS_V` en `app.js`.
+`data/noticias.json` tiene las noticias que se muestran en el recuadro "Noticias", arriba de los filtros. Se ven las 3 más recientes (por `fecha`) y "Ver todas" despliega el resto; si el archivo está vacío (`[]`), el recuadro no aparece. Cada noticia lleva `fecha` (AAAA-MM-DD), `fuente` (el medio, opcional), `titulo`, `texto` (dos o tres líneas), `link` (una nota de afuera, una ficha como `#m22` o una página del sitio) y `foto` (opcional: la imagen para compartir de la nota o una de `img/`). Las traducciones van en `en`, `fr`, `it` y `pt` con `titulo` y `texto`; si faltan, esa versión muestra el español.
