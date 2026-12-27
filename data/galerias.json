@@ -6656,5 +6656,79 @@
       "it": "Madre Celina, fondatrice delle Suore della Risurrezione",
       "pt": "Madre Celina, fundadora das Irmãs da Ressurreição"
     }
+  ],
+  "130": [
+    {
+      "src": "img/galeria/130/1.jpg",
+      "texto": "Csaba Ozsvári",
+      "en": "Csaba Ozsvári",
+      "fr": "Csaba Ozsvári",
+      "it": "Csaba Ozsvári",
+      "pt": "Csaba Ozsvári"
+    },
+    {
+      "src": "img/galeria/130/2.jpg",
+      "texto": "Csaba Ozsvári",
+      "en": "Csaba Ozsvári",
+      "fr": "Csaba Ozsvári",
+      "it": "Csaba Ozsvári",
+      "pt": "Csaba Ozsvári"
+    },
+    {
+      "src": "img/galeria/130/3.jpg",
+      "texto": "Csaba Ozsvári",
+      "en": "Csaba Ozsvári",
+      "fr": "Csaba Ozsvári",
+      "it": "Csaba Ozsvári",
+      "pt": "Csaba Ozsvári"
+    },
+    {
+      "src": "img/galeria/130/4.jpg",
+      "texto": "En su taller de orfebrería",
+      "en": "In his goldsmith's workshop",
+      "fr": "Dans son atelier d'orfèvrerie",
+      "it": "Nel suo laboratorio di oreficeria",
+      "pt": "Na sua oficina de ourivesaria"
+    },
+    {
+      "src": "img/galeria/130/5.jpg",
+      "texto": "Con su esposa Imri, ante Benedicto XVI",
+      "en": "With his wife Imri, meeting Benedict XVI",
+      "fr": "Avec son épouse Imri, devant Benoît XVI",
+      "it": "Con la moglie Imri, davanti a Benedetto XVI",
+      "pt": "Com a esposa Imri, diante de Bento XVI"
+    },
+    {
+      "src": "img/galeria/130/6.jpg",
+      "texto": "Cruz de la unidad, crucifijo con María (2005, plata)",
+      "en": "Unity Cross, crucifix with Mary (2005, silver)",
+      "fr": "Croix de l'unité, crucifix avec Marie (2005, argent)",
+      "it": "Croce dell'unità, crocifisso con Maria (2005, argento)",
+      "pt": "Cruz da unidade, crucifixo com Maria (2005, prata)"
+    },
+    {
+      "src": "img/galeria/130/7.jpg",
+      "texto": "Cruz de la Misión Ciudadana de Budapest (2007)",
+      "en": "Cross of the Budapest City Mission (2007)",
+      "fr": "Croix de la Mission urbaine de Budapest (2007)",
+      "it": "Croce della Missione cittadina di Budapest (2007)",
+      "pt": "Cruz da Missão Urbana de Budapeste (2007)"
+    },
+    {
+      "src": "img/galeria/130/8.jpg",
+      "texto": "El cardenal Péter Erdő entrega a Benedicto XVI un cáliz de Ozsvári",
+      "en": "Cardinal Péter Erdő presents Benedict XVI with a chalice by Ozsvári",
+      "fr": "Le cardinal Péter Erdő offre à Benoît XVI un calice d'Ozsvári",
+      "it": "Il cardinale Péter Erdő dona a Benedetto XVI un calice di Ozsvári",
+      "pt": "O cardeal Péter Erdő entrega a Bento XVI um cálice de Ozsvári"
+    },
+    {
+      "src": "img/galeria/130/9.jpg",
+      "texto": "El papa Francisco con un libro litúrgico de cubierta labrada por Ozsvári",
+      "en": "Pope Francis with a liturgical book whose cover was made by Ozsvári",
+      "fr": "Le pape François avec un livre liturgique à la couverture ciselée par Ozsvári",
+      "it": "Papa Francesco con un libro liturgico dalla copertina cesellata da Ozsvári",
+      "pt": "O papa Francisco com um livro litúrgico de capa lavrada por Ozsvári"
+    }
   ]
 }
