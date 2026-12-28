@@ -6838,5 +6838,55 @@
       "it": "",
       "pt": ""
     }
+  ],
+  "146": [
+    {
+      "src": "img/galeria/146/1.jpg",
+      "texto": "De joven",
+      "en": "As a young man",
+      "fr": "Jeune homme",
+      "it": "Da giovane",
+      "pt": "Quando jovem"
+    },
+    {
+      "src": "img/galeria/146/2.jpg",
+      "texto": "Con otros miembros del Consejo de Estado del Imperio ruso, 1906",
+      "en": "With other members of the State Council of the Russian Empire, 1906",
+      "fr": "Avec d’autres membres du Conseil d’État de l’Empire russe, 1906",
+      "it": "Con altri membri del Consiglio di Stato dell’Impero russo, 1906",
+      "pt": "Com outros membros do Conselho de Estado do Império Russo, 1906"
+    },
+    {
+      "src": "img/galeria/146/3.jpg",
+      "texto": "Antes de 1917",
+      "en": "Before 1917",
+      "fr": "Avant 1917",
+      "it": "Prima del 1917",
+      "pt": "Antes de 1917"
+    },
+    {
+      "src": "img/galeria/146/4.jpg",
+      "texto": "",
+      "en": "",
+      "fr": "",
+      "it": "",
+      "pt": ""
+    },
+    {
+      "src": "img/galeria/146/5.jpg",
+      "texto": "La Iglesia de San Simeón y Santa Helena («Iglesia Roja») de Minsk, que hizo construir en memoria de sus hijos",
+      "en": "The Church of Saints Simeon and Helena (the “Red Church”) in Minsk, which he had built in memory of his children",
+      "fr": "L’église Saint-Siméon-et-Sainte-Hélène (« Église rouge ») de Minsk, qu’il fit construire en mémoire de ses enfants",
+      "it": "La chiesa dei Santi Simeone ed Elena («Chiesa Rossa») di Minsk, che fece costruire in memoria dei figli",
+      "pt": "A Igreja de São Simeão e Santa Helena («Igreja Vermelha») de Minsk, que mandou construir em memória dos filhos"
+    },
+    {
+      "src": "img/galeria/146/6.jpg",
+      "texto": "La plaza Edvard Vajnilovič, en Minsk",
+      "en": "Edvard Vajnilovič Square in Minsk",
+      "fr": "La place Edvard-Vajnilovič, à Minsk",
+      "it": "La piazza Edvard Vajnilovič, a Minsk",
+      "pt": "A praça Edvard Vajnilovič, em Minsk"
+    }
   ]
 }
