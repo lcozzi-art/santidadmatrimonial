@@ -6902,30 +6902,46 @@
   "156": [
     {
       "src": "img/galeria/156/1.jpg",
-      "texto": "Ellen Ammann",
-      "en": "Ellen Ammann",
-      "fr": "Ellen Ammann",
-      "it": "Ellen Ammann",
-      "pt": "Ellen Ammann"
+      "texto": "Ellen de estudiante en Estocolmo, 1886",
+      "en": "Ellen as a student in Stockholm, 1886",
+      "fr": "Ellen étudiante à Stockholm, 1886",
+      "it": "Ellen studentessa a Stoccolma, 1886",
+      "pt": "Ellen estudante em Estocolmo, 1886"
     },
     {
       "src": "img/galeria/156/2.jpg",
-      "texto": "Ellen hacia los 45 años",
-      "en": "Ellen at about 45",
-      "fr": "Ellen vers 45 ans",
-      "it": "Ellen verso i 45 anni",
-      "pt": "Ellen por volta dos 45 anos"
+      "texto": "Ellen y Ottmar, 1890",
+      "en": "Ellen and Ottmar, 1890",
+      "fr": "Ellen et Ottmar, 1890",
+      "it": "Ellen e Ottmar, 1890",
+      "pt": "Ellen e Ottmar, 1890"
     },
     {
       "src": "img/galeria/156/3.jpg",
-      "texto": "Ellen (1) y Ottmar (8) con el cuerpo docente de la escuela",
-      "en": "Ellen (1) and Ottmar (8) with the school's teaching staff",
-      "fr": "Ellen (1) et Ottmar (8) avec le corps enseignant de l’école",
-      "it": "Ellen (1) e Ottmar (8) con il corpo docente della scuola",
-      "pt": "Ellen (1) e Ottmar (8) com o corpo docente da escola"
+      "texto": "Ellen y Ottmar con sus hijos Albert y Rolf, 1894",
+      "en": "Ellen and Ottmar with their sons Albert and Rolf, 1894",
+      "fr": "Ellen et Ottmar avec leurs fils Albert et Rolf, 1894",
+      "it": "Ellen e Ottmar con i figli Albert e Rolf, 1894",
+      "pt": "Ellen e Ottmar com os filhos Albert e Rolf, 1894"
     },
     {
       "src": "img/galeria/156/4.jpg",
+      "texto": "Ellen con su loro y su perro salchicha",
+      "en": "Ellen with her parrot and her dachshund",
+      "fr": "Ellen avec son perroquet et son teckel",
+      "it": "Ellen con il suo pappagallo e il suo bassotto",
+      "pt": "Ellen com seu papagaio e seu dachshund"
+    },
+    {
+      "src": "img/galeria/156/5.jpg",
+      "texto": "Ellen en 1909",
+      "en": "Ellen in 1909",
+      "fr": "Ellen en 1909",
+      "it": "Ellen nel 1909",
+      "pt": "Ellen em 1909"
+    },
+    {
+      "src": "img/galeria/156/6.jpg",
       "texto": "La Escuela Social y Caritativa de Mujeres, con el lema «Caritas Christi urget nos»",
       "en": "The Social and Charitable Women's School, with the motto “Caritas Christi urget nos”",
       "fr": "L’École sociale et caritative pour femmes, avec la devise « Caritas Christi urget nos »",
@@ -6933,36 +6949,20 @@
       "pt": "A Escola Social e Caritativa de Mulheres, com o lema «Caritas Christi urget nos»"
     },
     {
-      "src": "img/galeria/156/5.jpg",
-      "texto": "Volante de la Asociación de Protección de las Niñas Marianas",
-      "en": "Leaflet of the Marian Association for the Protection of Girls",
-      "fr": "Tract de l’Association mariale de protection des jeunes filles",
-      "it": "Volantino dell’Associazione mariana per la protezione delle ragazze",
-      "pt": "Folheto da Associação Mariana de Proteção das Meninas"
-    },
-    {
-      "src": "img/galeria/156/6.jpg",
-      "texto": "Aviso de la clínica ortopédica del Dr. Ottmar Ammann en Munich",
-      "en": "Advertisement for Dr. Ottmar Ammann's orthopedic clinic in Munich",
-      "fr": "Annonce de la clinique orthopédique du Dr Ottmar Ammann à Munich",
-      "it": "Annuncio della clinica ortopedica del dott. Ottmar Ammann a Monaco",
-      "pt": "Anúncio da clínica ortopédica do Dr. Ottmar Ammann em Munique"
-    },
-    {
       "src": "img/galeria/156/7.jpg",
-      "texto": "Tumba de Ellen y Ottmar Ammann",
-      "en": "Grave of Ellen and Ottmar Ammann",
-      "fr": "Tombe d’Ellen et Ottmar Ammann",
-      "it": "Tomba di Ellen e Ottmar Ammann",
-      "pt": "Túmulo de Ellen e Ottmar Ammann"
+      "texto": "Ellen hacia los 45 años",
+      "en": "Ellen at about 45",
+      "fr": "Ellen vers 45 ans",
+      "it": "Ellen verso i 45 anni",
+      "pt": "Ellen por volta dos 45 anos"
     },
     {
       "src": "img/galeria/156/8.jpg",
-      "texto": "Placa en su memoria en el albergue juvenil IN VIA de Munich, con su frase",
-      "en": "Memorial plaque at the IN VIA youth hostel in Munich, with her saying",
-      "fr": "Plaque commémorative à l’auberge de jeunesse IN VIA de Munich, avec sa phrase",
-      "it": "Targa commemorativa all’ostello IN VIA di Monaco, con la sua frase",
-      "pt": "Placa comemorativa no albergue juvenil IN VIA de Munique, com sua frase"
+      "texto": "Ellen en sus últimos años, con la condecoración Pro Ecclesia et Pontifice",
+      "en": "Ellen in her later years, wearing the Pro Ecclesia et Pontifice decoration",
+      "fr": "Ellen dans ses dernières années, avec la décoration Pro Ecclesia et Pontifice",
+      "it": "Ellen negli ultimi anni, con l’onorificenza Pro Ecclesia et Pontifice",
+      "pt": "Ellen em seus últimos anos, com a condecoração Pro Ecclesia et Pontifice"
     }
   ]
 }
