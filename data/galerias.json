@@ -6974,5 +6974,23 @@
       "it": "Da giovani",
       "pt": "Quando jovens"
     }
+  ],
+  "403": [
+    {
+      "src": "img/galeria/403/1.jpg",
+      "texto": "Matilde Salem",
+      "en": "Matilde Salem",
+      "fr": "Matilde Salem",
+      "it": "Matilde Salem",
+      "pt": "Matilde Salem"
+    },
+    {
+      "src": "img/galeria/403/2.jpg",
+      "texto": "Matilde en la Fundación Georges Salem",
+      "en": "Matilde at the Georges Salem Foundation",
+      "fr": "Matilde à la Fondation Georges Salem",
+      "it": "Matilde alla Fondazione Georges Salem",
+      "pt": "Matilde na Fundação Georges Salem"
+    }
   ]
 }
