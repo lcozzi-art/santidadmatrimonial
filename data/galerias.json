@@ -6992,5 +6992,39 @@
       "it": "Matilde alla Fondazione Georges Salem",
       "pt": "Matilde na Fundação Georges Salem"
     }
+  ],
+  "412": [
+    {
+      "src": "img/galeria/412/1.jpg",
+      "texto": "Nerino y Graziella con sus hijos, Elena y Andrea",
+      "en": "Nerino and Graziella with their children, Elena and Andrea",
+      "fr": "Nerino et Graziella avec leurs enfants, Elena et Andrea",
+      "it": "Nerino e Graziella con i figli Elena e Andrea",
+      "pt": "Nerino e Graziella com os filhos, Elena e Andrea"
+    },
+    {
+      "src": "img/galeria/412/2.jpg",
+      "texto": "Nerino con san Juan Pablo II",
+      "en": "Nerino with Saint John Paul II",
+      "fr": "Nerino avec saint Jean-Paul II",
+      "it": "Nerino con san Giovanni Paolo II",
+      "pt": "Nerino com são João Paulo II"
+    },
+    {
+      "src": "img/galeria/412/3.jpg",
+      "texto": "Nerino Cobianchi",
+      "en": "Nerino Cobianchi",
+      "fr": "Nerino Cobianchi",
+      "it": "Nerino Cobianchi",
+      "pt": "Nerino Cobianchi"
+    },
+    {
+      "src": "img/galeria/412/4.jpg",
+      "texto": "Nerino en un casamiento familiar",
+      "en": "Nerino at a family wedding",
+      "fr": "Nerino lors d’un mariage familial",
+      "it": "Nerino a un matrimonio in famiglia",
+      "pt": "Nerino num casamento de família"
+    }
   ]
 }
